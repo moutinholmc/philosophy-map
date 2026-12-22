@@ -1,0 +1,473 @@
+[
+ {
+  "de": "Vernunft",
+  "en": "reason",
+  "ref": "A vii",
+  "id": "k_fate",
+  "note": "The faculty of principles; seeks the unconditioned. Distinct from understanding."
+ },
+ {
+  "de": "Verstand",
+  "en": "understanding",
+  "note": "The faculty of concepts and rules."
+ },
+ {
+  "de": "Sinnlichkeit",
+  "en": "sensibility",
+  "note": "Receptivity: how objects are given to us."
+ },
+ {
+  "de": "Anschauung",
+  "en": "intuition",
+  "note": "Immediate relation to an object. Never “hunch”."
+ },
+ {
+  "de": "Erkenntnis",
+  "en": "cognition / knowledge",
+  "note": "Guyer & Wood translate “cognition”, Kemp Smith “knowledge”. Same German word."
+ },
+ {
+  "de": "Wissen",
+  "en": "knowledge (strict sense)",
+  "ref": "B xxx",
+  "id": "k_faith",
+  "note": "Contrasted with Glaube (faith) and Meinen (opinion)."
+ },
+ {
+  "de": "Glaube",
+  "en": "faith / belief",
+  "ref": "B xxx",
+  "id": "k_faith",
+  "note": "Check your edition: often rendered crença rather than fé."
+ },
+ {
+  "de": "Erscheinung",
+  "en": "appearance",
+  "ref": "B xx",
+  "id": "c_phenomena",
+  "note": "Objects as given to us. Not illusion."
+ },
+ {
+  "de": "Schein",
+  "en": "illusion, semblance",
+  "note": "Trap: not the same as Erscheinung. Transcendental illusion is what misleads reason."
+ },
+ {
+  "de": "Ding an sich",
+  "en": "thing in itself",
+  "ref": "B xx",
+  "id": "c_phenomena"
+ },
+ {
+  "de": "das Unbedingte",
+  "en": "the unconditioned",
+  "ref": "B xx",
+  "id": "k_unconditioned"
+ },
+ {
+  "de": "transzendental",
+  "en": "transcendental",
+  "note": "Concerns the conditions of a priori cognition. Not transzendent (beyond experience)."
+ },
+ {
+  "de": "a priori / a posteriori",
+  "en": "a priori / a posteriori",
+  "note": "Independent of experience / derived from it."
+ },
+ {
+  "de": "Schicksal",
+  "en": "fate",
+  "ref": "A vii",
+  "id": "k_fate"
+ },
+ {
+  "de": "Kampfplatz",
+  "en": "battlefield, arena",
+  "ref": "A viii",
+  "id": "k_battlefield"
+ },
+ {
+  "de": "Dogmatismus",
+  "en": "dogmatism",
+  "ref": "A ix; B xxxv",
+  "id": "k_dogmatism"
+ },
+ {
+  "de": "Skeptizismus",
+  "en": "scepticism",
+  "ref": "A ix",
+  "id": "s_scepticism"
+ },
+ {
+  "de": "Indifferentismus",
+  "en": "indifferentism",
+  "ref": "A x",
+  "id": "k_indifferentism"
+ },
+ {
+  "de": "Gerichtshof",
+  "en": "court of justice",
+  "ref": "A xi",
+  "id": "k_tribunal"
+ },
+ {
+  "de": "Kritik",
+  "en": "critique",
+  "ref": "A xii",
+  "id": "k_critique",
+  "note": "Examination of a faculty’s sources, extent and limits. Not “criticism” in the everyday sense."
+ },
+ {
+  "de": "sicherer Gang einer Wissenschaft",
+  "en": "secure course of a science",
+  "ref": "B vii",
+  "id": "k_surepath"
+ },
+ {
+  "de": "Revolution der Denkart",
+  "en": "revolution in the way of thinking",
+  "ref": "B xi; B xvi",
+  "id": "k_copernican"
+ },
+ {
+  "de": "Gängelband",
+  "en": "leading strings",
+  "ref": "B xiii",
+  "id": "k_judge",
+  "note": "Reason must not be led by nature like a child on a harness."
+ },
+ {
+  "de": "Richter",
+  "en": "judge",
+  "ref": "B xiii",
+  "id": "k_judge"
+ },
+ {
+  "de": "Freiheit",
+  "en": "freedom",
+  "ref": "B xxvii",
+  "id": "k_freedom"
+ },
+ {
+  "c": "wit",
+  "de": "Tatsache",
+  "en": "fact",
+  "ref": "TLP 1.1",
+  "id": "w_facts",
+  "note": "What is the case. The world is the totality of facts, not of things."
+ },
+ {
+  "c": "wit",
+  "de": "Sachverhalt",
+  "en": "state of affairs",
+  "ref": "TLP 2",
+  "id": "w_facts",
+  "note": "A combination of objects that may or may not obtain. Ogden’s 1922 translation says “atomic fact”."
+ },
+ {
+  "c": "wit",
+  "de": "Gegenstand",
+  "en": "object",
+  "ref": "TLP 2.02",
+  "id": "w_facts",
+  "note": "Simple; the substance of the world. No example is given."
+ },
+ {
+  "c": "wit",
+  "de": "Bild",
+  "en": "picture",
+  "ref": "TLP 2.1; 4.01",
+  "id": "w_picture",
+  "note": "Translations differ: “picture” is the usual English rendering; Bild also suggests a model or image."
+ },
+ {
+  "c": "wit",
+  "de": "logische Form",
+  "en": "logical form",
+  "ref": "TLP 2.18",
+  "id": "w_logform"
+ },
+ {
+  "c": "wit",
+  "de": "Satz",
+  "en": "proposition (also: sentence)",
+  "ref": "TLP 3.1; 4",
+  "id": "w_picture",
+  "note": "German Satz covers both sentence and proposition."
+ },
+ {
+  "c": "wit",
+  "de": "Sinn / Bedeutung",
+  "en": "sense / meaning (reference)",
+  "ref": "TLP 3.3",
+  "id": "w_picture",
+  "note": "From Frege. Only propositions have sense; a name has meaning only in a proposition."
+ },
+ {
+  "c": "wit",
+  "de": "sagen / zeigen",
+  "en": "to say / to show",
+  "ref": "TLP 4.1212",
+  "id": "w_showsay",
+  "note": "What can be shown cannot be said."
+ },
+ {
+  "c": "wit",
+  "de": "sinnlos / unsinnig",
+  "en": "senseless / nonsensical",
+  "ref": "TLP 4.461; 6.54",
+  "id": "w_truthfn",
+  "note": "Trap. Tautologies are senseless: they say nothing but belong to logic. Metaphysical sentences, and the Tractatus’ own, are nonsensical."
+ },
+ {
+  "c": "wit",
+  "de": "Wahrheitsfunktion",
+  "en": "truth-function",
+  "ref": "TLP 5",
+  "id": "w_truthfn"
+ },
+ {
+  "c": "wit",
+  "de": "Tautologie",
+  "en": "tautology",
+  "ref": "TLP 4.46; 6.1",
+  "id": "w_truthfn"
+ },
+ {
+  "c": "wit",
+  "de": "das metaphysische Subjekt",
+  "en": "the metaphysical subject",
+  "ref": "TLP 5.633; 5.641",
+  "id": "w_subject"
+ },
+ {
+  "c": "wit",
+  "de": "das Mystische",
+  "en": "the mystical",
+  "ref": "TLP 6.44; 6.522",
+  "id": "w_mystical"
+ },
+ {
+  "c": "wit",
+  "de": "Leiter",
+  "en": "ladder",
+  "ref": "TLP 6.54",
+  "id": "w_ladder"
+ },
+ {
+  "c": "wit",
+  "de": "Sprachspiel",
+  "en": "language-game",
+  "ref": "PI §7; §23",
+  "id": "w_langgame"
+ },
+ {
+  "c": "wit",
+  "de": "Gebrauch",
+  "en": "use",
+  "ref": "PI §43",
+  "id": "w_use"
+ },
+ {
+  "c": "wit",
+  "de": "Familienähnlichkeiten",
+  "en": "family resemblances",
+  "ref": "PI §67",
+  "id": "w_family"
+ },
+ {
+  "c": "wit",
+  "de": "Verhexung",
+  "en": "bewitchment",
+  "ref": "PI §109",
+  "id": "w_therapy"
+ },
+ {
+  "c": "wit",
+  "de": "übersichtliche Darstellung",
+  "en": "perspicuous (surveyable) representation",
+  "ref": "PI §122",
+  "id": "w_therapy",
+  "note": "Seeing the connections, so that a problem dissolves. The method that replaces analysis."
+ },
+ {
+  "c": "wit",
+  "de": "Grammatik",
+  "en": "grammar",
+  "ref": "PI §90; §371–373",
+  "id": "w_grammar",
+  "note": "Not school grammar: the rules of use that fix what makes sense."
+ },
+ {
+  "c": "wit",
+  "de": "einer Regel folgen",
+  "en": "to follow a rule",
+  "ref": "PI §201–202",
+  "id": "w_rules"
+ },
+ {
+  "c": "wit",
+  "de": "Privatsprache",
+  "en": "private language",
+  "ref": "PI §243",
+  "id": "w_private"
+ },
+ {
+  "c": "wit",
+  "de": "Kriterium",
+  "en": "criterion",
+  "ref": "PI §580",
+  "id": "w_private",
+  "note": "“An inner process stands in need of outward criteria.”"
+ },
+ {
+  "c": "wit",
+  "de": "Lebensform",
+  "en": "form of life",
+  "ref": "PI §19; §23; §241",
+  "id": "w_formlife"
+ },
+ {
+  "c": "wit",
+  "de": "sehen als / Aspekt",
+  "en": "seeing-as / aspect",
+  "ref": "PI Part II xi; PPF §118 ff.",
+  "note": "The duck–rabbit: the same figure seen now as one thing, now as another."
+ },
+ {
+  "de": "Synthesis",
+  "en": "synthesis",
+  "ref": "A77/B103",
+  "id": "k_synthesis",
+  "note": "Putting representations together. Not the same as analysis."
+ },
+ {
+  "de": "das Mannigfaltige",
+  "en": "the manifold",
+  "ref": "A77/B102",
+  "id": "k_synthesis",
+  "note": "What intuition gives before it is combined. Your edition says “diverso”."
+ },
+ {
+  "de": "Einbildungskraft",
+  "en": "imagination",
+  "ref": "A78/B103",
+  "id": "k_synthesis",
+  "note": "The blind but indispensable function that synthesises the manifold."
+ },
+ {
+  "de": "Rezeptivität / Spontaneität",
+  "en": "receptivity / spontaneity",
+  "ref": "A50/B74",
+  "id": "k_faculties",
+  "note": "Sensibility receives; the understanding acts."
+ },
+ {
+  "de": "Wechselwirkung (Gemeinschaft)",
+  "en": "reciprocity (community)",
+  "ref": "A80/B106",
+  "id": "c_categories",
+  "note": "Your edition’s table says “acção recíproca”."
+ },
+ {
+  "de": "Substanz und Akzidenz",
+  "en": "substance and accident",
+  "ref": "A80/B106",
+  "id": "c_categories",
+  "note": "Relation category 1, also called inherence and subsistence."
+ },
+ {
+  "de": "Ursache und Wirkung",
+  "en": "cause and effect",
+  "ref": "A80/B106",
+  "id": "c_categories",
+  "note": "Relation category 2, also called causality and dependence."
+ },
+ {
+  "de": "Schematismus",
+  "en": "schematism",
+  "ref": "A137/B176",
+  "id": "k_schematism",
+  "note": "How categories apply to appearances, through time."
+ },
+ {
+  "de": "Propädeutik",
+  "en": "propaedeutic",
+  "ref": "B25; B xxii",
+  "id": "k_propaedeutic",
+  "note": "A preparation for a system, not the system."
+ },
+ {
+  "de": "zureichender Grund",
+  "en": "sufficient reason",
+  "ref": "Leibniz §7",
+  "id": "k_psr",
+  "note": "Nothing happens without a reason that suffices to explain it."
+ },
+ {
+  "de": "Kategorien",
+  "en": "categories",
+  "ref": "A64/B89",
+  "id": "c_categories",
+  "note": "The twelve pure concepts of the understanding, derived from the forms of judgment."
+ },
+ {
+  "de": "analytisches / synthetisches Urteil",
+  "en": "analytic / synthetic judgment",
+  "ref": "A6–7/B10–11",
+  "id": "c_synthetic",
+  "note": "Analytic: the predicate is already contained in the subject. Synthetic: it adds something."
+ },
+ {
+  "de": "synthetisches Urteil a priori",
+  "en": "synthetic a priori judgment",
+  "ref": "B19",
+  "id": "c_synthetic",
+  "note": "Extends knowledge yet is necessary and universal. The central question of the Critique."
+ },
+ {
+  "de": "Raum und Zeit",
+  "en": "space and time",
+  "ref": "A19/B33",
+  "id": "k_spacetime",
+  "note": "The a priori forms of outer and inner intuition, not properties of things in themselves."
+ },
+ {
+  "de": "Erfahrung",
+  "en": "experience",
+  "ref": "B xvii; A51/B75",
+  "id": "k_synthesis",
+  "note": "Not mere sensation: knowledge of objects, which needs intuition and concepts together."
+ },
+ {
+  "de": "denken / erkennen",
+  "en": "to think / to cognize",
+  "ref": "B xxvi n.",
+  "id": "k_freedom",
+  "note": "We can think what is non-contradictory; we know only what can be given in possible experience."
+ },
+ {
+  "de": "Paralogismen",
+  "en": "paralogisms of pure reason",
+  "ref": "A341/B399",
+  "id": "k_paralogisms"
+ },
+ {
+  "de": "rationale Psychologie",
+  "en": "rational psychology",
+  "ref": "A342/B400",
+  "id": "k_paralogisms"
+ },
+ {
+  "de": "Ich denke",
+  "en": "the “I think”",
+  "ref": "B131–132",
+  "id": "k_ithink"
+ },
+ {
+  "de": "numerische Identität; Person",
+  "en": "numerical identity; person",
+  "ref": "A361–366",
+  "id": "k_paralogisms"
+ }
+]

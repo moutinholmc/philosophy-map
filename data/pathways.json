@@ -1,0 +1,350 @@
+[
+ {
+  "button": "pathKant",
+  "title": "The path to Kant's Critique",
+  "steps": [
+   {
+    "id": "q_knowledge",
+    "type": "Question",
+    "label": "What can we know?",
+    "note": "The central epistemological problem"
+   },
+   {
+    "id": "plato",
+    "type": "Rationalism",
+    "label": "Plato — knowledge of Forms",
+    "note": "Genuine knowledge is of eternal realities accessible to reason"
+   },
+   {
+    "id": "descartes",
+    "type": "Rationalism",
+    "label": "Descartes — certainty from reason",
+    "note": "Methodic doubt leads to the cogito. Innate ideas."
+   },
+   {
+    "id": "locke",
+    "type": "Empiricism",
+    "label": "Locke — experience as source",
+    "note": "No innate ideas. All knowledge derives from sensation and reflection."
+   },
+   {
+    "id": "hume",
+    "type": "Scepticism",
+    "label": "Hume — the limits of experience",
+    "note": "Experience gives sequences, never necessity. Causation is habit."
+   },
+   {
+    "id": "q_causation",
+    "type": "Crisis",
+    "label": "The causation problem",
+    "note": "If experience cannot ground necessity, what can? This awakens Kant."
+   },
+   {
+    "id": "kant",
+    "type": "Synthesis",
+    "label": "Kant — the critical turn",
+    "note": "Investigate the conditions of possible experience itself."
+   },
+   {
+    "id": "c_categories",
+    "type": "Concept",
+    "label": "Categories of the understanding",
+    "note": "Causality, substance, etc. are contributed by the mind, not found in the world."
+   },
+   {
+    "id": "c_synthetic",
+    "type": "Concept",
+    "label": "Synthetic a priori",
+    "note": "Knowledge that extends cognition while claiming necessity."
+   },
+   {
+    "id": "c_phenomena",
+    "type": "Limit",
+    "label": "Phenomena / noumena",
+    "note": "We know things as they appear, never as they are in themselves."
+   }
+  ]
+ },
+ {
+  "button": "pathEthics",
+  "title": "Ethics: from virtue to duty to consequences",
+  "steps": [
+   {
+    "id": "q_morality",
+    "type": "Question",
+    "label": "What makes an action right?",
+    "note": "The foundational question of moral philosophy"
+   },
+   {
+    "id": "socrates",
+    "type": "Ancient",
+    "label": "Socrates — virtue is knowledge",
+    "note": "To know the good is to do the good."
+   },
+   {
+    "id": "aristotle",
+    "type": "Virtue ethics",
+    "label": "Aristotle — eudaimonia",
+    "note": "The good life is the life of virtue, developed through practice."
+   },
+   {
+    "id": "stoics",
+    "type": "Virtue ethics",
+    "label": "Stoics — virtue as the sole good",
+    "note": "External goods are indifferent. Freedom lies in controlling responses."
+   },
+   {
+    "id": "kant",
+    "type": "Deontology",
+    "label": "Kant — the categorical imperative",
+    "note": "Act only on maxims you could will as universal law."
+   },
+   {
+    "id": "c_catimperative",
+    "type": "Concept",
+    "label": "The categorical imperative",
+    "note": "Duty, not consequences, determines moral worth."
+   },
+   {
+    "id": "mill",
+    "type": "Consequentialism",
+    "label": "Mill — utilitarianism",
+    "note": "The right action produces the greatest happiness."
+   },
+   {
+    "id": "nietzsche",
+    "type": "Genealogy",
+    "label": "Nietzsche — beyond good and evil",
+    "note": "Our moral categories have a history that should trouble us."
+   }
+  ]
+ },
+ {
+  "button": "pathMind",
+  "title": "Mind, self, and consciousness",
+  "steps": [
+   {
+    "id": "q_self",
+    "type": "Question",
+    "label": "What is the self?",
+    "note": "Is there a stable subject underlying experience?"
+   },
+   {
+    "id": "plato",
+    "type": "Ancient",
+    "label": "Plato — the soul",
+    "note": "The soul is immortal, rational, and the true self."
+   },
+   {
+    "id": "descartes",
+    "type": "Dualism",
+    "label": "Descartes — the thinking thing",
+    "note": "I am essentially a mind, distinct from the body."
+   },
+   {
+    "id": "c_cogito",
+    "type": "Concept",
+    "label": "Cogito ergo sum",
+    "note": "The one indubitable certainty."
+   },
+   {
+    "id": "hume",
+    "type": "Scepticism",
+    "label": "Hume — the bundle theory",
+    "note": "There is no impression of a \"self.\" Only perceptions."
+   },
+   {
+    "id": "kant",
+    "type": "Synthesis",
+    "label": "Kant — the transcendental self",
+    "note": "A unified self is a condition of experience, not an object of it."
+   },
+   {
+    "id": "husserl",
+    "type": "Phenomenology",
+    "label": "Husserl — intentionality",
+    "note": "Consciousness is always consciousness of something."
+   },
+   {
+    "id": "c_intentionality",
+    "type": "Concept",
+    "label": "Intentionality",
+    "note": "The directedness of mental states. Foundation of phenomenology."
+   },
+   {
+    "id": "heidegger",
+    "type": "Existential",
+    "label": "Heidegger — Dasein",
+    "note": "Not a subject observing but a being embedded in a world of meaning."
+   },
+   {
+    "id": "merleau",
+    "type": "Embodiment",
+    "label": "Merleau-Ponty — the lived body",
+    "note": "The body is not an object I have but the way I am in the world."
+   },
+   {
+    "id": "sartre",
+    "type": "Existential",
+    "label": "Sartre — consciousness as nothingness",
+    "note": "Consciousness is a gap, a negation, radical freedom."
+   }
+  ]
+ },
+ {
+  "button": "pathLimits",
+  "title": "The limits of thought: from Kant to Wittgenstein",
+  "steps": [
+   {
+    "id": "q_metaphysics",
+    "type": "Question",
+    "label": "Can metaphysics be a science?",
+    "note": "The question behind both prefaces of the Critique"
+   },
+   {
+    "id": "k_critique",
+    "type": "Kant",
+    "label": "Critique of pure reason",
+    "note": "Reason examines its own sources, extent and limits"
+   },
+   {
+    "id": "k_copernican",
+    "type": "Kant",
+    "label": "The Copernican turn",
+    "note": "Objects must conform to our cognition, not the reverse"
+   },
+   {
+    "id": "k_faculties",
+    "type": "Kant",
+    "label": "Sensibility and understanding",
+    "note": "Knowledge needs both intuitions and concepts (A51/B75)"
+   },
+   {
+    "id": "c_phenomena",
+    "type": "Kant",
+    "label": "Appearances and things in themselves",
+    "note": "We know things as they appear, not as they are in themselves"
+   },
+   {
+    "id": "k_limits",
+    "type": "Kant",
+    "label": "Limits and boundaries",
+    "note": "Reason can draw a boundary because it can think beyond it (Prolegomena §§57–59)"
+   },
+   {
+    "id": "k_ideas",
+    "type": "Kant",
+    "label": "Ideas of reason",
+    "note": "Soul, world and God: guiding ideas, not objects of knowledge"
+   },
+   {
+    "id": "w_limits",
+    "type": "Wittgenstein",
+    "label": "Limits of language",
+    "note": "A limit drawn to the expression of thoughts, from inside language (TLP Preface; 5.6)"
+   },
+   {
+    "id": "w_showsay",
+    "type": "Wittgenstein",
+    "label": "Saying and showing",
+    "note": "What can be shown cannot be said (TLP 4.1212)"
+   },
+   {
+    "id": "w_ladder",
+    "type": "Wittgenstein",
+    "label": "The ladder",
+    "note": "Philosophy as an activity of clarification (TLP 4.112; 6.54)"
+   },
+   {
+    "id": "w_therapy",
+    "type": "Wittgenstein",
+    "label": "Philosophy as therapy",
+    "note": "A battle against the bewitchment of the intelligence by language (PI §109)"
+   },
+   {
+    "id": "w_grammar",
+    "type": "Wittgenstein",
+    "label": "Grammar",
+    "note": "Essence is expressed by grammar (PI §371)"
+   }
+  ]
+ },
+ {
+  "button": "pathMachines",
+  "title": "Can machines think? From Descartes to language models",
+  "steps": [
+   {
+    "id": "descartes",
+    "type": "Early modern",
+    "label": "Descartes: no machine could converse",
+    "note": "Discourse V (1637): words arranged to answer whatever is said"
+   },
+   {
+    "id": "hobbes",
+    "type": "Early modern",
+    "label": "Hobbes: reason is reckoning",
+    "note": "Leviathan I.5 (1651)"
+   },
+   {
+    "id": "leibniz",
+    "type": "Early modern",
+    "label": "Leibniz: the mill",
+    "note": "Monadology §17 (1714): parts pushing parts explain no perception"
+   },
+   {
+    "id": "lovelace",
+    "type": "19th century",
+    "label": "Lovelace: the Engine originates nothing",
+    "note": "Note G (1843)"
+   },
+   {
+    "id": "turing",
+    "type": "1950",
+    "label": "Turing: the imitation game",
+    "note": "Replace the question with a test"
+   },
+   {
+    "id": "q_wmachine",
+    "type": "Wittgenstein",
+    "label": "Wittgenstein: a grammatical remark",
+    "note": "PI §§281, 359–360: who we say thinks"
+   },
+   {
+    "id": "c_chineseroom",
+    "type": "1980",
+    "label": "Searle: the Chinese Room",
+    "note": "Syntax is not sufficient for semantics"
+   },
+   {
+    "id": "dreyfus",
+    "type": "1972",
+    "label": "Dreyfus: what computers can’t do",
+    "note": "Skill and background resist explicit rules"
+   },
+   {
+    "id": "c_grounding",
+    "type": "1990",
+    "label": "Harnad: symbol grounding",
+    "note": "How do symbols mean anything for the system itself?"
+   },
+   {
+    "id": "b_octopus",
+    "type": "2020",
+    "label": "Bender and Koller: the octopus",
+    "note": "Form alone cannot yield meaning"
+   },
+   {
+    "id": "b_wholehog",
+    "type": "2025",
+    "label": "Cappelen and Dever: going whole hog",
+    "note": "Language models as full cognitive agents"
+   },
+   {
+    "id": "q_understanding",
+    "type": "Question",
+    "label": "Do language models understand?",
+    "note": "The open question"
+   }
+  ]
+ }
+]

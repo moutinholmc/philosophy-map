@@ -1,0 +1,552 @@
+[
+ {
+  "id": "m_prol",
+  "title": "Prolegomena: route of the argument",
+  "intro": "High-level block diagram of the Prolegomena; section numbers checked against the Carus translation.",
+  "rows": [
+   [
+    {
+     "t": "Central problem",
+     "s": "Can metaphysics be a science? It turns on: how are synthetic a priori judgments possible? (§§4–5)",
+     "k": "e",
+     "node": "c_synthetic"
+    }
+   ],
+   [
+    {
+     "t": "Method",
+     "s": "Analytic (regressive): start from the sciences taken as actual and ask for their conditions",
+     "k": "a",
+     "node": "b_prol"
+    }
+   ],
+   [
+    {
+     "t": "1. Pure mathematics",
+     "s": "§§6–13 · Sensibility · pure intuitions: space and time",
+     "k": "b",
+     "node": "k_spacetime"
+    }
+   ],
+   [
+    {
+     "t": "2. Pure natural science",
+     "s": "§§14–39 · Understanding · categories and a priori principles",
+     "k": "b",
+     "node": "c_categories"
+    }
+   ],
+   [
+    {
+     "t": "Conditions of possible experience",
+     "s": "Objects can be known as appearances, never as things in themselves (§§30, 34)",
+     "k": "a",
+     "node": "c_phenomena"
+    }
+   ],
+   [
+    {
+     "t": "3. Metaphysics as a natural activity of reason",
+     "s": "§§40–56 · Reason seeks the unconditioned · ideas: soul, world, God",
+     "k": "c",
+     "node": "k_ideas"
+    }
+   ],
+   [
+    {
+     "t": "Illegitimate theoretical use",
+     "s": "Claiming knowledge beyond experience: paralogisms (§§46–49), antinomies (§§50–54), theological idea (§55)",
+     "k": "d",
+     "node": "k_antinomies"
+    },
+    {
+     "t": "Legitimate regulative use",
+     "s": "Systematic unity of knowledge: guidance, not extra objects of knowledge (§§44, 56)",
+     "k": "c",
+     "node": "k_ideas"
+    }
+   ],
+   [
+    {
+     "t": "4. How is metaphysics possible as a science?",
+     "s": "Scholia: only through a complete critique; §§57–60: the bounds of pure reason",
+     "k": "e",
+     "node": "k_limits"
+    }
+   ],
+   [
+    {
+     "t": "Conclusion",
+     "s": "Metaphysics requires critique; theoretical knowledge is bounded by possible experience (§59)",
+     "k": "e",
+     "node": "b_cpr"
+    }
+   ]
+  ],
+  "takeaway": "Mathematics and natural science are possible because experience is structured by our forms of intuition and categories; metaphysics goes wrong when reason treats its ideas as objects of knowledge."
+ },
+ {
+  "id": "m_mind",
+  "title": "Faculties and where the Critique treats them",
+  "intro": "Which faculty does what, and what goes wrong when it oversteps.",
+  "rows": [
+   [
+    {
+     "t": "Sensibility",
+     "s": "Objects are given · forms: space and time · Transcendental Aesthetic, A19/B33",
+     "k": "a",
+     "node": "k_spacetime"
+    }
+   ],
+   [
+    {
+     "t": "Understanding",
+     "s": "Concepts and judgment · twelve categories · Analytic, A64/B89",
+     "k": "b",
+     "node": "c_categories"
+    }
+   ],
+   [
+    {
+     "t": "Experience of objects",
+     "s": "Intuitions plus concepts: thoughts without content are empty, intuitions without concepts are blind (A51/B75)",
+     "k": "e",
+     "node": "k_faculties"
+    }
+   ],
+   [
+    {
+     "t": "Reason",
+     "s": "Seeks the unconditioned · ideas of soul, world, God · Dialectic, A293/B349",
+     "k": "c",
+     "node": "k_ideas"
+    }
+   ],
+   [
+    {
+     "t": "Constitutive",
+     "s": "Categories make experience of objects possible",
+     "k": "b",
+     "node": "c_categories"
+    },
+    {
+     "t": "Regulative",
+     "s": "Ideas guide inquiry toward systematic unity; no knowledge of objects",
+     "k": "c",
+     "node": "k_ideas"
+    },
+    {
+     "t": "Illusion",
+     "s": "Treating ideas as objects: paralogisms, antinomies, ideal",
+     "k": "d",
+     "node": "k_antinomies"
+    }
+   ]
+  ],
+  "takeaway": "Sensibility gives, the understanding thinks, reason seeks completeness; knowledge needs the first two, and the third is legitimate only as a guide."
+ },
+ {
+  "id": "m_pref",
+  "title": "Prefaces A and B: block diagram",
+  "intro": "Preface A (1781) diagnoses the problem and calls the tribunal; Preface B (1787) supplies the method and its consequences. References are A/B page numbers.",
+  "top": [
+   [
+    {
+     "t": "Common problem: can metaphysics be a science?",
+     "s": "Both prefaces start from metaphysics’ failure to find the sure path of a science (A vii–xiv; B vii–xv)",
+     "k": "e",
+     "node": "q_metaphysics"
+    }
+   ]
+  ],
+  "cols": [
+   {
+    "t": "Preface A, 1781: diagnosis and tribunal",
+    "k": "a",
+    "blocks": [
+     {
+      "t": "Reason’s peculiar fate",
+      "s": "Questions it can neither dismiss nor answer (A vii)",
+      "k": "d",
+      "node": "k_fate"
+     },
+     {
+      "t": "Battlefield of endless disputes",
+      "s": "Queen of the sciences, now scorned (A viii); dogmatism, scepticism, Locke’s failed settlement (A ix); indifferentism (A x)",
+      "k": "d",
+      "node": "k_battlefield"
+     },
+     {
+      "t": "The tribunal of reason",
+      "s": "Reason examines itself by its own laws (A xi–xii)",
+      "k": "e",
+      "node": "k_tribunal"
+     },
+     {
+      "t": "Critique of the faculty",
+      "s": "Not of books and systems; sources, extent, limits; claim to completeness (A xii–xiv)",
+      "k": "e",
+      "node": "k_critique"
+     },
+     {
+      "t": "Certainty and clarity",
+      "s": "No opinions a priori; objective and subjective sides of the deduction; discursive, not intuitive, clarity (A xv–xix)",
+      "k": "a",
+      "node": "k_clarity"
+     },
+     {
+      "t": "Inventory and promised system",
+      "s": "The Critique as inventory of reason’s possessions; a system of metaphysics to follow (A xx–xxi)",
+      "k": "a",
+      "node": "k_propaedeutic"
+     }
+    ]
+   },
+   {
+    "t": "Preface B, 1787: method and consequences",
+    "k": "b",
+    "blocks": [
+     {
+      "t": "The sure path of a science",
+      "s": "Logic, mathematics, natural science found it; agreement and steady progress (B vii–xi)",
+      "k": "b",
+      "node": "k_surepath"
+     },
+     {
+      "t": "Reason as judge, not pupil",
+      "s": "Galileo, Torricelli, Stahl: reason sees what it produces by its own plan (B xii–xiv)",
+      "k": "b",
+      "node": "k_judge"
+     },
+     {
+      "t": "Metaphysics still gropes",
+      "s": "Only concepts, no sure path (B xiv–xv)",
+      "k": "d",
+      "node": "q_metaphysics"
+     },
+     {
+      "t": "The Copernican turn",
+      "s": "Objects must conform to our cognition (B xvi–xviii)",
+      "k": "b",
+      "node": "k_copernican"
+     },
+     {
+      "t": "The experiment of pure reason",
+      "s": "As appearances the unconditioned is thinkable without contradiction (B xviii–xxi)",
+      "k": "b",
+      "node": "k_experiment"
+     },
+     {
+      "t": "Treatise on method",
+      "s": "The turn is a hypothesis in the preface, proved in the Critique (B xxii–xxiii, xxii n.)",
+      "k": "b",
+      "node": "k_propaedeutic"
+     },
+     {
+      "t": "Limits protect practical use",
+      "s": "Negative and positive use (B xxiv–xxv); freedom thinkable; room for faith (B xxv–xxx)",
+      "k": "c",
+      "node": "k_faith"
+     },
+     {
+      "t": "Schools and the public",
+      "s": "Critique ends the schools’ monopoly on truths that concern everyone (B xxxi–xxxv)",
+      "k": "c",
+      "node": "k_schools"
+     },
+     {
+      "t": "Dogmatism versus dogmatic procedure",
+      "s": "Wolff as model of rigour, lacking critique first (B xxxv–xxxvii)",
+      "k": "c",
+      "node": "wolff"
+     },
+     {
+      "t": "Changes in this edition",
+      "s": "Scandal of philosophy: proof of the external world (B xxxvii–xliv; B xxxix n.)",
+      "k": "c",
+      "node": "k_scandal"
+     }
+    ]
+   }
+  ],
+  "rows": [
+   [
+    {
+     "t": "Both prefaces agree: critique before system",
+     "s": "Reason must examine itself before it can build metaphysics (A xi–xii; B xxxvi)",
+     "k": "e",
+     "node": "k_critique"
+    }
+   ],
+   [
+    {
+     "t": "Result",
+     "s": "The Critique as propaedeutic to a future system of the metaphysics of nature and of morals (A xxi; B xliii)",
+     "k": "e",
+     "node": "k_propaedeutic"
+    }
+   ]
+  ],
+  "takeaway": "Preface A asks why metaphysics is a battlefield and answers with a tribunal; Preface B turns the answer into a method, the Copernican hypothesis tested by the experiment of pure reason, at the price of limiting knowledge to appearances and with the gain of room for practical faith."
+ },
+ {
+  "id": "m_cpr",
+  "title": "Architecture of the Critique",
+  "intro": "The whole book as three faculties converging. Reference numbers are A/B pages. The Copernican turn and the Canon are marked.",
+  "top": [
+   [
+    {
+     "t": "Central question",
+     "s": "How are synthetic a priori judgments possible? (Introduction, A1/B1; B19)",
+     "k": "e",
+     "node": "c_synthetic"
+    },
+    {
+     "t": "The Copernican turn",
+     "s": "Objects must conform to our cognition, not the reverse (B xvi–xviii)",
+     "k": "e",
+     "node": "k_copernican"
+    }
+   ]
+  ],
+  "cols": [
+   {
+    "t": "Sensibility · Transcendental Aesthetic, A19/B33",
+    "k": "a",
+    "blocks": [
+     {
+      "t": "Space and time",
+      "s": "A priori forms of outer and inner intuition (B37–45; B46–58)",
+      "k": "a",
+      "node": "k_spacetime"
+     },
+     {
+      "t": "Intuitions",
+      "s": "Objects are given to us as appearances, not as things in themselves",
+      "k": "a",
+      "node": "c_phenomena"
+     }
+    ]
+   },
+   {
+    "t": "Understanding · Transcendental Analytic, A64/B89",
+    "k": "b",
+    "blocks": [
+     {
+      "t": "Metaphysical deduction",
+      "s": "The twelve categories derived from the forms of judgment (A66/B91)",
+      "k": "b",
+      "node": "c_categories"
+     },
+     {
+      "t": "Transcendental deduction",
+      "s": "Why the categories apply to objects: the unity of apperception, the “I think” (A84/B116; B131)",
+      "k": "b",
+      "node": "k_faculties"
+     },
+     {
+      "t": "Schematism and Principles",
+      "s": "Categories applied in time; the Analogies answer Hume (A137/B176; A148/B187)",
+      "k": "b",
+      "node": "k_perception"
+     }
+    ]
+   },
+   {
+    "t": "Reason · Transcendental Dialectic, A293/B349",
+    "k": "c",
+    "blocks": [
+     {
+      "t": "Reason seeks the unconditioned",
+      "s": "Ideas of soul, world and God (A321/B377)",
+      "k": "c",
+      "node": "k_ideas"
+     },
+     {
+      "t": "Transcendental illusion",
+      "s": "Paralogisms (soul, A341/B399), Antinomy (world, A405/B432), Ideal (God, A567/B595)",
+      "k": "d",
+      "node": "k_antinomies"
+     },
+     {
+      "t": "Regulative use",
+      "s": "Ideas guide inquiry toward systematic unity, without giving objects (A642/B670)",
+      "k": "c",
+      "node": "k_ideas"
+     }
+    ]
+   }
+  ],
+  "rows": [
+   [
+    {
+     "t": "Possible experience",
+     "s": "Sensibility and understanding together: thoughts without content are empty, intuitions without concepts are blind (A51/B75)",
+     "k": "e",
+     "node": "k_faculties"
+    },
+    {
+     "t": "The limit",
+     "s": "Knowledge only of appearances; things in themselves can be thought, not known (A235/B294)",
+     "k": "e",
+     "node": "c_phenomena"
+    }
+   ],
+   [
+    {
+     "t": "II. Doctrine of Method, A707/B735",
+     "s": "Discipline, Canon, Architectonic, History of pure reason: how reason can regulate its own use",
+     "k": "a",
+     "node": "k_structure"
+    },
+    {
+     "t": "The Canon, A795/B823",
+     "s": "What can I know? What ought I to do? What may I hope? The practical use of reason",
+     "k": "c",
+     "node": "k_ideas"
+    }
+   ],
+   [
+    {
+     "t": "Critical result",
+     "s": "Theoretical knowledge is bounded by possible experience, and things in themselves are not thereby declared unreal. Room is left for freedom and faith (B xxv–xxx)",
+     "k": "e",
+     "node": "k_faith"
+    }
+   ]
+  ],
+  "takeaway": "Sensibility and understanding together make experience of objects possible; reason, unchecked, produces illusion but guides inquiry; the Method shows how reason can discipline itself, and the result is limited knowledge with room for practical use."
+ },
+ {
+  "id": "m_wit",
+  "title": "Wittgenstein: Tractatus and Investigations",
+  "intro": "One question, two answers. Read the columns side by side; the bottom rows show what stays constant and an open question for machines.",
+  "top": [
+   [
+    {
+     "t": "How does language connect with the world, and where does sense end?",
+     "s": "The question behind both books",
+     "k": "e",
+     "node": "q_language"
+    }
+   ]
+  ],
+  "cols": [
+   {
+    "t": "Tractatus, 1921: language as picture",
+    "k": "a",
+    "blocks": [
+     {
+      "t": "Facts",
+      "s": "The world is the totality of facts (1.1)",
+      "k": "a",
+      "node": "w_facts"
+     },
+     {
+      "t": "Picture theory",
+      "s": "A proposition pictures a fact (4.01)",
+      "k": "a",
+      "node": "w_picture"
+     },
+     {
+      "t": "Logical form",
+      "s": "Shared by picture and world, not depictable (2.18; 4.12)",
+      "k": "a",
+      "node": "w_logform"
+     },
+     {
+      "t": "Saying and showing",
+      "s": "What can be shown cannot be said (4.1212)",
+      "k": "e",
+      "node": "w_showsay"
+     },
+     {
+      "t": "Limits of language",
+      "s": "The limits of my language mean the limits of my world (5.6)",
+      "k": "e",
+      "node": "w_limits"
+     },
+     {
+      "t": "The mystical",
+      "s": "Ethics cannot be put into words (6.421; 6.522)",
+      "k": "c",
+      "node": "w_mystical"
+     },
+     {
+      "t": "The ladder; silence",
+      "s": "Throw it away (6.54); be silent (7)",
+      "k": "d",
+      "node": "w_ladder"
+     }
+    ]
+   },
+   {
+    "t": "Investigations, 1953: language as activity",
+    "k": "b",
+    "blocks": [
+     {
+      "t": "Augustine’s picture",
+      "s": "Words name objects: the picture to undo (§1)",
+      "k": "d",
+      "node": "w_augustine"
+     },
+     {
+      "t": "Language games",
+      "s": "Language woven into action (§7; §23)",
+      "k": "b",
+      "node": "w_langgame"
+     },
+     {
+      "t": "Meaning as use",
+      "s": "§43",
+      "k": "b",
+      "node": "w_use"
+     },
+     {
+      "t": "Family resemblance",
+      "s": "No common essence (§66–67)",
+      "k": "b",
+      "node": "w_family"
+     },
+     {
+      "t": "Philosophy as therapy",
+      "s": "Bewitchment; back to everyday use (§109; §116)",
+      "k": "e",
+      "node": "w_therapy"
+     },
+     {
+      "t": "Rule-following",
+      "s": "Obeying a rule is a practice (§201–202)",
+      "k": "b",
+      "node": "w_rules"
+     },
+     {
+      "t": "Private language; forms of life",
+      "s": "No private rules (§243–315); agreement in form of life (§241)",
+      "k": "c",
+      "node": "w_formlife"
+     }
+    ]
+   }
+  ],
+  "rows": [
+   [
+    {
+     "t": "Constant: philosophy as activity, not doctrine",
+     "s": "TLP 4.112; PI §109, §124",
+     "k": "e",
+     "node": "w_therapy"
+    }
+   ],
+   [
+    {
+     "t": "Open question: can a machine follow a rule?",
+     "s": "PI §193, §201–202, §281, §359–360",
+     "k": "c",
+     "node": "q_wmachine"
+    }
+   ]
+  ],
+  "takeaway": "The Tractatus finds the conditions of sense in one hidden logical form; the Investigations finds them in many visible practices. Both treat philosophy as clarification, not as a new theory."
+ }
+]

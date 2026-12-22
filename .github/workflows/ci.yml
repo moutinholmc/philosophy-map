@@ -1,0 +1,27 @@
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate data
+        run: node tools/validate.mjs
+      - name: Build and check docs/index.html is up to date
+        run: |
+          node tools/build.mjs
+          git diff --exit-code docs/index.html || (echo "docs/index.html is out of date: run node tools/build.mjs and commit it" && exit 1)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Browser smoke test
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          python tests/smoke.py

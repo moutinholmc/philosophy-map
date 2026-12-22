@@ -1,0 +1,19 @@
+{
+ "title": "Philosophy Map",
+ "subtitle": "From Kant and Wittgenstein to machine minds",
+ "version": "2.0.0",
+ "critical": [
+  "challenges",
+  "provokes",
+  "inverts",
+  "awakens",
+  "opposes",
+  "critiques",
+  "in tension with",
+  "objection"
+ ],
+ "license": {
+  "code": "MIT",
+  "content": "CC BY 4.0"
+ }
+}

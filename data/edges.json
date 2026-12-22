@@ -1,0 +1,1954 @@
+[
+ {
+  "s": "thales",
+  "t": "heraclitus",
+  "rel": "precedes"
+ },
+ {
+  "s": "thales",
+  "t": "parmenides",
+  "rel": "precedes"
+ },
+ {
+  "s": "thales",
+  "t": "democritus",
+  "rel": "precedes"
+ },
+ {
+  "s": "heraclitus",
+  "t": "plato",
+  "rel": "influences"
+ },
+ {
+  "s": "parmenides",
+  "t": "plato",
+  "rel": "influences"
+ },
+ {
+  "s": "democritus",
+  "t": "epicurus",
+  "rel": "influences"
+ },
+ {
+  "s": "socrates",
+  "t": "plato",
+  "rel": "teacher of"
+ },
+ {
+  "s": "plato",
+  "t": "aristotle",
+  "rel": "teacher of"
+ },
+ {
+  "s": "aristotle",
+  "t": "stoics",
+  "rel": "influences"
+ },
+ {
+  "s": "socrates",
+  "t": "stoics",
+  "rel": "influences"
+ },
+ {
+  "s": "plato",
+  "t": "c_forms",
+  "rel": "develops"
+ },
+ {
+  "s": "aristotle",
+  "t": "c_substance",
+  "rel": "develops"
+ },
+ {
+  "s": "thales",
+  "t": "q_reality",
+  "rel": "raises"
+ },
+ {
+  "s": "heraclitus",
+  "t": "q_reality",
+  "rel": "raises"
+ },
+ {
+  "s": "parmenides",
+  "t": "q_reality",
+  "rel": "raises"
+ },
+ {
+  "s": "socrates",
+  "t": "q_good_life",
+  "rel": "raises"
+ },
+ {
+  "s": "socrates",
+  "t": "q_morality",
+  "rel": "raises"
+ },
+ {
+  "s": "plato",
+  "t": "q_knowledge",
+  "rel": "addresses"
+ },
+ {
+  "s": "plato",
+  "t": "q_reality",
+  "rel": "addresses"
+ },
+ {
+  "s": "aristotle",
+  "t": "q_reality",
+  "rel": "addresses"
+ },
+ {
+  "s": "aristotle",
+  "t": "q_morality",
+  "rel": "addresses"
+ },
+ {
+  "s": "aristotle",
+  "t": "q_good_life",
+  "rel": "addresses"
+ },
+ {
+  "s": "epicurus",
+  "t": "q_good_life",
+  "rel": "addresses"
+ },
+ {
+  "s": "stoics",
+  "t": "q_good_life",
+  "rel": "addresses"
+ },
+ {
+  "s": "stoics",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "sextus",
+  "t": "q_knowledge",
+  "rel": "challenges"
+ },
+ {
+  "s": "plato",
+  "t": "augustine",
+  "rel": "influences"
+ },
+ {
+  "s": "aristotle",
+  "t": "aquinas",
+  "rel": "influences"
+ },
+ {
+  "s": "augustine",
+  "t": "aquinas",
+  "rel": "influences"
+ },
+ {
+  "s": "aquinas",
+  "t": "ockham",
+  "rel": "influences"
+ },
+ {
+  "s": "augustine",
+  "t": "descartes",
+  "rel": "influences"
+ },
+ {
+  "s": "descartes",
+  "t": "spinoza",
+  "rel": "influences"
+ },
+ {
+  "s": "descartes",
+  "t": "leibniz",
+  "rel": "influences"
+ },
+ {
+  "s": "descartes",
+  "t": "locke",
+  "rel": "provokes"
+ },
+ {
+  "s": "descartes",
+  "t": "c_cogito",
+  "rel": "develops"
+ },
+ {
+  "s": "hobbes",
+  "t": "locke",
+  "rel": "influences"
+ },
+ {
+  "s": "locke",
+  "t": "berkeley",
+  "rel": "influences"
+ },
+ {
+  "s": "berkeley",
+  "t": "hume",
+  "rel": "influences"
+ },
+ {
+  "s": "locke",
+  "t": "hume",
+  "rel": "influences"
+ },
+ {
+  "s": "descartes",
+  "t": "q_knowledge",
+  "rel": "addresses"
+ },
+ {
+  "s": "descartes",
+  "t": "q_self",
+  "rel": "raises"
+ },
+ {
+  "s": "locke",
+  "t": "q_knowledge",
+  "rel": "addresses"
+ },
+ {
+  "s": "locke",
+  "t": "q_political",
+  "rel": "addresses"
+ },
+ {
+  "s": "hobbes",
+  "t": "q_political",
+  "rel": "addresses"
+ },
+ {
+  "s": "spinoza",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "spinoza",
+  "t": "q_reality",
+  "rel": "addresses"
+ },
+ {
+  "s": "leibniz",
+  "t": "q_reality",
+  "rel": "addresses"
+ },
+ {
+  "s": "hume",
+  "t": "q_knowledge",
+  "rel": "challenges"
+ },
+ {
+  "s": "hume",
+  "t": "q_causation",
+  "rel": "raises"
+ },
+ {
+  "s": "hume",
+  "t": "q_self",
+  "rel": "challenges"
+ },
+ {
+  "s": "rousseau",
+  "t": "q_political",
+  "rel": "addresses"
+ },
+ {
+  "s": "rousseau",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "hume",
+  "t": "kant",
+  "rel": "awakens"
+ },
+ {
+  "s": "leibniz",
+  "t": "kant",
+  "rel": "influences"
+ },
+ {
+  "s": "rousseau",
+  "t": "kant",
+  "rel": "influences"
+ },
+ {
+  "s": "kant",
+  "t": "q_knowledge",
+  "rel": "synthesises"
+ },
+ {
+  "s": "kant",
+  "t": "q_causation",
+  "rel": "resolves"
+ },
+ {
+  "s": "kant",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "kant",
+  "t": "q_morality",
+  "rel": "addresses"
+ },
+ {
+  "s": "kant",
+  "t": "c_categories",
+  "rel": "develops"
+ },
+ {
+  "s": "kant",
+  "t": "c_synthetic",
+  "rel": "develops"
+ },
+ {
+  "s": "kant",
+  "t": "c_phenomena",
+  "rel": "develops"
+ },
+ {
+  "s": "kant",
+  "t": "c_catimperative",
+  "rel": "develops"
+ },
+ {
+  "s": "c_categories",
+  "t": "c_synthetic",
+  "rel": "requires"
+ },
+ {
+  "s": "c_synthetic",
+  "t": "c_phenomena",
+  "rel": "leads to"
+ },
+ {
+  "s": "c_categories",
+  "t": "c_dialectic",
+  "rel": "overextends into"
+ },
+ {
+  "s": "kant",
+  "t": "fichte",
+  "rel": "influences"
+ },
+ {
+  "s": "kant",
+  "t": "schelling",
+  "rel": "influences"
+ },
+ {
+  "s": "fichte",
+  "t": "schelling",
+  "rel": "influences"
+ },
+ {
+  "s": "fichte",
+  "t": "hegel",
+  "rel": "influences"
+ },
+ {
+  "s": "schelling",
+  "t": "hegel",
+  "rel": "influences"
+ },
+ {
+  "s": "kant",
+  "t": "hegel",
+  "rel": "influences"
+ },
+ {
+  "s": "hegel",
+  "t": "c_dialectic",
+  "rel": "transforms"
+ },
+ {
+  "s": "kant",
+  "t": "schopenhauer",
+  "rel": "influences"
+ },
+ {
+  "s": "schopenhauer",
+  "t": "nietzsche",
+  "rel": "influences"
+ },
+ {
+  "s": "hegel",
+  "t": "marx",
+  "rel": "inverts"
+ },
+ {
+  "s": "hegel",
+  "t": "kierkegaard",
+  "rel": "provokes"
+ },
+ {
+  "s": "kant",
+  "t": "mill",
+  "rel": "influences"
+ },
+ {
+  "s": "aristotle",
+  "t": "mill",
+  "rel": "influences"
+ },
+ {
+  "s": "mill",
+  "t": "q_morality",
+  "rel": "addresses"
+ },
+ {
+  "s": "nietzsche",
+  "t": "q_morality",
+  "rel": "challenges"
+ },
+ {
+  "s": "kierkegaard",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "marx",
+  "t": "q_political",
+  "rel": "addresses"
+ },
+ {
+  "s": "frege",
+  "t": "russell",
+  "rel": "influences"
+ },
+ {
+  "s": "frege",
+  "t": "wittgenstein",
+  "rel": "influences"
+ },
+ {
+  "s": "russell",
+  "t": "wittgenstein",
+  "rel": "influences"
+ },
+ {
+  "s": "frege",
+  "t": "q_language",
+  "rel": "addresses"
+ },
+ {
+  "s": "wittgenstein",
+  "t": "q_language",
+  "rel": "addresses"
+ },
+ {
+  "s": "kant",
+  "t": "husserl",
+  "rel": "influences"
+ },
+ {
+  "s": "husserl",
+  "t": "c_intentionality",
+  "rel": "develops"
+ },
+ {
+  "s": "husserl",
+  "t": "heidegger",
+  "rel": "influences"
+ },
+ {
+  "s": "husserl",
+  "t": "sartre",
+  "rel": "influences"
+ },
+ {
+  "s": "husserl",
+  "t": "merleau",
+  "rel": "influences"
+ },
+ {
+  "s": "heidegger",
+  "t": "c_dasein",
+  "rel": "develops"
+ },
+ {
+  "s": "heidegger",
+  "t": "q_being",
+  "rel": "raises"
+ },
+ {
+  "s": "heidegger",
+  "t": "sartre",
+  "rel": "influences"
+ },
+ {
+  "s": "heidegger",
+  "t": "arendt",
+  "rel": "influences"
+ },
+ {
+  "s": "kant",
+  "t": "arendt",
+  "rel": "influences"
+ },
+ {
+  "s": "sartre",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "merleau",
+  "t": "q_self",
+  "rel": "addresses"
+ },
+ {
+  "s": "arendt",
+  "t": "q_political",
+  "rel": "addresses"
+ },
+ {
+  "s": "arendt",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "q_knowledge",
+  "t": "q_causation",
+  "rel": "leads to"
+ },
+ {
+  "s": "q_knowledge",
+  "t": "q_self",
+  "rel": "entails"
+ },
+ {
+  "s": "q_freedom",
+  "t": "q_morality",
+  "rel": "connects"
+ },
+ {
+  "s": "q_reality",
+  "t": "q_being",
+  "rel": "reformulated as"
+ },
+ {
+  "s": "c_cogito",
+  "t": "q_self",
+  "rel": "grounds"
+ },
+ {
+  "s": "c_forms",
+  "t": "q_knowledge",
+  "rel": "grounds"
+ },
+ {
+  "s": "c_substance",
+  "t": "q_reality",
+  "rel": "grounds"
+ },
+ {
+  "s": "kant",
+  "t": "q_metaphysics",
+  "rel": "asks"
+ },
+ {
+  "s": "kant",
+  "t": "k_fate",
+  "rel": "diagnoses"
+ },
+ {
+  "s": "k_fate",
+  "t": "k_battlefield",
+  "rel": "leads to"
+ },
+ {
+  "s": "k_battlefield",
+  "t": "q_metaphysics",
+  "rel": "raises"
+ },
+ {
+  "s": "k_battlefield",
+  "t": "k_dogmatism",
+  "rel": "begins as"
+ },
+ {
+  "s": "k_dogmatism",
+  "t": "s_scepticism",
+  "rel": "provokes"
+ },
+ {
+  "s": "s_scepticism",
+  "t": "k_indifferentism",
+  "rel": "gives way to"
+ },
+ {
+  "s": "locke",
+  "t": "k_battlefield",
+  "rel": "fails to settle"
+ },
+ {
+  "s": "k_indifferentism",
+  "t": "k_tribunal",
+  "rel": "calls for"
+ },
+ {
+  "s": "k_tribunal",
+  "t": "k_critique",
+  "rel": "instituted as"
+ },
+ {
+  "s": "kant",
+  "t": "k_critique",
+  "rel": "develops"
+ },
+ {
+  "s": "k_critique",
+  "t": "k_clarity",
+  "rel": "demands"
+ },
+ {
+  "s": "q_metaphysics",
+  "t": "k_surepath",
+  "rel": "measured against"
+ },
+ {
+  "s": "aristotle",
+  "t": "k_surepath",
+  "rel": "logic reaches"
+ },
+ {
+  "s": "thales",
+  "t": "k_surepath",
+  "rel": "mathematics reaches"
+ },
+ {
+  "s": "k_surepath",
+  "t": "k_judge",
+  "rel": "in physics"
+ },
+ {
+  "s": "galileo",
+  "t": "k_judge",
+  "rel": "exemplifies"
+ },
+ {
+  "s": "torricelli",
+  "t": "k_judge",
+  "rel": "exemplifies"
+ },
+ {
+  "s": "stahl",
+  "t": "k_judge",
+  "rel": "exemplifies"
+ },
+ {
+  "s": "bacon",
+  "t": "k_judge",
+  "rel": "anticipates"
+ },
+ {
+  "s": "bacon",
+  "t": "galileo",
+  "rel": "inspires"
+ },
+ {
+  "s": "k_judge",
+  "t": "k_copernican",
+  "rel": "model for"
+ },
+ {
+  "s": "copernicus",
+  "t": "k_copernican",
+  "rel": "model for"
+ },
+ {
+  "s": "newton",
+  "t": "copernicus",
+  "rel": "confirms"
+ },
+ {
+  "s": "kant",
+  "t": "k_copernican",
+  "rel": "proposes"
+ },
+ {
+  "s": "k_copernican",
+  "t": "k_experiment",
+  "rel": "tested by"
+ },
+ {
+  "s": "k_experiment",
+  "t": "k_unconditioned",
+  "rel": "resolves"
+ },
+ {
+  "s": "k_experiment",
+  "t": "c_phenomena",
+  "rel": "establishes"
+ },
+ {
+  "s": "k_critique",
+  "t": "k_negpos",
+  "rel": "has"
+ },
+ {
+  "s": "c_phenomena",
+  "t": "k_freedom",
+  "rel": "makes possible"
+ },
+ {
+  "s": "k_negpos",
+  "t": "k_freedom",
+  "rel": "protects"
+ },
+ {
+  "s": "k_freedom",
+  "t": "q_freedom",
+  "rel": "answers"
+ },
+ {
+  "s": "k_freedom",
+  "t": "k_faith",
+  "rel": "leads to"
+ },
+ {
+  "s": "k_faith",
+  "t": "q_morality",
+  "rel": "rests on"
+ },
+ {
+  "s": "k_critique",
+  "t": "k_schools",
+  "rel": "ends monopoly of"
+ },
+ {
+  "s": "leibniz",
+  "t": "wolff",
+  "rel": "systematised by"
+ },
+ {
+  "s": "wolff",
+  "t": "kant",
+  "rel": "trains"
+ },
+ {
+  "s": "wolff",
+  "t": "k_dogmatism",
+  "rel": "exemplifies"
+ },
+ {
+  "s": "kant",
+  "t": "wolff",
+  "rel": "critiques"
+ },
+ {
+  "s": "descartes",
+  "t": "k_scandal",
+  "rel": "provokes"
+ },
+ {
+  "s": "berkeley",
+  "t": "k_scandal",
+  "rel": "provokes"
+ },
+ {
+  "s": "descartes",
+  "t": "s_rationalism",
+  "rel": "member"
+ },
+ {
+  "s": "spinoza",
+  "t": "s_rationalism",
+  "rel": "member"
+ },
+ {
+  "s": "leibniz",
+  "t": "s_rationalism",
+  "rel": "member"
+ },
+ {
+  "s": "wolff",
+  "t": "s_rationalism",
+  "rel": "member"
+ },
+ {
+  "s": "locke",
+  "t": "s_empiricism",
+  "rel": "member"
+ },
+ {
+  "s": "berkeley",
+  "t": "s_empiricism",
+  "rel": "member"
+ },
+ {
+  "s": "hume",
+  "t": "s_empiricism",
+  "rel": "member"
+ },
+ {
+  "s": "sextus",
+  "t": "s_scepticism",
+  "rel": "member"
+ },
+ {
+  "s": "hume",
+  "t": "s_scepticism",
+  "rel": "member"
+ },
+ {
+  "s": "s_rationalism",
+  "t": "k_dogmatism",
+  "rel": "tends toward"
+ },
+ {
+  "s": "s_empiricism",
+  "t": "s_rationalism",
+  "rel": "opposes"
+ },
+ {
+  "s": "kant",
+  "t": "s_rationalism",
+  "rel": "critiques"
+ },
+ {
+  "s": "kant",
+  "t": "s_empiricism",
+  "rel": "critiques"
+ },
+ {
+  "s": "kant",
+  "t": "k_structure",
+  "rel": "writes"
+ },
+ {
+  "s": "kant",
+  "t": "k_faculties",
+  "rel": "develops"
+ },
+ {
+  "s": "kant",
+  "t": "k_spacetime",
+  "rel": "develops"
+ },
+ {
+  "s": "kant",
+  "t": "k_ideas",
+  "rel": "develops"
+ },
+ {
+  "s": "kant",
+  "t": "k_antinomies",
+  "rel": "develops"
+ },
+ {
+  "s": "k_faculties",
+  "t": "k_spacetime",
+  "rel": "sensibility"
+ },
+ {
+  "s": "k_faculties",
+  "t": "c_categories",
+  "rel": "understanding"
+ },
+ {
+  "s": "k_faculties",
+  "t": "k_ideas",
+  "rel": "reason"
+ },
+ {
+  "s": "k_spacetime",
+  "t": "c_synthetic",
+  "rel": "grounds (mathematics)"
+ },
+ {
+  "s": "c_categories",
+  "t": "q_causation",
+  "rel": "answers"
+ },
+ {
+  "s": "k_ideas",
+  "t": "k_antinomies",
+  "rel": "world idea yields"
+ },
+ {
+  "s": "k_antinomies",
+  "t": "k_experiment",
+  "rel": "serves as"
+ },
+ {
+  "s": "k_antinomies",
+  "t": "k_freedom",
+  "rel": "third antinomy"
+ },
+ {
+  "s": "c_dialectic",
+  "t": "k_antinomies",
+  "rel": "includes"
+ },
+ {
+  "s": "k_structure",
+  "t": "k_spacetime",
+  "rel": "Aesthetic"
+ },
+ {
+  "s": "k_structure",
+  "t": "c_categories",
+  "rel": "Analytic"
+ },
+ {
+  "s": "k_structure",
+  "t": "k_ideas",
+  "rel": "Dialectic"
+ },
+ {
+  "s": "frege",
+  "t": "c_synthetic",
+  "rel": "challenges"
+ },
+ {
+  "s": "frege",
+  "t": "k_surepath",
+  "rel": "challenges"
+ },
+ {
+  "s": "leibniz",
+  "t": "frege",
+  "rel": "influences"
+ },
+ {
+  "s": "leibniz",
+  "t": "russell",
+  "rel": "influences"
+ },
+ {
+  "s": "hume",
+  "t": "russell",
+  "rel": "influences"
+ },
+ {
+  "s": "kant",
+  "t": "wittgenstein",
+  "rel": "influences"
+ },
+ {
+  "s": "schopenhauer",
+  "t": "wittgenstein",
+  "rel": "influences"
+ },
+ {
+  "s": "q_language",
+  "t": "q_knowledge",
+  "rel": "connects"
+ },
+ {
+  "s": "k_clarity",
+  "t": "c_categories",
+  "rel": "objective deduction of"
+ },
+ {
+  "s": "k_clarity",
+  "t": "k_copernican",
+  "rel": "in tension with"
+ },
+ {
+  "s": "wolff",
+  "t": "k_clarity",
+  "rel": "models the rigour of"
+ },
+ {
+  "s": "k_clarity",
+  "t": "k_scandal",
+  "rel": "obscurity leads to"
+ },
+ {
+  "s": "kant",
+  "t": "b_cpr",
+  "rel": "writes"
+ },
+ {
+  "s": "kant",
+  "t": "b_prol",
+  "rel": "writes"
+ },
+ {
+  "s": "b_prol",
+  "t": "b_cpr",
+  "rel": "analytic route to"
+ },
+ {
+  "s": "b_cpr",
+  "t": "k_structure",
+  "rel": "organised as"
+ },
+ {
+  "s": "hume",
+  "t": "b_prol",
+  "rel": "dogmatic slumber told in"
+ },
+ {
+  "s": "b_prol",
+  "t": "c_synthetic",
+  "rel": "preamble"
+ },
+ {
+  "s": "b_prol",
+  "t": "k_spacetime",
+  "rel": "part 1"
+ },
+ {
+  "s": "b_prol",
+  "t": "c_categories",
+  "rel": "part 2"
+ },
+ {
+  "s": "b_prol",
+  "t": "k_ideas",
+  "rel": "part 3"
+ },
+ {
+  "s": "b_prol",
+  "t": "k_limits",
+  "rel": "part 4"
+ },
+ {
+  "s": "b_prol",
+  "t": "k_clarity",
+  "rel": "answers the reception of"
+ },
+ {
+  "s": "b_prol",
+  "t": "k_perception",
+  "rel": "§§18–22"
+ },
+ {
+  "s": "b_prol",
+  "t": "k_prescribes",
+  "rel": "§36"
+ },
+ {
+  "s": "k_perception",
+  "t": "c_categories",
+  "rel": "requires"
+ },
+ {
+  "s": "k_perception",
+  "t": "q_causation",
+  "rel": "light route to Second Analogy"
+ },
+ {
+  "s": "hume",
+  "t": "k_perception",
+  "rel": "answered by"
+ },
+ {
+  "s": "k_prescribes",
+  "t": "k_copernican",
+  "rel": "expresses"
+ },
+ {
+  "s": "k_limits",
+  "t": "c_phenomena",
+  "rel": "draws the boundary of"
+ },
+ {
+  "s": "democritus",
+  "t": "aristotle",
+  "rel": "criticised by"
+ },
+ {
+  "s": "democritus",
+  "t": "q_reality",
+  "rel": "addresses"
+ },
+ {
+  "s": "epicurus",
+  "t": "q_freedom",
+  "rel": "atomic swerve"
+ },
+ {
+  "s": "epicurus",
+  "t": "stoics",
+  "rel": "rival of"
+ },
+ {
+  "s": "sextus",
+  "t": "hume",
+  "rel": "anticipates"
+ },
+ {
+  "s": "sextus",
+  "t": "descartes",
+  "rel": "doubt revived by"
+ },
+ {
+  "s": "ockham",
+  "t": "s_empiricism",
+  "rel": "prepares"
+ },
+ {
+  "s": "ockham",
+  "t": "q_reality",
+  "rel": "nominalist answer to"
+ },
+ {
+  "s": "copernicus",
+  "t": "galileo",
+  "rel": "confirmed by"
+ },
+ {
+  "s": "bacon",
+  "t": "s_empiricism",
+  "rel": "founds"
+ },
+ {
+  "s": "bacon",
+  "t": "locke",
+  "rel": "influences"
+ },
+ {
+  "s": "galileo",
+  "t": "newton",
+  "rel": "influences"
+ },
+ {
+  "s": "galileo",
+  "t": "torricelli",
+  "rel": "teacher of"
+ },
+ {
+  "s": "hobbes",
+  "t": "rousseau",
+  "rel": "provokes"
+ },
+ {
+  "s": "hobbes",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "torricelli",
+  "t": "k_surepath",
+  "rel": "natural science reaches"
+ },
+ {
+  "s": "stahl",
+  "t": "k_surepath",
+  "rel": "chemistry reaches"
+ },
+ {
+  "s": "newton",
+  "t": "kant",
+  "rel": "influences"
+ },
+ {
+  "s": "newton",
+  "t": "k_spacetime",
+  "rel": "absolute space criticised in"
+ },
+ {
+  "s": "newton",
+  "t": "leibniz",
+  "rel": "disputes with"
+ },
+ {
+  "s": "kierkegaard",
+  "t": "heidegger",
+  "rel": "influences"
+ },
+ {
+  "s": "kierkegaard",
+  "t": "sartre",
+  "rel": "influences"
+ },
+ {
+  "s": "arendt",
+  "t": "marx",
+  "rel": "critiques"
+ },
+ {
+  "s": "rousseau",
+  "t": "marx",
+  "rel": "influences"
+ },
+ {
+  "s": "nietzsche",
+  "t": "heidegger",
+  "rel": "influences"
+ },
+ {
+  "s": "nietzsche",
+  "t": "sartre",
+  "rel": "influences"
+ },
+ {
+  "s": "heidegger",
+  "t": "merleau",
+  "rel": "influences"
+ },
+ {
+  "s": "merleau",
+  "t": "c_intentionality",
+  "rel": "develops"
+ },
+ {
+  "s": "augustine",
+  "t": "q_self",
+  "rel": "addresses"
+ },
+ {
+  "s": "augustine",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "aquinas",
+  "t": "q_reality",
+  "rel": "addresses"
+ },
+ {
+  "s": "aquinas",
+  "t": "q_morality",
+  "rel": "addresses"
+ },
+ {
+  "s": "heraclitus",
+  "t": "hegel",
+  "rel": "anticipates"
+ },
+ {
+  "s": "heraclitus",
+  "t": "nietzsche",
+  "rel": "influences"
+ },
+ {
+  "s": "parmenides",
+  "t": "democritus",
+  "rel": "answered by"
+ },
+ {
+  "s": "parmenides",
+  "t": "c_substance",
+  "rel": "prepares"
+ },
+ {
+  "s": "fichte",
+  "t": "q_self",
+  "rel": "addresses"
+ },
+ {
+  "s": "fichte",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "schelling",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "schelling",
+  "t": "kierkegaard",
+  "rel": "influences"
+ },
+ {
+  "s": "schopenhauer",
+  "t": "q_reality",
+  "rel": "addresses"
+ },
+ {
+  "s": "mill",
+  "t": "c_catimperative",
+  "rel": "challenges"
+ },
+ {
+  "s": "hume",
+  "t": "mill",
+  "rel": "influences"
+ },
+ {
+  "s": "sartre",
+  "t": "q_self",
+  "rel": "addresses"
+ },
+ {
+  "s": "locke",
+  "t": "rousseau",
+  "rel": "influences"
+ },
+ {
+  "s": "leibniz",
+  "t": "k_psr",
+  "rel": "develops"
+ },
+ {
+  "s": "k_psr",
+  "t": "q_something",
+  "rel": "asks"
+ },
+ {
+  "s": "q_something",
+  "t": "q_reality",
+  "rel": "connects"
+ },
+ {
+  "s": "k_psr",
+  "t": "s_rationalism",
+  "rel": "exemplifies"
+ },
+ {
+  "s": "wolff",
+  "t": "k_psr",
+  "rel": "systematises"
+ },
+ {
+  "s": "k_psr",
+  "t": "k_antinomies",
+  "rel": "necessary being: fourth antinomy"
+ },
+ {
+  "s": "k_psr",
+  "t": "k_ideas",
+  "rel": "theological idea"
+ },
+ {
+  "s": "kant",
+  "t": "k_psr",
+  "rel": "critiques"
+ },
+ {
+  "s": "kant",
+  "t": "k_synthesis",
+  "rel": "develops"
+ },
+ {
+  "s": "k_faculties",
+  "t": "k_synthesis",
+  "rel": "sensibility + understanding"
+ },
+ {
+  "s": "k_synthesis",
+  "t": "c_categories",
+  "rel": "gives rise to"
+ },
+ {
+  "s": "k_synthesis",
+  "t": "k_spacetime",
+  "rel": "manifold of pure intuition"
+ },
+ {
+  "s": "kant",
+  "t": "k_schematism",
+  "rel": "develops"
+ },
+ {
+  "s": "c_categories",
+  "t": "k_schematism",
+  "rel": "applied through"
+ },
+ {
+  "s": "k_schematism",
+  "t": "k_spacetime",
+  "rel": "time as the medium"
+ },
+ {
+  "s": "k_schematism",
+  "t": "q_causation",
+  "rel": "succession by a rule"
+ },
+ {
+  "s": "k_critique",
+  "t": "k_propaedeutic",
+  "rel": "is a"
+ },
+ {
+  "s": "k_propaedeutic",
+  "t": "k_surepath",
+  "rel": "prepares"
+ },
+ {
+  "s": "k_copernican",
+  "t": "k_propaedeutic",
+  "rel": "is the method of"
+ },
+ {
+  "s": "k_propaedeutic",
+  "t": "b_cpr",
+  "rel": "describes"
+ },
+ {
+  "s": "wittgenstein",
+  "t": "b_tlp",
+  "rel": "writes"
+ },
+ {
+  "s": "wittgenstein",
+  "t": "b_pi",
+  "rel": "writes"
+ },
+ {
+  "s": "b_tlp",
+  "t": "w_facts",
+  "rel": "opens with"
+ },
+ {
+  "s": "b_pi",
+  "t": "w_augustine",
+  "rel": "opens with"
+ },
+ {
+  "s": "w_facts",
+  "t": "w_picture",
+  "rel": "pictured by"
+ },
+ {
+  "s": "w_picture",
+  "t": "w_logform",
+  "rel": "requires"
+ },
+ {
+  "s": "w_logform",
+  "t": "w_showsay",
+  "rel": "shows itself"
+ },
+ {
+  "s": "w_truthfn",
+  "t": "w_logform",
+  "rel": "articulates"
+ },
+ {
+  "s": "w_showsay",
+  "t": "w_limits",
+  "rel": "marks"
+ },
+ {
+  "s": "w_limits",
+  "t": "w_subject",
+  "rel": "drawn by"
+ },
+ {
+  "s": "w_showsay",
+  "t": "w_mystical",
+  "rel": "includes"
+ },
+ {
+  "s": "w_mystical",
+  "t": "w_ladder",
+  "rel": "leads to"
+ },
+ {
+  "s": "w_langgame",
+  "t": "w_augustine",
+  "rel": "critiques"
+ },
+ {
+  "s": "w_langgame",
+  "t": "w_use",
+  "rel": "shows"
+ },
+ {
+  "s": "w_use",
+  "t": "w_picture",
+  "rel": "critiques"
+ },
+ {
+  "s": "w_family",
+  "t": "w_truthfn",
+  "rel": "critiques"
+ },
+ {
+  "s": "w_use",
+  "t": "w_family",
+  "rel": "leads to"
+ },
+ {
+  "s": "w_therapy",
+  "t": "w_ladder",
+  "rel": "continues"
+ },
+ {
+  "s": "w_grammar",
+  "t": "w_logform",
+  "rel": "replaces"
+ },
+ {
+  "s": "w_therapy",
+  "t": "w_grammar",
+  "rel": "works through"
+ },
+ {
+  "s": "w_use",
+  "t": "w_rules",
+  "rel": "raises"
+ },
+ {
+  "s": "w_rules",
+  "t": "w_private",
+  "rel": "grounds"
+ },
+ {
+  "s": "w_rules",
+  "t": "w_formlife",
+  "rel": "rests on"
+ },
+ {
+  "s": "w_langgame",
+  "t": "w_formlife",
+  "rel": "part of"
+ },
+ {
+  "s": "w_private",
+  "t": "w_subject",
+  "rel": "critiques"
+ },
+ {
+  "s": "w_private",
+  "t": "descartes",
+  "rel": "critiques"
+ },
+ {
+  "s": "frege",
+  "t": "w_picture",
+  "rel": "context principle"
+ },
+ {
+  "s": "frege",
+  "t": "w_truthfn",
+  "rel": "logic"
+ },
+ {
+  "s": "russell",
+  "t": "w_truthfn",
+  "rel": "logic"
+ },
+ {
+  "s": "russell",
+  "t": "b_tlp",
+  "rel": "introduction (1922)"
+ },
+ {
+  "s": "schopenhauer",
+  "t": "w_subject",
+  "rel": "influences"
+ },
+ {
+  "s": "kant",
+  "t": "w_limits",
+  "rel": "limits of reason, then of language"
+ },
+ {
+  "s": "w_limits",
+  "t": "k_critique",
+  "rel": "parallels"
+ },
+ {
+  "s": "w_subject",
+  "t": "q_self",
+  "rel": "answers"
+ },
+ {
+  "s": "w_picture",
+  "t": "q_language",
+  "rel": "answers"
+ },
+ {
+  "s": "w_use",
+  "t": "q_language",
+  "rel": "answers"
+ },
+ {
+  "s": "wittgenstein",
+  "t": "vienna_circle",
+  "rel": "meets (1927–29)"
+ },
+ {
+  "s": "vienna_circle",
+  "t": "b_tlp",
+  "rel": "reads as manifesto"
+ },
+ {
+  "s": "carnap",
+  "t": "vienna_circle",
+  "rel": "member"
+ },
+ {
+  "s": "carnap",
+  "t": "q_metaphysics",
+  "rel": "eliminates"
+ },
+ {
+  "s": "ramsey",
+  "t": "b_tlp",
+  "rel": "translates, then criticises"
+ },
+ {
+  "s": "wittgenstein",
+  "t": "anscombe",
+  "rel": "teaches"
+ },
+ {
+  "s": "anscombe",
+  "t": "b_pi",
+  "rel": "translates"
+ },
+ {
+  "s": "kripke",
+  "t": "w_rules",
+  "rel": "sceptical reading"
+ },
+ {
+  "s": "kripke",
+  "t": "w_private",
+  "rel": "reads via §201"
+ },
+ {
+  "s": "w_rules",
+  "t": "q_wmachine",
+  "rel": "raises"
+ },
+ {
+  "s": "w_formlife",
+  "t": "q_wmachine",
+  "rel": "bears on"
+ },
+ {
+  "s": "kant",
+  "t": "k_ithink",
+  "rel": "develops"
+ },
+ {
+  "s": "k_ithink",
+  "t": "k_synthesis",
+  "rel": "unifies"
+ },
+ {
+  "s": "k_ithink",
+  "t": "c_categories",
+  "rel": "grounds"
+ },
+ {
+  "s": "k_ithink",
+  "t": "k_paralogisms",
+  "rel": "misread as a soul in"
+ },
+ {
+  "s": "c_cogito",
+  "t": "k_paralogisms",
+  "rel": "criticised in"
+ },
+ {
+  "s": "k_ideas",
+  "t": "k_paralogisms",
+  "rel": "soul: treated in"
+ },
+ {
+  "s": "k_paralogisms",
+  "t": "q_self",
+  "rel": "addresses"
+ },
+ {
+  "s": "hume",
+  "t": "k_ithink",
+  "rel": "answered by"
+ },
+ {
+  "s": "lovelace",
+  "t": "turing",
+  "rel": "objection answered by"
+ },
+ {
+  "s": "turing",
+  "t": "c_turingtest",
+  "rel": "develops"
+ },
+ {
+  "s": "turing",
+  "t": "q_machines_think",
+  "rel": "raises"
+ },
+ {
+  "s": "turing",
+  "t": "c_ctm",
+  "rel": "influences"
+ },
+ {
+  "s": "putnam",
+  "t": "c_functionalism",
+  "rel": "develops"
+ },
+ {
+  "s": "fodor",
+  "t": "c_ctm",
+  "rel": "develops"
+ },
+ {
+  "s": "searle",
+  "t": "c_chineseroom",
+  "rel": "develops"
+ },
+ {
+  "s": "c_chineseroom",
+  "t": "c_ctm",
+  "rel": "challenges"
+ },
+ {
+  "s": "c_chineseroom",
+  "t": "c_functionalism",
+  "rel": "challenges"
+ },
+ {
+  "s": "c_chineseroom",
+  "t": "c_turingtest",
+  "rel": "challenges"
+ },
+ {
+  "s": "dennett",
+  "t": "c_intstance",
+  "rel": "develops"
+ },
+ {
+  "s": "dennett",
+  "t": "c_chineseroom",
+  "rel": "critiques"
+ },
+ {
+  "s": "c_intstance",
+  "t": "q_understanding",
+  "rel": "addresses"
+ },
+ {
+  "s": "nagel",
+  "t": "c_hardproblem",
+  "rel": "anticipates"
+ },
+ {
+  "s": "chalmers",
+  "t": "c_hardproblem",
+  "rel": "develops"
+ },
+ {
+  "s": "chalmers",
+  "t": "c_4e",
+  "rel": "develops"
+ },
+ {
+  "s": "clark",
+  "t": "c_4e",
+  "rel": "develops"
+ },
+ {
+  "s": "clark",
+  "t": "c_predictive",
+  "rel": "develops"
+ },
+ {
+  "s": "helmholtz",
+  "t": "c_predictive",
+  "rel": "anticipates"
+ },
+ {
+  "s": "harnad",
+  "t": "c_grounding",
+  "rel": "develops"
+ },
+ {
+  "s": "c_grounding",
+  "t": "c_chineseroom",
+  "rel": "reframes"
+ },
+ {
+  "s": "b_octopus",
+  "t": "c_grounding",
+  "rel": "applies to language models"
+ },
+ {
+  "s": "b_octopus",
+  "t": "q_understanding",
+  "rel": "answers no"
+ },
+ {
+  "s": "b_wholehog",
+  "t": "q_understanding",
+  "rel": "answers yes"
+ },
+ {
+  "s": "b_wholehog",
+  "t": "c_grounding",
+  "rel": "denies necessity of"
+ },
+ {
+  "s": "b_wholehog",
+  "t": "c_4e",
+  "rel": "in tension with"
+ },
+ {
+  "s": "dreyfus",
+  "t": "s_gofai",
+  "rel": "critiques"
+ },
+ {
+  "s": "s_gofai",
+  "t": "c_ctm",
+  "rel": "assumes"
+ },
+ {
+  "s": "s_connectionism",
+  "t": "s_gofai",
+  "rel": "in tension with"
+ },
+ {
+  "s": "fodor",
+  "t": "s_connectionism",
+  "rel": "critiques"
+ },
+ {
+  "s": "s_connectionism",
+  "t": "q_understanding",
+  "rel": "raises"
+ },
+ {
+  "s": "shanahan",
+  "t": "q_understanding",
+  "rel": "urges care on"
+ },
+ {
+  "s": "b_butlin",
+  "t": "q_ai_conscious",
+  "rel": "addresses"
+ },
+ {
+  "s": "chalmers",
+  "t": "q_ai_conscious",
+  "rel": "addresses"
+ },
+ {
+  "s": "searle",
+  "t": "q_ai_conscious",
+  "rel": "answers no"
+ },
+ {
+  "s": "c_hardproblem",
+  "t": "q_ai_conscious",
+  "rel": "complicates"
+ },
+ {
+  "s": "c_functionalism",
+  "t": "q_ai_conscious",
+  "rel": "allows in principle"
+ },
+ {
+  "s": "q_machines_think",
+  "t": "q_understanding",
+  "rel": "narrows to"
+ },
+ {
+  "s": "descartes",
+  "t": "q_machines_think",
+  "rel": "answers no",
+  "note": "Discourse on Method, Part V (1637): a machine might utter words, even in response to bodily actions, but could never arrange them to answer the sense of whatever is said in its presence, as even the dullest human can. An early version of a language test for thought, with the opposite verdict to Turing’s.",
+  "bridge": true
+ },
+ {
+  "s": "hobbes",
+  "t": "c_ctm",
+  "rel": "anticipates",
+  "note": "Leviathan I.5 (1651): reason “is nothing but reckoning, that is adding and subtracting”, of the consequences of general names. Haugeland called Hobbes the grandfather of AI.",
+  "bridge": true
+ },
+ {
+  "s": "leibniz",
+  "t": "c_chineseroom",
+  "rel": "anticipates",
+  "note": "Monadology §17 (1714): imagine a thinking machine enlarged until we could enter it as into a mill; inside we would find only parts pushing one another, never anything that explains a perception. The ancestor of arguments that mechanism alone cannot explain mind.",
+  "bridge": true
+ },
+ {
+  "s": "ryle",
+  "t": "descartes",
+  "rel": "critiques",
+  "note": "The Concept of Mind (1949), ch. 1: the Cartesian “official doctrine” of mind and body is “the dogma of the Ghost in the Machine”, and rests on a category mistake.",
+  "bridge": true
+ },
+ {
+  "s": "searle",
+  "t": "c_intentionality",
+  "rel": "defends intrinsic",
+  "note": "Searle takes up the Brentano–Husserl notion of intentionality (directedness) and holds that brains have it intrinsically, while symbols in a computer have it only as observers ascribe it.",
+  "bridge": true
+ },
+ {
+  "s": "k_faculties",
+  "t": "c_grounding",
+  "rel": "parallel",
+  "note": "Kant: „Gedanken ohne Inhalt sind leer, Anschauungen ohne Begriffe sind blind“ (A51/B75): thoughts without content are empty, intuitions without concepts are blind. Concepts need something given to apply to. The grounding problem asks the same of a machine’s symbols: what is given to it, and is text enough?",
+  "bridge": true
+ },
+ {
+  "s": "k_copernican",
+  "t": "c_predictive",
+  "rel": "echoed in",
+  "note": "Kant’s turn makes objects conform to the structure of cognition (B xvi–xviii). Predictive processing makes perception depend on the system’s own prior model; Swanson (2016) traces the paradigm back to Kant through Helmholtz. A parallel, not an identity: Kant’s forms are a priori, a model’s priors are learned.",
+  "bridge": true
+ },
+ {
+  "s": "kant",
+  "t": "helmholtz",
+  "rel": "influences",
+  "note": "Helmholtz engaged Kant’s theory of space and of the conditions of experience, and recast parts of it as physiology, while rejecting the a priori status of Euclidean geometry.",
+  "bridge": true
+ },
+ {
+  "s": "wittgenstein",
+  "t": "turing",
+  "rel": "lectures attended by",
+  "note": "Turing took part in Wittgenstein’s 1939 Cambridge lectures on the foundations of mathematics, and the two argued over whether a hidden contradiction in a calculus matters if no one finds it.",
+  "bridge": true
+ },
+ {
+  "s": "q_wmachine",
+  "t": "q_machines_think",
+  "rel": "reframes",
+  "note": "PI §§359–360: „Könnte eine Maschine denken?“ Wittgenstein treats the reply „Aber eine Maschine kann doch nicht denken!“ (but surely a machine cannot think) as a remark about how we use “think”, said of humans and what is like them (§281), not as an empirical finding. So the question becomes which uses of the word we extend, and why.",
+  "bridge": true
+ },
+ {
+  "s": "c_turingtest",
+  "t": "q_wmachine",
+  "rel": "contrast",
+  "note": "Turing replaces a vague question with a behavioural criterion. Wittgenstein also ties mental concepts to behaviour, but to a whole form of life and to living beings and what resembles them (PI §281), not to performance in one test.",
+  "bridge": true
+ },
+ {
+  "s": "w_rules",
+  "t": "dreyfus",
+  "rel": "regress argued by",
+  "note": "Dreyfus uses the rule-following regress (PI §§198–201: any rule needs interpreting, and interpretations need further rules) against the programme of formalising intelligence as explicit rules: the regress is stopped by trained practice, not by more rules.",
+  "bridge": true
+ },
+ {
+  "s": "heidegger",
+  "t": "dreyfus",
+  "rel": "influences",
+  "note": "Being and Time on ready-to-hand equipment and being-in-the-world is Dreyfus’s main resource: skilled coping comes before detached representation.",
+  "bridge": true
+ },
+ {
+  "s": "merleau",
+  "t": "dreyfus",
+  "rel": "influences",
+  "note": "Phenomenology of Perception on the lived body and motor intentionality supplies Dreyfus’s account of embodied skill.",
+  "bridge": true
+ },
+ {
+  "s": "merleau",
+  "t": "c_4e",
+  "rel": "influences",
+  "note": "Varela, Thompson and Rosch (The Embodied Mind, 1991) took Merleau-Ponty as a founding source for embodied cognitive science.",
+  "bridge": true
+ },
+ {
+  "s": "w_private",
+  "t": "shanahan",
+  "rel": "used by",
+  "note": "Embodiment and the Inner Life (2010) opens by introducing Wittgenstein’s private language remarks, to dissolve the inner/outer dualism before offering a scientific account of consciousness.",
+  "bridge": true
+ }
+]

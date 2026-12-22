@@ -1,0 +1,2751 @@
+[
+ {
+  "id": "thales",
+  "name": "Thales",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "desc": "Sought a single explanatory principle (archē) behind natural phenomena — water as the origin of all things. The shift from myth to rational explanation.",
+  "concepts": [
+   "Archē",
+   "Nature",
+   "Water"
+  ],
+  "questions": [],
+  "ref": "Critique of Pure Reason, B xi",
+  "works": [
+   "No surviving writings; reported by Aristotle"
+  ],
+  "impact": "Often called the first philosopher: explained nature by a natural principle rather than by myth, starting rational inquiry.",
+  "years": [
+   -624,
+   -546
+  ]
+ },
+ {
+  "id": "heraclitus",
+  "name": "Heraclitus",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "desc": "Reality is flux, ordered by a logos — a rational structure within perpetual change. Opposites are unified, and conflict is productive.",
+  "concepts": [
+   "Logos",
+   "Flux",
+   "Unity of opposites"
+  ],
+  "questions": [
+   "How can reality be both changing and intelligible?"
+  ],
+  "works": [
+   "Fragments (surviving quotations)"
+  ],
+  "impact": "Made change and the unity of opposites central problems; Hegel’s dialectic and Nietzsche’s becoming look back to him.",
+  "years": [
+   -535,
+   -475
+  ]
+ },
+ {
+  "id": "parmenides",
+  "name": "Parmenides",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "desc": "Being is one, unchanging, and whole. Change and multiplicity are illusory. What-is-not cannot be thought or spoken.",
+  "concepts": [
+   "Being",
+   "Appearance",
+   "The Way of Truth"
+  ],
+  "questions": [
+   "Can what-is-not be thought?"
+  ],
+  "works": [
+   "On Nature (poem, fragments)"
+  ],
+  "impact": "His argument that being cannot change or come from nothing set the problem that Plato, Aristotle and the atomists answered.",
+  "years": [
+   -515,
+   -450
+  ]
+ },
+ {
+  "id": "democritus",
+  "name": "Democritus",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "desc": "Atomism: reality is indivisible particles moving in void. All change is rearrangement. A materialist response to Parmenides.",
+  "concepts": [
+   "Atoms",
+   "Void",
+   "Mechanism"
+  ],
+  "questions": [],
+  "works": [
+   "Fragments; atomism reported by Aristotle"
+  ],
+  "impact": "The first systematic materialist account of nature; taken up by Epicurus and revived in early modern science.",
+  "years": [
+   -460,
+   -370
+  ]
+ },
+ {
+  "id": "socrates",
+  "name": "Socrates",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Ethics",
+  "desc": "Inquiry through relentless questioning. Claimed to know nothing. Sought definitions of virtue, justice, courage. The examined life.",
+  "concepts": [
+   "Elenchus",
+   "Virtue",
+   "Examined life",
+   "Irony"
+  ],
+  "questions": [
+   "What is the good life?",
+   "Can virtue be taught?"
+  ],
+  "works": [
+   "No writings; known through Plato and Xenophon"
+  ],
+  "impact": "Made ethical questioning and the examined life the centre of philosophy; his method of cross-examination shaped everything after.",
+  "years": [
+   -470,
+   -399
+  ]
+ },
+ {
+  "id": "plato",
+  "name": "Plato",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Epistemology",
+  "desc": "Theory of Forms: genuine knowledge (epistēmē) is of eternal, unchanging realities behind appearances. The cave allegory.",
+  "concepts": [
+   "Forms",
+   "Epistēmē",
+   "Doxa",
+   "Cave allegory",
+   "Recollection"
+  ],
+  "questions": [
+   "What is genuine knowledge?",
+   "What is justice?"
+  ],
+  "works": [
+   "Republic",
+   "Phaedo",
+   "Meno",
+   "Theaetetus"
+  ],
+  "impact": "Founder of the Academy; the Forms, the soul and the just state set the agenda for metaphysics, epistemology and political thought.",
+  "years": [
+   -428,
+   -348
+  ]
+ },
+ {
+  "id": "aristotle",
+  "name": "Aristotle",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "desc": "Systematic inquiry into being, causation, logic, nature, ethics, politics. Substance and form, four causes, the virtues as excellences of character.",
+  "concepts": [
+   "Substance",
+   "Four causes",
+   "Hylomorphism",
+   "Virtue",
+   "Eudaimonia",
+   "Actuality/potentiality",
+   "Syllogism"
+  ],
+  "questions": [
+   "What is being?",
+   "What makes an action virtuous?"
+  ],
+  "ref": "Critique of Pure Reason, B viii",
+  "works": [
+   "Metaphysics",
+   "Nicomachean Ethics",
+   "Organon",
+   "Physics"
+  ],
+  "impact": "Founded logic and much of science; his categories, causes and virtue ethics dominated thought for two millennia.",
+  "years": [
+   -384,
+   -322
+  ]
+ },
+ {
+  "id": "epicurus",
+  "name": "Epicurus",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Ethics",
+  "desc": "Pleasure (ataraxia — tranquility) as the highest good. Atomic physics from Democritus. Freedom from fear of death and the gods.",
+  "concepts": [
+   "Ataraxia",
+   "Pleasure",
+   "Atomic swerve"
+  ],
+  "questions": [
+   "What is the good life?"
+  ],
+  "works": [
+   "Letter to Menoeceus",
+   "Principal Doctrines"
+  ],
+  "impact": "Pleasure as freedom from pain and fear; a major source of ancient naturalism and, through Lucretius, of early modern thought.",
+  "years": [
+   -341,
+   -270
+  ]
+ },
+ {
+  "id": "stoics",
+  "name": "Stoics",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Ethics",
+  "desc": "Virtue as the sole good. Living according to nature and reason. What is \"up to us\" versus what is not. Epictetus, Seneca, Marcus Aurelius.",
+  "concepts": [
+   "Apatheia",
+   "Logos",
+   "Virtue",
+   "Dichotomy of control"
+  ],
+  "questions": [
+   "How should we live?",
+   "What is within our control?"
+  ],
+  "works": [
+   "Epictetus: Discourses",
+   "Seneca: Letters",
+   "Marcus Aurelius: Meditations"
+  ],
+  "impact": "Taught virtue and control over one’s own judgments; influenced Roman law, early Christianity and modern ideas of rational self-command.",
+  "years": [
+   -334,
+   180
+  ]
+ },
+ {
+  "id": "sextus",
+  "name": "Sextus Empiricus",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Epistemology",
+  "desc": "Pyrrhonian scepticism: suspension of judgment on all matters beyond appearance. No dogmatic claim about reality is justified.",
+  "concepts": [
+   "Epochē",
+   "Suspension of judgment"
+  ],
+  "questions": [
+   "Can any belief be rationally justified?"
+  ],
+  "works": [
+   "Outlines of Pyrrhonism",
+   "Against the Mathematicians"
+  ],
+  "impact": "Preserved ancient scepticism; its rediscovery in the sixteenth century fed Montaigne, Descartes’ doubt and Hume.",
+  "years": [
+   160,
+   210
+  ]
+ },
+ {
+  "id": "augustine",
+  "name": "Augustine",
+  "type": "philosopher",
+  "period": "Medieval",
+  "domain": "Metaphysics",
+  "desc": "Christian Platonism. Inner self, divine illumination, the problem of evil, the nature of time.",
+  "concepts": [
+   "Inner self",
+   "Time",
+   "Divine illumination",
+   "Free will"
+  ],
+  "questions": [
+   "How is certainty grounded?",
+   "What is time?"
+  ],
+  "works": [
+   "Confessions",
+   "City of God",
+   "On the Trinity"
+  ],
+  "impact": "Joined Platonism to Christian doctrine; shaped medieval thought, Western ideas of the will and the inner self, and anticipated Descartes’ cogito.",
+  "years": [
+   354,
+   430
+  ]
+ },
+ {
+  "id": "aquinas",
+  "name": "Thomas Aquinas",
+  "type": "philosopher",
+  "period": "Medieval",
+  "domain": "Metaphysics",
+  "desc": "Synthesis of Aristotle and Christian theology. Five ways of demonstrating God. Natural law. Faith and reason.",
+  "concepts": [
+   "Act/potency",
+   "Natural law",
+   "Five ways",
+   "Faith and reason"
+  ],
+  "questions": [
+   "How can reason and faith relate?"
+  ],
+  "works": [
+   "Summa Theologiae",
+   "Summa contra Gentiles"
+  ],
+  "impact": "The great medieval synthesis of Aristotle and Christianity; his natural law and arguments about God remain central in Catholic thought.",
+  "years": [
+   1225,
+   1274
+  ]
+ },
+ {
+  "id": "ockham",
+  "name": "William of Ockham",
+  "type": "philosopher",
+  "period": "Medieval",
+  "domain": "Epistemology",
+  "desc": "Nominalism: universals do not exist independently. Ockham's razor — do not multiply entities beyond necessity.",
+  "concepts": [
+   "Nominalism",
+   "Parsimony",
+   "Universals"
+  ],
+  "questions": [
+   "Do universals exist?"
+  ],
+  "works": [
+   "Summa Logicae",
+   "Quodlibeta"
+  ],
+  "impact": "Nominalism and the razor of parsimony helped dissolve scholastic realism and prepared early modern empiricism.",
+  "years": [
+   1287,
+   1347
+  ]
+ },
+ {
+  "id": "descartes",
+  "name": "René Descartes",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Epistemology",
+  "desc": "Methodic doubt as the path to certainty. \"I think, therefore I am.\" Rationalism: innate ideas, mind-body dualism.",
+  "concepts": [
+   "Cogito",
+   "Methodic doubt",
+   "Innate ideas",
+   "Substance dualism",
+   "Clear and distinct ideas"
+  ],
+  "questions": [
+   "What can I know with certainty?",
+   "What is the relation between mind and body?"
+  ],
+  "works": [
+   "Meditations on First Philosophy",
+   "Discourse on Method",
+   "Principles of Philosophy"
+  ],
+  "impact": "Started modern philosophy: certainty from doubt, the cogito and mind–body dualism set the agenda for rationalism, empiricism and Kant.",
+  "years": [
+   1596,
+   1650
+  ]
+ },
+ {
+  "id": "hobbes",
+  "name": "Thomas Hobbes",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Political Philosophy",
+  "desc": "Materialism applied to politics. State of nature as war of all against all. The social contract as rational self-preservation.",
+  "concepts": [
+   "State of nature",
+   "Social contract",
+   "Leviathan",
+   "Materialism"
+  ],
+  "questions": [
+   "What makes political authority legitimate?"
+  ],
+  "works": [
+   "Leviathan",
+   "De Cive"
+  ],
+  "impact": "Founded modern social-contract theory and mechanistic materialism; the problem of authority he posed runs through Locke and Rousseau.",
+  "years": [
+   1588,
+   1679
+  ]
+ },
+ {
+  "id": "spinoza",
+  "name": "Baruch Spinoza",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Metaphysics",
+  "desc": "Radical rationalist monism. One substance (God/Nature) with infinite attributes. Freedom is understanding necessity.",
+  "concepts": [
+   "Substance",
+   "God/Nature",
+   "Necessity",
+   "Conatus"
+  ],
+  "questions": [
+   "What is freedom?",
+   "Is everything necessary?"
+  ],
+  "works": [
+   "Ethics",
+   "Theological-Political Treatise"
+  ],
+  "impact": "Radical rationalist monism and biblical criticism; shaped Enlightenment debates about God, freedom and necessity, and German idealism.",
+  "years": [
+   1632,
+   1677
+  ]
+ },
+ {
+  "id": "leibniz",
+  "name": "G. W. Leibniz",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Metaphysics",
+  "desc": "Monads as simple substances. Pre-established harmony. Sufficient reason. Necessary truths knowable by reason.",
+  "concepts": [
+   "Monads",
+   "Sufficient reason",
+   "Pre-established harmony",
+   "Best possible world"
+  ],
+  "questions": [
+   "Why is there something rather than nothing?"
+  ],
+  "works": [
+   "Monadology",
+   "New Essays on Human Understanding",
+   "Theodicy"
+  ],
+  "impact": "Rationalist system built on sufficient reason; his school, through Wolff, is the metaphysics Kant sets out to criticise.",
+  "years": [
+   1646,
+   1716
+  ]
+ },
+ {
+  "id": "locke",
+  "name": "John Locke",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Epistemology",
+  "desc": "Empiricism: the mind begins as a blank slate. All ideas derive from experience. Foundation of liberal political theory.",
+  "concepts": [
+   "Tabula rasa",
+   "Ideas",
+   "Primary/secondary qualities",
+   "Natural rights",
+   "Personal identity"
+  ],
+  "questions": [
+   "Where does knowledge come from?"
+  ],
+  "ref": "Critique of Pure Reason, A ix",
+  "works": [
+   "Essay Concerning Human Understanding",
+   "Two Treatises of Government",
+   "Letter Concerning Toleration"
+  ],
+  "impact": "Founder of British empiricism and liberal political theory; his account of ideas and personal identity framed Berkeley, Hume and Kant.",
+  "years": [
+   1632,
+   1704
+  ]
+ },
+ {
+  "id": "berkeley",
+  "name": "George Berkeley",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Metaphysics",
+  "desc": "Immaterialism: to be is to be perceived (esse est percipi). No material substance independent of perception.",
+  "concepts": [
+   "Esse est percipi",
+   "Immaterialism",
+   "Perception"
+  ],
+  "questions": [
+   "Does matter exist independently of perception?"
+  ],
+  "works": [
+   "Principles of Human Knowledge",
+   "Three Dialogues between Hylas and Philonous"
+  ],
+  "impact": "Immaterialism: the charge of Berkeleyan idealism dogged Kant’s Critique from its first review.",
+  "years": [
+   1685,
+   1753
+  ]
+ },
+ {
+  "id": "hume",
+  "name": "David Hume",
+  "type": "philosopher",
+  "period": "Enlightenment",
+  "domain": "Epistemology",
+  "desc": "Radical empiricism and scepticism. The problem of causation: experience gives sequences, never necessary connection. The self as a bundle of perceptions.",
+  "concepts": [
+   "Impressions/ideas",
+   "Causation",
+   "Induction",
+   "Bundle theory",
+   "Is-ought gap",
+   "Custom/habit"
+  ],
+  "questions": [
+   "Can experience justify necessary causal claims?",
+   "What justifies induction?",
+   "Does the self exist?"
+  ],
+  "works": [
+   "Treatise of Human Nature",
+   "Enquiry Concerning Human Understanding",
+   "Dialogues Concerning Natural Religion"
+  ],
+  "impact": "His doubts about causation and the self woke Kant from his “dogmatic slumber” and set the problem the Critique answers.",
+  "years": [
+   1711,
+   1776
+  ]
+ },
+ {
+  "id": "rousseau",
+  "name": "Jean-Jacques Rousseau",
+  "type": "philosopher",
+  "period": "Enlightenment",
+  "domain": "Political Philosophy",
+  "desc": "Humans naturally good but corrupted by society. The general will as basis of legitimate authority. Freedom as self-legislation.",
+  "concepts": [
+   "General will",
+   "State of nature",
+   "Social contract",
+   "Natural goodness"
+  ],
+  "questions": [
+   "What makes authority legitimate?",
+   "How does society corrupt us?"
+  ],
+  "works": [
+   "The Social Contract",
+   "Discourse on Inequality",
+   "Émile"
+  ],
+  "impact": "Made freedom as self-legislation central; deeply influenced Kant’s moral philosophy.",
+  "years": [
+   1712,
+   1778
+  ]
+ },
+ {
+  "id": "kant",
+  "name": "Immanuel Kant",
+  "type": "philosopher",
+  "period": "Enlightenment",
+  "domain": "Epistemology",
+  "desc": "Critical philosophy: investigates the conditions and limits of human knowledge, reason, and morality. Synthetic a priori knowledge. The categories structure experience. Things-in-themselves remain unknowable.",
+  "concepts": [
+   "A priori/a posteriori",
+   "Analytic/synthetic",
+   "Synthetic a priori",
+   "Categories",
+   "Phenomena/noumena",
+   "Transcendental idealism",
+   "Categorical imperative",
+   "Autonomy"
+  ],
+  "questions": [
+   "How is synthetic a priori knowledge possible?",
+   "What are the limits of reason?",
+   "What should I do?"
+  ],
+  "ref": "Critique of Pure Reason, A vii–xxii; B vii–xliv",
+  "works": [
+   "Critique of Pure Reason",
+   "Prolegomena",
+   "Groundwork of the Metaphysics of Morals",
+   "Critique of Judgment"
+  ],
+  "impact": "The hinge of modern philosophy: re-founded epistemology, ethics and aesthetics; German idealism, phenomenology and much analytic philosophy respond to him.",
+  "years": [
+   1724,
+   1804
+  ]
+ },
+ {
+  "id": "fichte",
+  "name": "J. G. Fichte",
+  "type": "philosopher",
+  "period": "German Idealism",
+  "domain": "Metaphysics",
+  "desc": "Post-Kantian idealism. The self (ego) posits itself and its other (non-ego). Activity and self-determination as ground of experience.",
+  "concepts": [
+   "Self-positing",
+   "Ego/non-ego",
+   "Activity"
+  ],
+  "questions": [
+   "How does subjectivity constitute objectivity?"
+  ],
+  "works": [
+   "Wissenschaftslehre (1794)"
+  ],
+  "impact": "Turned Kant’s subject into a self-positing activity; the first of the German idealists.",
+  "years": [
+   1762,
+   1814
+  ]
+ },
+ {
+  "id": "schelling",
+  "name": "F. W. J. Schelling",
+  "type": "philosopher",
+  "period": "German Idealism",
+  "domain": "Metaphysics",
+  "desc": "Philosophy of nature alongside philosophy of spirit. Nature and mind as two sides of one absolute.",
+  "concepts": [
+   "Philosophy of nature",
+   "Absolute",
+   "Identity",
+   "Freedom"
+  ],
+  "questions": [
+   "How are nature and spirit related?"
+  ],
+  "works": [
+   "System of Transcendental Idealism",
+   "Of Human Freedom"
+  ],
+  "impact": "Philosophy of nature and of freedom beyond Fichte; influenced Hegel, Romanticism and later existential thought.",
+  "years": [
+   1775,
+   1854
+  ]
+ },
+ {
+  "id": "hegel",
+  "name": "G. W. F. Hegel",
+  "type": "philosopher",
+  "period": "German Idealism",
+  "domain": "Metaphysics",
+  "desc": "Dialectical development through contradiction and resolution. History as the progress of Spirit toward self-knowledge and freedom.",
+  "concepts": [
+   "Dialectic",
+   "Spirit/Geist",
+   "Aufhebung",
+   "Recognition",
+   "History"
+  ],
+  "questions": [
+   "How does reason develop through history?",
+   "What is freedom?"
+  ],
+  "works": [
+   "Phenomenology of Spirit",
+   "Science of Logic",
+   "Philosophy of Right"
+  ],
+  "impact": "Made history and recognition central to philosophy; his dialectic shaped Marx, provoked Kierkegaard and much continental thought.",
+  "years": [
+   1770,
+   1831
+  ]
+ },
+ {
+  "id": "schopenhauer",
+  "name": "Schopenhauer",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Metaphysics",
+  "desc": "The world as will and representation. Behind phenomena lies blind, purposeless will. Life is suffering. Art and compassion as paths beyond.",
+  "concepts": [
+   "Will",
+   "Representation",
+   "Suffering",
+   "Compassion"
+  ],
+  "questions": [
+   "What lies behind appearance?"
+  ],
+  "works": [
+   "The World as Will and Representation"
+  ],
+  "impact": "Read Kant’s thing in itself as will; influenced Nietzsche, Wagner and later psychology.",
+  "years": [
+   1788,
+   1860
+  ]
+ },
+ {
+  "id": "kierkegaard",
+  "name": "Kierkegaard",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Existential",
+  "desc": "Subjectivity, existence, anxiety, the leap of faith. Against Hegel: truth is subjectivity. The individual before God.",
+  "concepts": [
+   "Subjectivity",
+   "Anxiety",
+   "Leap of faith",
+   "Stages of existence"
+  ],
+  "questions": [
+   "What does it mean to exist as an individual?"
+  ],
+  "works": [
+   "Fear and Trembling",
+   "The Concept of Anxiety",
+   "Concluding Unscientific Postscript"
+  ],
+  "impact": "Founded existential thought in reaction to Hegel’s system; his subjectivity and choice shaped Heidegger and Sartre.",
+  "years": [
+   1813,
+   1855
+  ]
+ },
+ {
+  "id": "marx",
+  "name": "Karl Marx",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Political Philosophy",
+  "desc": "Historical materialism: material conditions shape consciousness. Alienation under capitalism. Ideology as false consciousness.",
+  "concepts": [
+   "Alienation",
+   "Ideology",
+   "Historical materialism",
+   "Class struggle"
+  ],
+  "questions": [
+   "How do material conditions shape consciousness?"
+  ],
+  "works": [
+   "The German Ideology",
+   "Capital",
+   "Economic and Philosophic Manuscripts"
+  ],
+  "impact": "Turned Hegel into a materialist critique of economy and ideology; reshaped social theory, politics and history.",
+  "years": [
+   1818,
+   1883
+  ]
+ },
+ {
+  "id": "mill",
+  "name": "John Stuart Mill",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Ethics",
+  "desc": "Utilitarianism refined: higher and lower pleasures. The harm principle. On Liberty as defence of individual freedom.",
+  "concepts": [
+   "Utilitarianism",
+   "Higher/lower pleasures",
+   "Harm principle",
+   "Liberty"
+  ],
+  "questions": [
+   "What makes an action right?"
+  ],
+  "works": [
+   "Utilitarianism",
+   "On Liberty",
+   "A System of Logic"
+  ],
+  "impact": "Refined utilitarianism and defended individual liberty; his harm principle remains a baseline of liberal political thought.",
+  "years": [
+   1806,
+   1873
+  ]
+ },
+ {
+  "id": "nietzsche",
+  "name": "Nietzsche",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Ethics",
+  "desc": "Genealogy of morals: our values have a history. Will to power. Eternal recurrence. Perspectivism. Death of God.",
+  "concepts": [
+   "Genealogy",
+   "Will to power",
+   "Eternal recurrence",
+   "Perspectivism",
+   "Übermensch"
+  ],
+  "questions": [
+   "What is the origin and value of our values?"
+  ],
+  "works": [
+   "Thus Spoke Zarathustra",
+   "On the Genealogy of Morals",
+   "Beyond Good and Evil"
+  ],
+  "impact": "Questioned the origin and value of morality and truth; a major influence on existentialism, genealogy and postmodern thought.",
+  "years": [
+   1844,
+   1900
+  ]
+ },
+ {
+  "id": "frege",
+  "name": "Gottlob Frege",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Logic",
+  "desc": "Modern formal logic. Sense and reference as distinct dimensions of meaning. Argued, against Kant, that arithmetic is analytic. His new logic also overturned Kant’s claim (B viii) that logic had been complete since Aristotle.",
+  "concepts": [
+   "Sense/reference",
+   "Predicate logic",
+   "Compositionality"
+  ],
+  "questions": [
+   "How does language refer to reality?"
+  ],
+  "works": [
+   "Begriffsschrift (1879)",
+   "The Foundations of Arithmetic",
+   "On Sense and Reference"
+  ],
+  "impact": "Created modern logic and philosophy of language; his logicism, against Kant on arithmetic, opened analytic philosophy.",
+  "years": [
+   1848,
+   1925
+  ]
+ },
+ {
+  "id": "husserl",
+  "name": "Edmund Husserl",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Epistemology",
+  "desc": "Phenomenology as rigorous science. Intentionality: consciousness is always consciousness of something. Epoché: suspending the natural attitude.",
+  "concepts": [
+   "Intentionality",
+   "Epoché",
+   "Phenomenological reduction",
+   "Lifeworld"
+  ],
+  "questions": [
+   "How is experience structured?"
+  ],
+  "works": [
+   "Logical Investigations",
+   "Ideas I",
+   "Cartesian Meditations"
+  ],
+  "impact": "Founded phenomenology; intentionality and the lifeworld shaped Heidegger, Sartre, Merleau-Ponty and philosophy of mind.",
+  "years": [
+   1859,
+   1938
+  ]
+ },
+ {
+  "id": "heidegger",
+  "name": "Heidegger",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Existential",
+  "desc": "The question of Being. Dasein: human existence as being-in-the-world. Temporality. Thrownness and projection. Technology as revealing.",
+  "concepts": [
+   "Dasein",
+   "Being-in-the-world",
+   "Temporality",
+   "Thrownness",
+   "Authenticity",
+   "Enframing"
+  ],
+  "questions": [
+   "What does it mean for something to be?"
+  ],
+  "works": [
+   "Being and Time",
+   "Introduction to Metaphysics",
+   "The Question Concerning Technology"
+  ],
+  "impact": "Reframed philosophy as the question of Being; existentialism, hermeneutics and the philosophy of technology build on him.",
+  "years": [
+   1889,
+   1976
+  ]
+ },
+ {
+  "id": "wittgenstein",
+  "name": "Wittgenstein",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "desc": "Two phases, one aim: to end philosophical confusion by getting clear about language. Early (Tractatus): language pictures facts; logic shows the form of the world; what cannot be said must be passed over in silence. Late (Investigations): meaning is use; language games; rules as practices; forms of life.",
+  "concepts": [
+   "Picture theory",
+   "Saying and showing",
+   "Language games",
+   "Meaning as use",
+   "Family resemblance",
+   "Rule-following",
+   "Private language",
+   "Forms of life"
+  ],
+  "questions": [
+   "How does language relate to reality?",
+   "What is meaning?",
+   "Where does sense end?"
+  ],
+  "works": [
+   "Tractatus Logico-Philosophicus",
+   "Philosophical Investigations"
+  ],
+  "impact": "Two works that reshaped logic and then the philosophy of language; “meaning is use” is now central across philosophy.",
+  "years": [
+   1889,
+   1951
+  ],
+  "ref": "Tractatus Logico-Philosophicus (1921); Philosophical Investigations (1953)"
+ },
+ {
+  "id": "russell",
+  "name": "Bertrand Russell",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Logic",
+  "desc": "Logicism: mathematics reducible to logic. Theory of descriptions. Logical atomism. Co-founder of analytic philosophy.",
+  "concepts": [
+   "Logicism",
+   "Definite descriptions",
+   "Logical atomism",
+   "Sense data"
+  ],
+  "questions": [
+   "Can mathematics be grounded in logic?"
+  ],
+  "works": [
+   "Principia Mathematica (with Whitehead)",
+   "The Problems of Philosophy",
+   "On Denoting"
+  ],
+  "impact": "Co-founder of analytic philosophy; the theory of descriptions and logical analysis set its method.",
+  "years": [
+   1872,
+   1970
+  ]
+ },
+ {
+  "id": "sartre",
+  "name": "Jean-Paul Sartre",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Existential",
+  "desc": "Existence precedes essence. Radical freedom and its burden. Bad faith as self-deception about one's freedom.",
+  "concepts": [
+   "Existence precedes essence",
+   "Bad faith",
+   "Freedom",
+   "Nothingness"
+  ],
+  "questions": [
+   "Are humans radically free?"
+  ],
+  "works": [
+   "Being and Nothingness",
+   "Nausea",
+   "Existentialism Is a Humanism"
+  ],
+  "impact": "Made radical freedom and responsibility the core of existentialism; shaped postwar French thought and politics.",
+  "years": [
+   1905,
+   1980
+  ]
+ },
+ {
+  "id": "merleau",
+  "name": "Merleau-Ponty",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Epistemology",
+  "desc": "Phenomenology of perception and the body. Against dualism: the lived body is our primary mode of being in the world.",
+  "concepts": [
+   "Lived body",
+   "Perception",
+   "Motor intentionality",
+   "Flesh"
+  ],
+  "questions": [
+   "What role does the body play in knowledge?"
+  ],
+  "works": [
+   "Phenomenology of Perception",
+   "The Structure of Behavior"
+  ],
+  "impact": "Put the lived body at the centre of perception; a key source for embodied and enactive approaches to mind.",
+  "years": [
+   1908,
+   1961
+  ]
+ },
+ {
+  "id": "arendt",
+  "name": "Hannah Arendt",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Political Philosophy",
+  "desc": "The human condition: labour, work, and action. Natality — the capacity for beginning something genuinely new. The banality of evil.",
+  "concepts": [
+   "Action",
+   "Natality",
+   "Labour/work/action",
+   "Public realm",
+   "Banality of evil",
+   "Plurality"
+  ],
+  "questions": [
+   "What is political action?",
+   "What is freedom?"
+  ],
+  "works": [
+   "The Origins of Totalitarianism",
+   "The Human Condition",
+   "Lectures on Kant’s Political Philosophy"
+  ],
+  "impact": "Political thought of action, plurality and judgment; made Kant’s reflective judgment central to political philosophy.",
+  "years": [
+   1906,
+   1975
+  ]
+ },
+ {
+  "id": "q_knowledge",
+  "name": "What can we know?",
+  "type": "question",
+  "domain": "Epistemology",
+  "desc": "The central epistemological question. What are the sources, scope, and limits of human knowledge?",
+  "concepts": [
+   "Knowledge",
+   "Certainty",
+   "Justification"
+  ],
+  "en": "knowledge"
+ },
+ {
+  "id": "q_reality",
+  "name": "What is reality?",
+  "type": "question",
+  "domain": "Metaphysics",
+  "desc": "The fundamental metaphysical question. What ultimately exists? Is reality material, mental, or something else?",
+  "concepts": [
+   "Being",
+   "Substance",
+   "Appearance"
+  ]
+ },
+ {
+  "id": "q_good_life",
+  "name": "What is the good life?",
+  "type": "question",
+  "domain": "Ethics",
+  "desc": "The foundational ethical question. Virtue, pleasure, duty, authenticity, or something else?",
+  "concepts": [
+   "Virtue",
+   "Pleasure",
+   "Duty",
+   "Eudaimonia"
+  ]
+ },
+ {
+  "id": "q_freedom",
+  "name": "Are we free?",
+  "type": "question",
+  "domain": "Ethics",
+  "desc": "Are human actions determined by prior causes, or do we have genuine freedom? What does freedom require?",
+  "concepts": [
+   "Free will",
+   "Determinism",
+   "Autonomy"
+  ],
+  "en": "freedom; free will"
+ },
+ {
+  "id": "q_causation",
+  "name": "Can we know causation?",
+  "type": "question",
+  "domain": "Epistemology",
+  "desc": "Hume's problem. Experience shows sequences but never necessary connection. Kant's answer: from the structure of understanding.",
+  "concepts": [
+   "Causation",
+   "Necessity",
+   "Induction"
+  ],
+  "en": "causation"
+ },
+ {
+  "id": "q_self",
+  "name": "What is the self?",
+  "type": "question",
+  "domain": "Epistemology",
+  "desc": "Is there a stable self underlying experience? Descartes: yes. Hume: no. Kant: a condition of experience, not an object of it.",
+  "concepts": [
+   "Self",
+   "Subject",
+   "Consciousness",
+   "Identity"
+  ]
+ },
+ {
+  "id": "q_morality",
+  "name": "What makes an action right?",
+  "type": "question",
+  "domain": "Ethics",
+  "desc": "Virtue (Aristotle), duty (Kant), consequences (Mill), or something else?",
+  "concepts": [
+   "Virtue",
+   "Duty",
+   "Consequences"
+  ]
+ },
+ {
+  "id": "q_political",
+  "name": "What makes authority legitimate?",
+  "type": "question",
+  "domain": "Political Philosophy",
+  "desc": "The question of political obligation. Social contract theories (Hobbes, Locke, Rousseau) give different answers.",
+  "concepts": [
+   "Social contract",
+   "Consent",
+   "Sovereignty"
+  ]
+ },
+ {
+  "id": "q_language",
+  "name": "How does language relate to reality?",
+  "type": "question",
+  "domain": "Language",
+  "desc": "Does language mirror reality (early Wittgenstein), or is meaning a matter of use (late Wittgenstein)?",
+  "concepts": [
+   "Meaning",
+   "Reference",
+   "Truth"
+  ]
+ },
+ {
+  "id": "q_being",
+  "name": "What is the meaning of Being?",
+  "type": "question",
+  "domain": "Metaphysics",
+  "desc": "Heidegger's guiding question. Not \"what exists?\" but \"what does it mean for something to be?\"",
+  "concepts": [
+   "Being",
+   "Existence",
+   "Ontology"
+  ]
+ },
+ {
+  "id": "c_forms",
+  "name": "Forms (Plato)",
+  "type": "concept",
+  "domain": "Metaphysics",
+  "desc": "Eternal, unchanging, perfect realities of which particular things are imperfect copies.",
+  "questions": [
+   "What is genuine knowledge?",
+   "What is reality?"
+  ],
+  "ref": "Plato, Phaedo 74a–75d; Republic V 475e–480a, VI–VII (sun, line, cave)"
+ },
+ {
+  "id": "c_substance",
+  "name": "Substance",
+  "type": "concept",
+  "domain": "Metaphysics",
+  "desc": "That which exists independently and underlies change. Aristotle, Descartes, and Spinoza each redefine it.",
+  "questions": [
+   "What is reality?"
+  ],
+  "ref": "Aristotle, Categories 5; Metaphysics VII (Z); Descartes, Principles I §51; Spinoza, Ethics I, def. 3"
+ },
+ {
+  "id": "c_cogito",
+  "name": "Cogito",
+  "type": "concept",
+  "domain": "Epistemology",
+  "desc": "\"I think, therefore I am.\" The one indubitable certainty: doubting proves the existence of a thinking subject.",
+  "questions": [
+   "What can I know with certainty?"
+  ],
+  "ref": "Descartes, Discourse on Method IV (1637); Meditations II (1641); Principles I §7"
+ },
+ {
+  "id": "c_categories",
+  "name": "Categories (Kant)",
+  "type": "concept",
+  "domain": "Epistemology",
+  "desc": "Twelve basic concepts of understanding (causality, substance, unity, etc.) through which the mind organises experience. Not discovered in the world but contributed by the mind.",
+  "questions": [
+   "What structures experience?"
+  ],
+  "de": "Kategorien",
+  "en": "categories",
+  "ref": "Critique of Pure Reason A70/B95 (table of judgments); A80/B106 (table of categories)"
+ },
+ {
+  "id": "c_synthetic",
+  "name": "Synthetic a priori",
+  "type": "concept",
+  "domain": "Epistemology",
+  "desc": "Judgments that extend knowledge (synthetic) while being necessary and independent of particular experience (a priori). The heart of Kant's project.",
+  "questions": [
+   "How can knowledge be both necessary and informative?"
+  ],
+  "de": "synthetische Urteile a priori",
+  "en": "synthetic a priori judgments",
+  "ref": "Critique of Pure Reason A6–10/B10–14; B14–24"
+ },
+ {
+  "id": "c_phenomena",
+  "name": "Phenomena / noumena",
+  "type": "concept",
+  "domain": "Epistemology",
+  "desc": "Phenomena: things as they appear, structured by our cognition. Noumena: things in themselves, beyond the reach of human knowledge.",
+  "questions": [
+   "What are the limits of reason?"
+  ],
+  "ref": "B xviii–xxvii",
+  "de": "Erscheinung; Ding an sich",
+  "en": "appearance; thing in itself; noumenon"
+ },
+ {
+  "id": "c_dialectic",
+  "name": "Dialectic",
+  "type": "concept",
+  "domain": "Metaphysics",
+  "desc": "In Kant: the illusions reason falls into when it exceeds experience. In Hegel: thought moving through contradiction toward the absolute.",
+  "questions": [
+   "How does thought develop?"
+  ],
+  "de": "Dialektik",
+  "en": "dialectic",
+  "ref": "Critique of Pure Reason A293–298/B349–355; Hegel, Science of Logic (1812–16)"
+ },
+ {
+  "id": "c_catimperative",
+  "name": "Categorical imperative",
+  "type": "concept",
+  "domain": "Ethics",
+  "desc": "Kant's supreme moral principle: act only on maxims you could will as universal law. Morality grounded in reason and autonomy.",
+  "questions": [
+   "What makes an action right?"
+  ],
+  "de": "kategorischer Imperativ",
+  "en": "categorical imperative",
+  "ref": "Kant, Groundwork of the Metaphysics of Morals (1785), AA 4:421"
+ },
+ {
+  "id": "c_intentionality",
+  "name": "Intentionality",
+  "type": "concept",
+  "domain": "Epistemology",
+  "desc": "The directedness of mental states toward objects. Consciousness is always consciousness of something. Foundation of phenomenology.",
+  "questions": [
+   "How is experience structured?"
+  ],
+  "ref": "Brentano, Psychology from an Empirical Standpoint (1874), II.1 §5; Husserl, Logical Investigations V (1901)"
+ },
+ {
+  "id": "c_dasein",
+  "name": "Dasein",
+  "type": "concept",
+  "domain": "Existential",
+  "desc": "Heidegger: human existence as being-in-the-world. Not a subject observing but a being always already embedded in a world of meaning.",
+  "questions": [
+   "What is the meaning of Being?"
+  ],
+  "ref": "Heidegger, Being and Time (1927), §§2–4, 9, 12"
+ },
+ {
+  "id": "bacon",
+  "name": "Francis Bacon",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Epistemology",
+  "ref": "Critique of Pure Reason, B ii (motto); B xii",
+  "desc": "Champion of the experimental method and critic of the “idols” that distort the mind. Kant took the motto of the second edition from Bacon’s Instauratio Magna, and credits his proposal with helping natural science find its path.",
+  "concepts": [
+   "Experimental method",
+   "Idols of the mind",
+   "Instauratio Magna"
+  ],
+  "questions": [
+   "How should inquiry into nature proceed?"
+  ],
+  "works": [
+   "Novum Organum",
+   "Instauratio Magna",
+   "The Advancement of Learning"
+  ],
+  "impact": "Programme of experimental science against scholastic method; Kant took the motto of the second edition of the Critique from him.",
+  "years": [
+   1561,
+   1626
+  ]
+ },
+ {
+  "id": "galileo",
+  "name": "Galileo",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Epistemology",
+  "ref": "Critique of Pure Reason, B xii",
+  "desc": "Rolled balls of a weight he had chosen down an inclined plane. For Kant, the moment physics found its sure path: reason no longer waiting on nature, but approaching it with a plan of its own.",
+  "concepts": [
+   "Experiment",
+   "Inclined plane",
+   "Mathematical physics"
+  ],
+  "questions": [],
+  "works": [
+   "Dialogue Concerning the Two Chief World Systems",
+   "Two New Sciences"
+  ],
+  "impact": "Joined mathematics to experiment; for Kant, the moment physics found its sure path.",
+  "years": [
+   1564,
+   1642
+  ]
+ },
+ {
+  "id": "torricelli",
+  "name": "Torricelli",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Epistemology",
+  "ref": "Critique of Pure Reason, B xii",
+  "desc": "Made the air carry a weight he had calculated in advance to equal a known column of water (the barometer). Kant’s second example of reason compelling nature to answer its question.",
+  "concepts": [
+   "Barometer",
+   "Air pressure"
+  ],
+  "questions": [],
+  "works": [
+   "Opera geometrica (1644); barometer experiment (1643)"
+  ],
+  "impact": "Showed that air has weight; Kant’s example of reason putting questions to nature by experiment (B xii).",
+  "years": [
+   1608,
+   1647
+  ]
+ },
+ {
+  "id": "stahl",
+  "name": "G. E. Stahl",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Epistemology",
+  "ref": "Critique of Pure Reason, B xii–xiii",
+  "desc": "Turned metals into calx and back again by withdrawing and restoring something (phlogiston chemistry). Kant’s third example. Note the irony: the method is sound even though the theory was later abandoned.",
+  "concepts": [
+   "Phlogiston",
+   "Calcination"
+  ],
+  "questions": [],
+  "works": [
+   "Zymotechnia fundamentalis (1697)"
+  ],
+  "impact": "Phlogiston theory of combustion; Kant’s third example of experimental method, striking because the theory was later abandoned.",
+  "years": [
+   1659,
+   1734
+  ]
+ },
+ {
+  "id": "copernicus",
+  "name": "Copernicus",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Metaphysics",
+  "ref": "Critique of Pure Reason, B xvi; B xxii n.",
+  "desc": "When the heavens would not make sense revolving around the observer, he tried making the observer revolve instead. Kant models his own revolution on this reversal of perspective.",
+  "concepts": [
+   "Heliocentrism",
+   "Reversal of perspective"
+  ],
+  "questions": [],
+  "works": [
+   "De revolutionibus orbium coelestium (1543)"
+  ],
+  "impact": "Put the Sun at the centre; the reversal of perspective became Kant’s model for his own philosophical revolution.",
+  "years": [
+   1473,
+   1543
+  ]
+ },
+ {
+  "id": "newton",
+  "name": "Isaac Newton",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Epistemology",
+  "ref": "Critique of Pure Reason, B xxii n.",
+  "desc": "His law of gravitation turned Copernicus’ hypothesis into established truth. Newtonian science is the model of secure knowledge whose possibility Kant wants to explain, not dispute.",
+  "concepts": [
+   "Gravitation",
+   "Mathematical natural science"
+  ],
+  "questions": [],
+  "works": [
+   "Principia Mathematica (1687)",
+   "Opticks"
+  ],
+  "impact": "Gave the model of exact science that Kant wants to explain and justify; the Newtonian space and time Kant reinterprets.",
+  "years": [
+   1643,
+   1727
+  ]
+ },
+ {
+  "id": "wolff",
+  "name": "Christian Wolff",
+  "type": "philosopher",
+  "period": "Enlightenment",
+  "domain": "Metaphysics",
+  "ref": "Critique of Pure Reason, B xxxvi–xxxvii",
+  "desc": "Systematised Leibniz into the school metaphysics Kant was trained in. Kant calls him the greatest of the dogmatic philosophers: exemplary in rigorous method, but never first asking what reason can know.",
+  "concepts": [
+   "School metaphysics",
+   "Rigorous method",
+   "Dogmatism"
+  ],
+  "questions": [
+   "Can metaphysics be built as a rigorous science?"
+  ],
+  "works": [
+   "Deutsche Metaphysik",
+   "Philosophia prima sive ontologia"
+  ],
+  "impact": "Systematised Leibniz into the dominant German school philosophy; Kant calls him the greatest of the dogmatists and trained on his textbooks.",
+  "years": [
+   1679,
+   1754
+  ]
+ },
+ {
+  "id": "s_rationalism",
+  "name": "Rationalism",
+  "type": "school",
+  "domain": "Epistemology",
+  "desc": "Reason can reach substantive truths about reality through its own principles. Descartes, Spinoza, Leibniz, Wolff. In Kant’s prefaces this is the “dogmatic” route.",
+  "concepts": [
+   "Innate ideas",
+   "Principle of sufficient reason",
+   "Deduction"
+  ],
+  "ref": "Descartes, Meditations (1641); Spinoza, Ethics (1677); Leibniz, Monadology (1714)"
+ },
+ {
+  "id": "s_empiricism",
+  "name": "Empiricism",
+  "type": "school",
+  "domain": "Epistemology",
+  "desc": "All knowledge originates in experience. Locke, Berkeley, Hume. In the A preface, Locke’s “physiology of the human understanding” is the empiricist attempt to settle metaphysics, and it fails.",
+  "concepts": [
+   "Experience",
+   "Ideas",
+   "Induction"
+  ],
+  "ref": "Locke, Essay Concerning Human Understanding (1689); Berkeley, Principles of Human Knowledge (1710); Hume, Treatise of Human Nature (1739–40)"
+ },
+ {
+  "id": "s_scepticism",
+  "name": "Scepticism",
+  "type": "school",
+  "domain": "Epistemology",
+  "ref": "Critique of Pure Reason, A ix",
+  "de": "Skeptizismus",
+  "en": "scepticism",
+  "desc": "Doubt about the possibility of knowledge. Kant pictures the sceptics as nomads who, loathing settled cultivation, periodically break up civil society.",
+  "concepts": [
+   "Doubt",
+   "Suspension of judgment"
+  ]
+ },
+ {
+  "id": "q_metaphysics",
+  "name": "Can metaphysics be a science?",
+  "type": "question",
+  "domain": "Metaphysics",
+  "ref": "B vii; B xiv–xv",
+  "desc": "The guiding question of both prefaces. Logic, mathematics and physics found the sure path of a science; metaphysics keeps retracing its steps. Why, and can that change?",
+  "concepts": [
+   "Science",
+   "Metaphysics",
+   "Progress"
+  ],
+  "de": "Metaphysik",
+  "en": "metaphysics"
+ },
+ {
+  "id": "k_fate",
+  "name": "Reason’s peculiar fate",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "A vii",
+  "de": "besonderes Schicksal der Vernunft",
+  "en": "peculiar fate of reason",
+  "desc": "Human reason is burdened with questions it cannot dismiss, because its own nature poses them, and cannot answer, because they exceed all its powers. Not a failing of individual thinkers but a structural feature of reason.",
+  "questions": [
+   "Why does reason pose questions it cannot answer?"
+  ]
+ },
+ {
+  "id": "k_battlefield",
+  "name": "Metaphysics as battlefield",
+  "type": "concept",
+  "domain": "Metaphysics",
+  "ref": "A viii",
+  "de": "Kampfplatz",
+  "en": "battlefield, arena",
+  "desc": "Principles that seem beyond doubt carry reason past all possible experience, where experience can no longer test anything, and endless controversy follows. Metaphysics, once queen of the sciences, is now scorned and outcast, like Hecuba.",
+  "questions": [
+   "Why do metaphysical disputes never end?"
+  ]
+ },
+ {
+  "id": "k_dogmatism",
+  "name": "Dogmatism",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "A ix; B xxxv",
+  "de": "Dogmatismus",
+  "en": "dogmatism",
+  "desc": "Reason proceeding in metaphysics without first critiquing its own capacity. Kant keeps the dogmatic procedure (strict proof from secure principles) while rejecting dogmatism. In the A preface, its rule is a despotism that collapses into anarchy.",
+  "questions": []
+ },
+ {
+  "id": "k_indifferentism",
+  "name": "Indifferentism",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "A x",
+  "de": "Indifferentismus",
+  "en": "indifferentism",
+  "desc": "Weariness that declares metaphysics unimportant, though its advocates relapse into metaphysical claims whenever they think at all. Kant reads it as a symptom: an age whose judgment has matured and will no longer be fobbed off with illusory knowledge.",
+  "questions": []
+ },
+ {
+  "id": "k_tribunal",
+  "name": "Tribunal of reason",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "A xi–xii",
+  "de": "Gerichtshof",
+  "en": "court of justice",
+  "desc": "Reason is called to its hardest task, self-knowledge: to set up a court that upholds its rightful claims and dismisses groundless ones by its own laws. That court is the critique of pure reason. A footnote calls this the age of criticism, to which even religion and legislation must submit.",
+  "questions": [
+   "Can reason judge itself?"
+  ]
+ },
+ {
+  "id": "k_critique",
+  "name": "Critique of pure reason",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "A xii–xiv",
+  "de": "Kritik der reinen Vernunft",
+  "en": "critique of pure reason",
+  "desc": "Not a critique of books or systems but of the faculty of reason itself, regarding all cognition it may seek independently of experience: its sources, extent and limits. Kant claims completeness: any question reason itself generates must be answerable by reason.",
+  "questions": [
+   "What are the sources, extent and limits of reason?"
+  ]
+ },
+ {
+  "id": "k_clarity",
+  "name": "Certainty and clarity",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "A xv–xix",
+  "desc": "Kant’s two demands on his own work. Certainty: nothing a priori may be mere opinion. Clarity: he offers discursive clarity through concepts, and admits he cut intuitive clarity through examples to keep an already long book from growing longer.",
+  "questions": []
+ },
+ {
+  "id": "k_surepath",
+  "name": "Sure path of a science",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "B vii–xi",
+  "de": "sicherer Gang einer Wissenschaft",
+  "en": "secure course of a science",
+  "desc": "A discipline is on the sure path when its practitioners agree on procedure and it advances without having to retrace its steps. Logic got there with Aristotle, mathematics with the Greeks, natural science much later. Metaphysics has not.",
+  "questions": [
+   "What makes a discipline a science?"
+  ]
+ },
+ {
+  "id": "k_judge",
+  "name": "Reason as judge, not pupil",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "B xii–xiv",
+  "de": "bestallter Richter; Gängelband",
+  "en": "appointed judge; leading strings",
+  "desc": "The lesson of experimental physics: reason has insight only into what it produces according to its own plan. It must approach nature with principles in one hand and experiment in the other, not led on nature’s leading strings like a pupil, but questioning it like a judge compelling witnesses.",
+  "questions": [
+   "Is knowledge receptive or active?"
+  ]
+ },
+ {
+  "id": "k_copernican",
+  "name": "Copernican turn",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "B xvi–xviii",
+  "de": "Revolution der Denkart",
+  "en": "revolution in the way of thinking",
+  "desc": "Metaphysics assumed that cognition must conform to objects and could never explain a priori knowledge. Kant tries the reverse: objects must conform to our cognition. Then knowing something about objects before they are given becomes intelligible.",
+  "questions": [
+   "How is a priori knowledge of objects possible?"
+  ]
+ },
+ {
+  "id": "k_experiment",
+  "name": "Experiment of pure reason",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "B xviii–xxi",
+  "desc": "The Copernican hypothesis is tested the way a chemist tests a separation: assume we know things only as appearances, and reason’s demand for the unconditioned no longer contradicts itself. That the contradiction disappears confirms the hypothesis.",
+  "questions": []
+ },
+ {
+  "id": "k_unconditioned",
+  "name": "The unconditioned",
+  "type": "concept",
+  "domain": "Metaphysics",
+  "ref": "B xx",
+  "de": "das Unbedingte",
+  "en": "the unconditioned",
+  "desc": "Reason necessarily seeks the unconditioned, the completion of every series of conditions. Among appearances it can never be found; thought of as belonging to things in themselves, it can be thought without contradiction.",
+  "questions": []
+ },
+ {
+  "id": "k_negpos",
+  "name": "Negative and positive use of critique",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "B xxiv–xxv",
+  "desc": "Critique looks merely negative: it forbids speculative reason to venture beyond experience. But it is positive in the way a police force is: by preventing violence, it secures everyone’s safe pursuit of their business, here the practical use of reason.",
+  "questions": []
+ },
+ {
+  "id": "k_freedom",
+  "name": "Freedom without contradiction",
+  "type": "concept",
+  "domain": "Ethics",
+  "ref": "B xxv–xxix",
+  "de": "Freiheit",
+  "en": "freedom",
+  "desc": "If appearances and things in themselves are distinguished, the same will can be thought as necessitated by natural law (as appearance) and as free (as thing in itself). Freedom cannot be known, only thought without contradiction, and Kant argues that is all morality needs.",
+  "questions": [
+   "Can the same action be both caused and free?"
+  ]
+ },
+ {
+  "id": "k_faith",
+  "name": "Denying knowledge to make room for faith",
+  "type": "concept",
+  "domain": "Ethics",
+  "ref": "B xxx",
+  "de": "das Wissen aufheben, um zum Glauben Platz zu bekommen",
+  "en": "deny knowledge to make room for faith",
+  "desc": "The most quoted line of the prefaces. By limiting speculative reason to possible experience, Kant removes its pretension to prove or disprove God, freedom and immortality, keeping room for their practical, moral justification.",
+  "questions": []
+ },
+ {
+  "id": "k_schools",
+  "name": "Schools and the public",
+  "type": "concept",
+  "domain": "Political Philosophy",
+  "ref": "B xxxi–xxxv",
+  "desc": "The subtle proofs of the schools never reached the public; conviction came from moral feeling and the order of nature. Critique ends the schools’ claim to guard truths that concern everyone, while working out the science remains their task.",
+  "questions": [
+   "Who owns the truths that concern everyone?"
+  ]
+ },
+ {
+  "id": "k_scandal",
+  "name": "Scandal of philosophy",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "B xxxix n.",
+  "desc": "It remains a scandal, Kant says, that the existence of things outside us must be taken on faith, without a proof that answers the doubter. The second edition adds a new refutation of idealism.",
+  "questions": [
+   "Can we prove the external world exists?"
+  ]
+ },
+ {
+  "id": "k_faculties",
+  "name": "Faculties of the mind",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "A15/B29; A51/B75",
+  "de": "Sinnlichkeit, Verstand, Vernunft",
+  "en": "sensibility, understanding, reason",
+  "desc": "Kant’s division of the mind’s capacities: sensibility receives, the understanding thinks through concepts, reason seeks the unconditioned. Knowledge needs both intuitions and concepts.",
+  "questions": [
+   "How do the parts of the mind cooperate in knowledge?"
+  ]
+ },
+ {
+  "id": "k_spacetime",
+  "name": "Space and time",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "A19–49/B33–73",
+  "de": "Raum und Zeit; Formen der Anschauung",
+  "en": "space and time; forms of intuition",
+  "desc": "Not things, nor relations between things in themselves, but the a priori forms in which anything must be given to us. Empirically real, transcendentally ideal.",
+  "questions": [
+   "Are space and time in the world or in us?"
+  ]
+ },
+ {
+  "id": "k_structure",
+  "name": "Architecture of the Critique",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "the whole work",
+  "desc": "How the book is built: Aesthetic (sensibility), Analytic (understanding), Dialectic (reason), and the Doctrine of Method. Knowing where a topic lives makes cross-references in the literature easier to place.",
+  "questions": []
+ },
+ {
+  "id": "k_antinomies",
+  "name": "The four antinomies",
+  "type": "concept",
+  "domain": "Metaphysics",
+  "ref": "A405/B432 ff.",
+  "de": "Antinomie",
+  "en": "antinomy",
+  "desc": "Four pairs of opposed claims about the world as a whole, each seemingly provable. Their resolution is Kant’s main evidence for transcendental idealism.",
+  "questions": [
+   "Why does reason contradict itself about the world as a whole?"
+  ]
+ },
+ {
+  "id": "k_ideas",
+  "name": "Ideas of reason",
+  "type": "concept",
+  "domain": "Metaphysics",
+  "ref": "A321/B377 ff.; A805/B833",
+  "de": "Vernunftideen",
+  "en": "ideas of reason",
+  "desc": "Soul, world and God: concepts reason forms in seeking the unconditioned. They yield no knowledge of objects but legitimately guide inquiry. Also home of Kant’s three questions.",
+  "questions": [
+   "What may reason legitimately do beyond experience?"
+  ]
+ },
+ {
+  "id": "b_cpr",
+  "name": "Critique of Pure Reason",
+  "type": "book",
+  "period": "Enlightenment",
+  "domain": "Epistemology",
+  "ref": "1781 (A), 1787 (B)",
+  "desc": "Kant’s main work: an examination of the sources, extent and limits of human reason, built from sensibility through understanding to reason. Two editions, A and B, differ in the prefaces and in the Transcendental Deduction.",
+  "concepts": [],
+  "questions": [
+   "What can I know?"
+  ]
+ },
+ {
+  "id": "b_prol",
+  "name": "Prolegomena",
+  "type": "book",
+  "period": "Enlightenment",
+  "domain": "Epistemology",
+  "ref": "1783",
+  "desc": "Kant’s shorter presentation of the Critique’s problem and results, written after the first edition was found obscure. It argues backwards from the existence of mathematics and natural science to their conditions, then asks how metaphysics could become a science. Its preface tells how Hume interrupted Kant’s “dogmatic slumber”.",
+  "concepts": [],
+  "questions": [
+   "How is metaphysics possible as a science?"
+  ]
+ },
+ {
+  "id": "k_perception",
+  "name": "Judgments of perception and of experience",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "Prolegomena §§18–22",
+  "de": "Wahrnehmungsurteile / Erfahrungsurteile",
+  "en": "judgments of perception / of experience",
+  "desc": "A judgment of perception holds only for the perceiving subject (“when the sun shines on the stone, it grows warm”). A judgment of experience claims objective validity and needs a pure concept of the understanding (“the sun warms the stone”): here, causality. A lighter route to the argument of the Second Analogy.",
+  "concepts": [],
+  "questions": [
+   "What makes a judgment objectively valid?"
+  ]
+ },
+ {
+  "id": "k_prescribes",
+  "name": "The understanding prescribes laws to nature",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "Prolegomena §36",
+  "de": "Der Verstand schöpft seine Gesetze nicht aus der Natur, sondern schreibt sie dieser vor",
+  "en": "the understanding does not draw its laws from nature but prescribes them to it",
+  "desc": "The Prolegomena’s sharpest statement of the Copernican turn. Nature, as the existence of things under universal laws, is possible because the understanding contributes the order of law within experience. Answers the question “How is nature itself possible?”",
+  "concepts": [],
+  "questions": [
+   "How is nature itself possible?"
+  ]
+ },
+ {
+  "id": "k_limits",
+  "name": "Limits and boundaries",
+  "type": "concept",
+  "domain": "Metaphysics",
+  "ref": "Prolegomena §§57–59",
+  "de": "Schranken / Grenzen",
+  "en": "limits / bounds (boundaries)",
+  "desc": "A limit is mere negation: knowledge simply stops. A boundary presupposes something beyond it to which we are positively related. Reason can draw a boundary because it can think things in themselves without knowing them, which is why the Critique is neither dogmatism nor scepticism.",
+  "concepts": [],
+  "questions": [
+   "Where exactly does knowledge end?"
+  ]
+ },
+ {
+  "id": "k_psr",
+  "name": "Principle of sufficient reason",
+  "type": "concept",
+  "domain": "Metaphysics",
+  "ref": "Leibniz, Principes de la nature et de la grâce §§7–8",
+  "de": "Satz vom zureichenden Grund",
+  "en": "principle of sufficient reason",
+  "desc": "Nothing happens without a reason that suffices to explain why it is so and not otherwise. From it Leibniz asks why there is something rather than nothing, argues that the reason cannot lie in the series of contingent things, and places it in a necessary being that carries the reason for its own existence: God.",
+  "concepts": [],
+  "questions": [
+   "Why is there something rather than nothing?"
+  ]
+ },
+ {
+  "id": "q_something",
+  "name": "Why is there something rather than nothing?",
+  "type": "question",
+  "domain": "Metaphysics",
+  "desc": "Leibniz’s first question once the principle of sufficient reason is granted: nothing is simpler than something, so existence itself needs a reason (Principes §7).",
+  "concepts": [
+   "Contingency",
+   "Necessary being"
+  ]
+ },
+ {
+  "id": "k_synthesis",
+  "name": "Synthesis",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "A76–80/B102–105",
+  "de": "Synthesis",
+  "en": "synthesis",
+  "desc": "The act of putting different representations together and grasping their manifold in one cognition. Three steps: the manifold of pure intuition is given; imagination synthesises it (a blind but indispensable function, not yet knowledge); concepts give this synthesis its unity, and that is knowledge proper. The same function that unifies representations in a judgment unifies the synthesis in intuition, which is why the categories follow the forms of judgment.",
+  "concepts": [],
+  "questions": [
+   "How does a manifold become knowledge of an object?"
+  ]
+ },
+ {
+  "id": "k_schematism",
+  "name": "Schematism",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "A137/B176 ff.; B182/A142–B185/A145",
+  "de": "Schematismus",
+  "en": "schematism",
+  "desc": "How the categories apply to appearances: as determinations of time. Quantity becomes number, quality the filling of time, relation the order of time (permanence, succession, simultaneity), and modality the sum of time (in any time, at a determinate time, in all time).",
+  "concepts": [],
+  "questions": [
+   "How can a pure concept apply to something sensible?"
+  ]
+ },
+ {
+  "id": "k_propaedeutic",
+  "name": "The Critique as propaedeutic",
+  "type": "concept",
+  "domain": "Epistemology",
+  "ref": "A xxi; B xxii–xxiii; B xxiv; B xxxvi; B xliii; B25",
+  "de": "Propädeutik",
+  "en": "propaedeutic",
+  "desc": "The Critique calls itself a treatise on method, not a system of the science itself, though it marks out the whole outline, limits and internal structure. It is the provisional organisation needed for a foundational metaphysics, “purified by the Critique”, and prepares the system Kant promises: a metaphysics of nature and of morals.",
+  "concepts": [],
+  "questions": [
+   "What is the Critique for, if not a system?"
+  ]
+ },
+ {
+  "id": "b_tlp",
+  "name": "Tractatus Logico-Philosophicus",
+  "type": "book",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "1921 (German); 1922 (German–English)",
+  "desc": "Wittgenstein’s only philosophical book published in his lifetime: seven numbered propositions with comments, on the world, language, logic and the limits of what can be said.",
+  "concepts": [
+   "Picture theory",
+   "Saying and showing",
+   "Limits of language"
+  ],
+  "questions": [
+   "How does language relate to reality?"
+  ]
+ },
+ {
+  "id": "b_pi",
+  "name": "Philosophical Investigations",
+  "type": "book",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "1953 (posthumous)",
+  "desc": "Wittgenstein’s later work, published after his death in G. E. M. Anscombe’s translation: numbered remarks (§) on meaning, understanding, rules, sensations and the method of philosophy.",
+  "concepts": [
+   "Language games",
+   "Meaning as use",
+   "Rule-following",
+   "Forms of life"
+  ],
+  "questions": [
+   "What is meaning?"
+  ]
+ },
+ {
+  "id": "w_facts",
+  "name": "World as totality of facts",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "TLP 1–2.063",
+  "de": "Tatsache; Sachverhalt; Gegenstand",
+  "en": "fact; state of affairs; object",
+  "desc": "The Tractatus opens with an ontology: the world is the totality of facts, not of things (1.1). A fact is the existence of states of affairs, which are combinations of simple objects (2, 2.01). Objects form the substance of the world (2.021); the book never gives an example of one."
+ },
+ {
+  "id": "w_picture",
+  "name": "Picture theory",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "TLP 2.1–3.5; 4.01",
+  "de": "Bild",
+  "en": "picture",
+  "desc": "A proposition is a picture of reality (4.01): its elements stand for objects, and the way they are arranged says that things are arranged that way. It is true or false by agreement with reality; no picture is true a priori (2.225). From Frege: only in the context of a proposition does a name have meaning (3.3)."
+ },
+ {
+  "id": "w_logform",
+  "name": "Logical form",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Logic",
+  "ref": "TLP 2.18; 4.12; 6.13",
+  "de": "logische Form",
+  "en": "logical form",
+  "desc": "What any picture must share with reality in order to depict it (2.18). It cannot itself be depicted: to represent it we would have to stand outside logic (4.12). Logic is not a body of doctrine but a mirror image of the world: “logic is transcendental” (6.13)."
+ },
+ {
+  "id": "w_showsay",
+  "name": "Saying and showing",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "TLP 4.022; 4.1212; 6.522",
+  "de": "sagen / zeigen",
+  "en": "saying / showing",
+  "desc": "A proposition shows its sense, and says that things stand so (4.022). What can be shown cannot be said (4.1212): logical form, the metaphysical subject, value. Wittgenstein told Russell (1919) that this was the cardinal problem of philosophy."
+ },
+ {
+  "id": "w_truthfn",
+  "name": "Truth-functions and tautology",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Logic",
+  "ref": "TLP 4.46; 5; 6.1",
+  "de": "Wahrheitsfunktion; Tautologie",
+  "en": "truth-function; tautology",
+  "desc": "Every proposition is a truth-function of elementary propositions (5). The logical constants do not stand for anything (4.0312). Tautologies and contradictions say nothing: they are senseless (sinnlos) but not nonsensical (4.461–4.4611). The propositions of logic are tautologies (6.1)."
+ },
+ {
+  "id": "w_limits",
+  "name": "Limits of language",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "TLP Preface; 5.6–5.62",
+  "de": "die Grenzen meiner Sprache",
+  "en": "the limits of my language",
+  "desc": "The book draws a limit not to thinking but to the expression of thoughts, because to draw a limit to thinking we would have to think both sides of it (Preface). “The limits of my language mean the limits of my world” (5.6). A critique of language in place of Kant’s critique of reason."
+ },
+ {
+  "id": "w_subject",
+  "name": "Metaphysical subject",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "TLP 5.631–5.641",
+  "de": "das metaphysische Subjekt",
+  "en": "the metaphysical subject",
+  "desc": "There is no thinking subject among the things in the world (5.631). The subject is a limit of the world, as the eye is not part of its own visual field (5.632–5.633). Solipsism, strictly carried out, coincides with pure realism (5.64). Echoes Schopenhauer, and Kant’s “I think”."
+ },
+ {
+  "id": "w_mystical",
+  "name": "Ethics and the mystical",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Ethics",
+  "ref": "TLP 6.4–6.522; 7",
+  "de": "das Mystische",
+  "en": "the mystical",
+  "desc": "The sense of the world must lie outside the world (6.41). There are no ethical propositions; ethics is transcendental (6.421). Not how the world is, but that it is, is the mystical (6.44). Even if every possible scientific question were answered, the problems of life would remain untouched (6.52)."
+ },
+ {
+  "id": "w_ladder",
+  "name": "The ladder",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "TLP 4.112; 6.53–6.54",
+  "de": "Leiter",
+  "en": "ladder",
+  "desc": "Philosophy is not a body of doctrine but an activity of clarification (4.112). The Tractatus’ own propositions are nonsensical: whoever understands the author uses them as steps and throws away the ladder (6.54). How to read this is the main interpretive dispute about the book."
+ },
+ {
+  "id": "w_augustine",
+  "name": "Augustine’s picture of language",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "PI §1–4",
+  "en": "Augustine’s picture of language",
+  "desc": "The Investigations opens with Augustine (Confessions I.8): words name objects, and sentences are combinations of names. Wittgenstein: this describes a system of communication, but not everything we call language (§3). The Tractatus is a refined version of the same picture."
+ },
+ {
+  "id": "w_langgame",
+  "name": "Language games",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "PI §2; §7; §11; §23",
+  "de": "Sprachspiel",
+  "en": "language-game",
+  "desc": "The builders’ language of “block”, “pillar”, “slab”, “beam” (§2). A language-game is language together with the actions into which it is woven (§7). There are countless kinds: giving orders, describing, reporting, telling a story, making a joke, thanking, praying (§23). Words are like tools in a toolbox (§11)."
+ },
+ {
+  "id": "w_use",
+  "name": "Meaning as use",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "PI §43",
+  "de": "Gebrauch",
+  "en": "use",
+  "desc": "“For a large class of cases, though not for all, in which we employ the word ‘meaning’ it can be defined thus: the meaning of a word is its use in the language” (§43). Less a theory of meaning than a reminder of where to look."
+ },
+ {
+  "id": "w_family",
+  "name": "Family resemblance",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "PI §65–71",
+  "de": "Familienähnlichkeiten",
+  "en": "family resemblances",
+  "desc": "Is there anything common to all games? “Don’t think, but look!” (§66). We find a network of overlapping similarities, like the resemblances among members of a family (§67). Aimed at the Tractatus’ demand for one general form of the proposition (§65)."
+ },
+ {
+  "id": "w_therapy",
+  "name": "Philosophy as therapy",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "PI §89–133; §309",
+  "de": "Verhexung unseres Verstandes",
+  "en": "bewitchment of our intelligence",
+  "desc": "Philosophy is a battle against the bewitchment of our intelligence by means of language (§109). “A picture held us captive” (§115). We bring words back from their metaphysical to their everyday use (§116); philosophy leaves everything as it is (§124). Its aim: to show the fly the way out of the fly-bottle (§309)."
+ },
+ {
+  "id": "w_grammar",
+  "name": "Grammar",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "PI §90; §371–373",
+  "de": "Grammatik",
+  "en": "grammar",
+  "desc": "The rules for the use of words that fix what makes sense, not school grammar. “Essence is expressed by grammar” (§371); “grammar tells what kind of object anything is” (§373). In the late work grammar takes over the role of logical form: in plain view, plural, and rooted in practice."
+ },
+ {
+  "id": "w_rules",
+  "name": "Rule-following",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "PI §185–242",
+  "de": "einer Regel folgen",
+  "en": "following a rule",
+  "desc": "The pupil told to continue “+2” writes 1000, 1004, 1008, 1012 (§185). Paradox: no course of action could be determined by a rule, because any course of action can be made out to accord with it (§201). Answer: obeying a rule is a practice, so one cannot obey a rule privately (§202)."
+ },
+ {
+  "id": "w_private",
+  "name": "Private language argument",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "PI §243–315",
+  "de": "Privatsprache",
+  "en": "private language",
+  "desc": "Could there be a language whose words refer to what only the speaker can know, his immediate private sensations (§243)? The diary sign “S” (§258): with no criterion of correctness, whatever seems right is right, and that means we cannot talk about right. The beetle in the box drops out as irrelevant (§293)."
+ },
+ {
+  "id": "w_formlife",
+  "name": "Forms of life",
+  "type": "concept",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "PI §19; §23; §241",
+  "de": "Lebensform",
+  "en": "form of life",
+  "desc": "To imagine a language is to imagine a form of life (§19). Humans agree in the language they use: not agreement in opinions, but in form of life (§241). “What has to be accepted, the given, is, so one could say, forms of life” (Part II; PPF §345). “If a lion could talk, we could not understand him” (PPF §327)."
+ },
+ {
+  "id": "q_wmachine",
+  "name": "Can a machine follow a rule?",
+  "type": "question",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "ref": "PI §193; §202; §281; §359–360",
+  "desc": "Wittgenstein treats “a machine cannot think” as a grammatical remark, not an empirical one: we say of a human being, and of what is like one, that it thinks (PI §§359–360; compare §281). He also notes that a machine seen as a symbol of its own working seems to contain its future movements in advance, although a real machine can bend, break or melt (§§193–194), and that obeying a rule is a practice (§202). Does a system trained on our practices take part in them, or only produce outputs that accord with them?",
+  "questions": [
+   "Can an artificial system act for reasons, or only produce outputs?"
+  ]
+ },
+ {
+  "id": "vienna_circle",
+  "name": "Vienna Circle (logical positivism)",
+  "type": "school",
+  "period": "19th–20th C.",
+  "domain": "Logic",
+  "desc": "Schlick, Carnap, Neurath, Waismann, Feigl and others, meeting from 1924. They read the Tractatus as a charter: a statement’s meaning is its method of verification, and metaphysics is meaningless. Wittgenstein met some of them from 1927 and rejected the reading: they took the book’s limits and ignored what it said lay beyond them.",
+  "ref": "Hahn, Neurath and Carnap, Wissenschaftliche Weltauffassung: Der Wiener Kreis (1929)"
+ },
+ {
+  "id": "carnap",
+  "name": "Rudolf Carnap",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Logic",
+  "desc": "Leading member of the Vienna Circle. In “The Elimination of Metaphysics through Logical Analysis of Language” (1932) he argued that metaphysical sentences are pseudo-statements without meaning: an heir of the Tractatus’ critique of language, and a flat “no” to Kant’s question whether metaphysics can be a science.",
+  "concepts": [
+   "Verificationism",
+   "Logical syntax",
+   "Elimination of metaphysics"
+  ],
+  "questions": [
+   "Can metaphysics be a science?"
+  ],
+  "works": [
+   "Der logische Aufbau der Welt (1928)",
+   "“The Elimination of Metaphysics through Logical Analysis of Language” (1932)",
+   "The Logical Syntax of Language (1934)"
+  ],
+  "impact": "Took from the Tractatus that logic is tautologous and metaphysics is nonsense, but not that anything shows itself. Shaped analytic philosophy of science in the United States after emigrating in 1935.",
+  "years": [
+   1891,
+   1970
+  ]
+ },
+ {
+  "id": "ramsey",
+  "name": "Frank P. Ramsey",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Logic",
+  "desc": "Cambridge mathematician and philosopher (1903–1930). Worked on the English translation of the Tractatus as an undergraduate, visited Wittgenstein in Austria, and became its sharpest early critic. Wittgenstein credits him, and the economist Piero Sraffa, in the preface to the Investigations.",
+  "concepts": [
+   "Subjective probability",
+   "Ramsey sentences"
+  ],
+  "questions": [
+   "What is truth?"
+  ],
+  "works": [
+   "“Critical Notice” of the Tractatus, Mind (1923)",
+   "“The Foundations of Mathematics” (1925)",
+   "“Truth and Probability” (1926)"
+  ],
+  "impact": "Founded the subjective theory of probability and decision theory; his criticisms helped push Wittgenstein away from the Tractatus. Died at 26.",
+  "years": [
+   1903,
+   1930
+  ]
+ },
+ {
+  "id": "anscombe",
+  "name": "G. E. M. Anscombe",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Ethics",
+  "desc": "Wittgenstein’s student, translator of the Investigations (1953) and one of his literary executors. Her Intention (1957), on acting intentionally and practical knowledge, is a founding text of modern philosophy of action.",
+  "concepts": [
+   "Intention",
+   "Practical knowledge",
+   "Action under a description"
+  ],
+  "questions": [
+   "What is it to act intentionally?"
+  ],
+  "works": [
+   "Intention (1957)",
+   "“Modern Moral Philosophy” (1958)",
+   "An Introduction to Wittgenstein’s Tractatus (1959)",
+   "Translator, Philosophical Investigations (1953)"
+  ],
+  "impact": "Founded the modern philosophy of action, and with “Modern Moral Philosophy” prepared the revival of virtue ethics.",
+  "years": [
+   1919,
+   2001
+  ]
+ },
+ {
+  "id": "kripke",
+  "name": "Saul Kripke",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "desc": "Wittgenstein on Rules and Private Language (1982) reads PI §201 as a sceptical paradox: no fact about me fixes what I mean by a word. The “sceptical solution” places correctness in community agreement. Influential, and widely disputed as a reading of Wittgenstein (“Kripkenstein”).",
+  "concepts": [
+   "Rule-following paradox",
+   "Sceptical solution"
+  ],
+  "questions": [
+   "What fixes what a word means?"
+  ],
+  "works": [
+   "Naming and Necessity (1980)",
+   "Wittgenstein on Rules and Private Language (1982)"
+  ],
+  "impact": "Changed philosophy of language and modal logic; made rule-following a central problem, even for readers who reject his reading of Wittgenstein.",
+  "years": [
+   1940,
+   2022
+  ]
+ },
+ {
+  "id": "k_ithink",
+  "name": "The “I think” (apperception)",
+  "type": "concept",
+  "period": "Enlightenment",
+  "domain": "Epistemology",
+  "ref": "Critique of Pure Reason B131–136 (§16); A106–108",
+  "de": "transzendentale Apperzeption; „Ich denke“",
+  "en": "transcendental apperception; “I think”",
+  "desc": "The “I think” must be able to accompany all my representations (B131): representations count as mine only because they can be brought together in one self-consciousness. That unity is the highest condition of all combination, and the categories are its forms. It is a formal condition of thinking, not an intuition of a self: through it I am conscious that I am, not of how I appear to myself or what I am in myself (B157)."
+ },
+ {
+  "id": "k_paralogisms",
+  "name": "Paralogisms of pure reason",
+  "type": "concept",
+  "period": "Enlightenment",
+  "domain": "Metaphysics",
+  "ref": "Critique of Pure Reason A341–405 (first edition); B399–432 (second edition)",
+  "de": "Paralogismen der reinen Vernunft",
+  "en": "paralogisms of pure reason",
+  "desc": "Kant’s critique of rational psychology: the attempt to prove from the bare “I think” that the soul is a substance, simple, numerically identical over time, and distinct from the body. Each proof slides from the formal unity of thought to claims about an object that is never given in intuition, a syllogism with an ambiguous middle term. The soul remains an idea of reason, not an object of knowledge (compare the Ideas of reason)."
+ },
+ {
+  "id": "lovelace",
+  "name": "Ada Lovelace",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Mind & AI",
+  "years": [
+   1815,
+   1852
+  ],
+  "ref": "“Notes by the Translator”, Note G, in Menabrea, Sketch of the Analytical Engine, Scientific Memoirs 3 (1843)",
+  "works": [
+   "Translation of Menabrea’s Sketch of the Analytical Engine, with her Notes A–G (1843)"
+  ],
+  "impact": "Saw that a general-purpose engine could manipulate symbols of any kind, not only numbers, and set out the first published program (Bernoulli numbers, Note G).",
+  "desc": "Her Notes on Babbage’s Analytical Engine (1843) describe a machine that could act on symbols other than numbers, and give a procedure for computing Bernoulli numbers. Note G adds a caution that became famous: “The Analytical Engine has no pretensions whatever to originate anything. It can do whatever we know how to order it to perform.” Turing answered it as “Lady Lovelace’s Objection” (1950)."
+ },
+ {
+  "id": "turing",
+  "name": "Alan Turing",
+  "type": "philosopher",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "years": [
+   1912,
+   1954
+  ],
+  "ref": "“Computing Machinery and Intelligence”, Mind 59 (1950): 433–460",
+  "works": [
+   "“On Computable Numbers” (1936)",
+   "“Computing Machinery and Intelligence” (1950)"
+  ],
+  "impact": "Founded the theory of computation and framed the modern debate about machine intelligence.",
+  "desc": "Defined computation with the Turing machine (1936). In 1950 he called the question “Can machines think?” “too meaningless to deserve discussion” and put the imitation game in its place: an interrogator questions a machine and a human by text and tries to tell them apart. He answered nine objections, among them the argument from consciousness and Lady Lovelace’s, and predicted that by the end of the century one could speak of machines thinking without expecting to be contradicted. He took part in Wittgenstein’s 1939 Cambridge lectures on the foundations of mathematics.",
+  "sources": [
+   {
+    "t": "SEP: The Turing Test",
+    "u": "https://plato.stanford.edu/entries/turing-test/"
+   }
+  ]
+ },
+ {
+  "id": "ryle",
+  "name": "Gilbert Ryle",
+  "type": "philosopher",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "years": [
+   1900,
+   1976
+  ],
+  "ref": "The Concept of Mind (1949), ch. 1–2",
+  "works": [
+   "The Concept of Mind (1949)"
+  ],
+  "impact": "Made the critique of Cartesian dualism a starting point for analytic philosophy of mind; the knowing-how and knowing-that distinction comes from him.",
+  "desc": "Attacked the “official doctrine”, descended from Descartes, that a person is a body plus a hidden inner mind, and named it “the dogma of the Ghost in the Machine”. Treating the mind as a second, inner thing is a category mistake; much of what we call mind is a matter of capacities and dispositions to act, and knowing how is not reducible to knowing that."
+ },
+ {
+  "id": "putnam",
+  "name": "Hilary Putnam",
+  "type": "philosopher",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "years": [
+   1926,
+   2016
+  ],
+  "ref": "“Psychological Predicates” (1967), reprinted as “The Nature of Mental States”",
+  "works": [
+   "“Psychological Predicates” (1967)",
+   "“The Meaning of ‘Meaning’” (1975)",
+   "Representation and Reality (1988)"
+  ],
+  "impact": "Gave functionalism its classic form and then became one of its sharpest critics; his semantic externalism reshaped philosophy of language.",
+  "desc": "Proposed that mental states are functional states, defined by their causal roles rather than by what realises them, so the same state could be realised in brains, in other organisms or in machines (multiple realisability). He later rejected machine functionalism (Representation and Reality, 1988), and his externalism about meaning (1975) bears on whether a system’s words can refer to anything."
+ },
+ {
+  "id": "searle",
+  "name": "John Searle",
+  "type": "philosopher",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "years": [
+   1932,
+   2025
+  ],
+  "ref": "“Minds, Brains, and Programs”, Behavioral and Brain Sciences 3 (1980): 417–457",
+  "works": [
+   "Speech Acts (1969)",
+   "“Minds, Brains, and Programs” (1980)",
+   "Intentionality (1983)"
+  ],
+  "impact": "His Chinese Room is the most discussed argument against strong AI.",
+  "desc": "Imagines himself in a room following a rulebook to answer questions in Chinese, which he does not understand. The answers are correct, yet nothing in the room understands Chinese; so running a program cannot be sufficient for understanding, because syntax is not sufficient for semantics. He held that minds are caused by the specific causal powers of brains, and defended intrinsic intentionality against the view that meaning is only ascribed by observers.",
+  "sources": [
+   {
+    "t": "SEP: The Chinese Room Argument",
+    "u": "https://plato.stanford.edu/entries/chinese-room/"
+   }
+  ]
+ },
+ {
+  "id": "dreyfus",
+  "name": "Hubert Dreyfus",
+  "type": "philosopher",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "years": [
+   1929,
+   2017
+  ],
+  "ref": "What Computers Can’t Do (1972); “Why Heideggerian AI Failed and How Fixing It Would Require Making It More Heideggerian” (2007)",
+  "works": [
+   "What Computers Can’t Do (1972; revised as What Computers Still Can’t Do, 1992)",
+   "Being-in-the-World (1991)"
+  ],
+  "impact": "The leading philosophical critic of symbolic AI, and the main channel through which Heidegger and Merleau-Ponty entered cognitive science.",
+  "desc": "Argued, drawing on Heidegger, Merleau-Ponty and the later Wittgenstein, that everyday intelligence rests on embodied skill and a background of practices that cannot be spelled out as explicit rules: any rule needs further rules for its application, a regress that skilled coping, not more rules, brings to an end. He later argued that even robotics inspired by Heidegger missed how relevance shifts with the situation (2007)."
+ },
+ {
+  "id": "fodor",
+  "name": "Jerry Fodor",
+  "type": "philosopher",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "years": [
+   1935,
+   2017
+  ],
+  "ref": "The Language of Thought (1975); Fodor and Pylyshyn, “Connectionism and Cognitive Architecture”, Cognition 28 (1988)",
+  "works": [
+   "The Language of Thought (1975)",
+   "The Modularity of Mind (1983)"
+  ],
+  "impact": "Defined the classical computational theory of mind and the terms of its quarrel with connectionism.",
+  "desc": "Defended the computational theory of mind in its classical form: thinking is computation over mental representations with a language-like syntax, a “language of thought”. With Pylyshyn (1988) he argued that connectionist networks cannot explain the systematicity of thought, that anyone who can think “John loves Mary” can think “Mary loves John”, unless they implement such a symbol system.",
+  "sources": [
+   {
+    "t": "SEP: The Language of Thought Hypothesis",
+    "u": "https://plato.stanford.edu/entries/language-thought/"
+   }
+  ]
+ },
+ {
+  "id": "dennett",
+  "name": "Daniel Dennett",
+  "type": "philosopher",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "years": [
+   1942,
+   2024
+  ],
+  "ref": "The Intentional Stance (1987), ch. 1–2; Consciousness Explained (1991)",
+  "works": [
+   "Brainstorms (1978)",
+   "The Intentional Stance (1987)",
+   "Consciousness Explained (1991)"
+  ],
+  "impact": "The most influential defender of the view that having beliefs is a matter of being reliably interpretable as having them.",
+  "desc": "We can predict a system from the physical stance, the design stance or the intentional stance: treating it as a rational agent with beliefs and desires. Whatever is reliably predictable from the intentional stance is a true believer; no further inner fact settles the matter. A lifelong critic of the Chinese Room and of the idea of an inner theatre where consciousness happens."
+ },
+ {
+  "id": "nagel",
+  "name": "Thomas Nagel",
+  "type": "philosopher",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "years": [
+   1937,
+   null
+  ],
+  "ref": "“What Is It Like to Be a Bat?”, Philosophical Review 83 (1974): 435–450",
+  "works": [
+   "“What Is It Like to Be a Bat?” (1974)",
+   "The View from Nowhere (1986)"
+  ],
+  "impact": "Gave the problem of consciousness its standard formulation: what it is like to be something.",
+  "desc": "An organism has conscious mental states if and only if there is something it is like to be that organism. This subjective character is not captured by any physical or functional description given from outside, so reductive theories leave consciousness out; we cannot know what it is like to be a bat by learning everything about its echolocation."
+ },
+ {
+  "id": "harnad",
+  "name": "Stevan Harnad",
+  "type": "philosopher",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "years": [
+   1945,
+   null
+  ],
+  "ref": "“The Symbol Grounding Problem”, Physica D 42 (1990): 335–346",
+  "works": [
+   "“The Symbol Grounding Problem” (1990)"
+  ],
+  "impact": "Named the problem that every debate about whether language models understand still turns on.",
+  "desc": "Named the symbol grounding problem: how can the meanings of a formal system’s symbols be intrinsic to the system, rather than parasitic on the meanings in our heads? Manipulating symbols by their shapes only links symbols to more symbols, like trying to learn Chinese from a Chinese–Chinese dictionary. His proposal: ground elementary symbols in the system’s own sensorimotor categories."
+ },
+ {
+  "id": "chalmers",
+  "name": "David Chalmers",
+  "type": "philosopher",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "years": [
+   1966,
+   null
+  ],
+  "ref": "“Facing Up to the Problem of Consciousness”, Journal of Consciousness Studies 2 (1995): 200–219",
+  "works": [
+   "The Conscious Mind (1996)",
+   "with Andy Clark, “The Extended Mind” (1998)",
+   "“Could a Large Language Model Be Conscious?” (2023)"
+  ],
+  "impact": "Set the terms of contemporary consciousness studies; one of the first philosophers to assess language models directly.",
+  "desc": "Separated the “easy problems” of consciousness, explaining functions such as discrimination, report and attention, from the hard problem: why any of this is accompanied by experience (1995). With Andy Clark he proposed the extended mind (1998). In 2023 he judged it unlikely that the language models of the time were conscious, while treating conscious successors as a serious possibility.",
+  "sources": [
+   {
+    "t": "SEP: Consciousness",
+    "u": "https://plato.stanford.edu/entries/consciousness/"
+   }
+  ]
+ },
+ {
+  "id": "clark",
+  "name": "Andy Clark",
+  "type": "philosopher",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "years": [
+   1957,
+   null
+  ],
+  "ref": "Clark and Chalmers, “The Extended Mind”, Analysis 58 (1998): 7–19; Surfing Uncertainty (2016)",
+  "works": [
+   "Being There (1997)",
+   "with David Chalmers, “The Extended Mind” (1998)",
+   "Surfing Uncertainty (2016)"
+  ],
+  "impact": "Leading voice of embodied and extended cognition, and of predictive processing in philosophy.",
+  "desc": "With Chalmers, argued that cognitive processes can extend beyond the skull: Otto’s notebook plays for him the role that biological memory plays for Inga. Later a leading defender of predictive processing: the brain as a prediction machine that anticipates its sensory input and learns from its errors."
+ },
+ {
+  "id": "shanahan",
+  "name": "Murray Shanahan",
+  "type": "philosopher",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "Embodiment and the Inner Life (2010); “Talking About Large Language Models”, Communications of the ACM 67 (2024)",
+  "works": [
+   "Embodiment and the Inner Life (2010)",
+   "“Talking About Large Language Models” (2024)",
+   "with McDonell and Reynolds, “Role Play with Large Language Models”, Nature (2023)"
+  ],
+  "impact": "Brings Wittgenstein’s later philosophy to bear on cognitive robotics and on how we describe language models.",
+  "desc": "Cognitive roboticist at Imperial College London, also at Google DeepMind. Embodiment and the Inner Life (2010) brings Wittgenstein’s private language remarks into the science of consciousness. In “Talking About Large Language Models” he urges care in applying words like “knows”, “believes” and “thinks” to systems built to predict the next token; with McDonell and Reynolds he proposes describing dialogue agents as engaged in role-play.",
+  "sources": [
+   {
+    "t": "Shanahan: Embodiment and the Inner Life (book page)",
+    "u": "https://www.doc.ic.ac.uk/~mpsha/EIL.html"
+   }
+  ]
+ },
+ {
+  "id": "helmholtz",
+  "name": "Hermann von Helmholtz",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Epistemology",
+  "years": [
+   1821,
+   1894
+  ],
+  "ref": "Handbuch der physiologischen Optik, vol. III (1867)",
+  "works": [
+   "Handbuch der physiologischen Optik (1856–1867)",
+   "“The Facts in Perception” (1878)"
+  ],
+  "impact": "Turned Kant’s question about the conditions of experience into a research programme in the physiology of perception.",
+  "desc": "Physicist and physiologist who read Kant’s account of experience through the science of the senses. Perception, he argued, works by “unconscious inferences” from sensations to their most likely causes. The idea is a direct ancestor of predictive-processing accounts of the brain."
+ },
+ {
+  "id": "b_wholehog",
+  "name": "Going Whole Hog (Cappelen and Dever)",
+  "type": "book",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "arXiv:2504.13988 (submitted 18 April 2025); book manuscript",
+  "desc": "Defends the “Whole Hog Thesis”: sophisticated language models such as ChatGPT are full-blown linguistic and cognitive agents, with understanding, beliefs, desires, knowledge and intentions. It answers “Games of Lacks” (semantic grounding, embodiment, justification, intrinsic intentionality) by arguing that the models do not lack these or that they are not truly necessary, and says it does not presuppose functionalism.",
+  "sources": [
+   {
+    "t": "arXiv:2504.13988",
+    "u": "https://arxiv.org/abs/2504.13988"
+   }
+  ]
+ },
+ {
+  "id": "b_butlin",
+  "name": "Consciousness in Artificial Intelligence (Butlin, Long et al.)",
+  "type": "book",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "arXiv:2308.08708 (2023)",
+  "desc": "A report by nineteen authors that derives indicator properties from scientific theories of consciousness (recurrent processing, global workspace, higher-order, predictive processing, attention schema, agency and embodiment) and assesses AI systems against them. It concludes that no current system is a strong candidate, and that there are no obvious technical barriers to building systems that satisfy the indicators.",
+  "sources": [
+   {
+    "t": "arXiv:2308.08708",
+    "u": "https://arxiv.org/abs/2308.08708"
+   }
+  ]
+ },
+ {
+  "id": "b_octopus",
+  "name": "Climbing towards NLU (Bender and Koller)",
+  "type": "book",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "“Climbing towards NLU: On Meaning, Form, and Understanding in the Age of Data”, Proceedings of ACL 2020",
+  "desc": "Argues that a system trained only on linguistic form cannot in principle learn meaning, understood as the relation between form and something outside language, including the speaker’s communicative intent. Thought experiment: a very clever octopus taps the cable between two people stranded on islands, learns to imitate one of them, and is exposed as soon as the other asks for help with a new, real situation."
+ },
+ {
+  "id": "c_turingtest",
+  "name": "Imitation game (Turing test)",
+  "type": "concept",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "Turing 1950, §§1–2, 6",
+  "desc": "Turing’s replacement for “Can machines think?”: if an interrogator questioning by text cannot reliably tell the machine from the human, the machine does well at the game. Critics read it as behaviourism about thought; defenders read it as the same standard of evidence we use for other minds.",
+  "sources": [
+   {
+    "t": "SEP: The Turing Test",
+    "u": "https://plato.stanford.edu/entries/turing-test/"
+   }
+  ]
+ },
+ {
+  "id": "c_chineseroom",
+  "name": "Chinese Room",
+  "type": "concept",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "Searle 1980",
+  "desc": "Searle’s thought experiment against the claim that the right program would understand. The main replies: the systems reply (the whole room understands), the robot reply (give it sensors and motors), the brain simulator reply and the other-minds reply. Searle answered each, and the argument is argued over again for language models.",
+  "sources": [
+   {
+    "t": "SEP: The Chinese Room Argument",
+    "u": "https://plato.stanford.edu/entries/chinese-room/"
+   }
+  ]
+ },
+ {
+  "id": "c_functionalism",
+  "name": "Functionalism",
+  "type": "concept",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "Putnam 1967; Block, “Troubles with Functionalism” (1978)",
+  "desc": "Mental states are defined by what they do, by their causal relations to inputs, outputs and other states, not by what they are made of. If so, the right organisation could be realised in silicon as well as in neurons. The main objections come from consciousness (absent and inverted qualia) and from understanding (the Chinese Room).",
+  "sources": [
+   {
+    "t": "SEP: Functionalism",
+    "u": "https://plato.stanford.edu/entries/functionalism/"
+   }
+  ]
+ },
+ {
+  "id": "c_ctm",
+  "name": "Computational theory of mind",
+  "type": "concept",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "Fodor 1975; Newell and Simon, “Computer Science as Empirical Inquiry” (1976)",
+  "desc": "Thinking is computation: the manipulation of representations by rules sensitive to their form, as in a Turing machine. In its classical version the representations form a language of thought; connectionist versions replace symbols with patterns of activation in networks. It is the background against which the question about language models is asked.",
+  "sources": [
+   {
+    "t": "SEP: The Computational Theory of Mind",
+    "u": "https://plato.stanford.edu/entries/computational-mind/"
+   }
+  ]
+ },
+ {
+  "id": "c_intstance",
+  "name": "Intentional stance",
+  "type": "concept",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "Dennett, The Intentional Stance (1987)",
+  "desc": "Predicting a system by treating it as a rational agent with beliefs and desires appropriate to its situation. For Dennett there is nothing more to having beliefs than being reliably predictable in this way, which makes the question whether a machine “really” believes look less deep than it sounds. Critics reply that this confuses evidence for belief with belief."
+ },
+ {
+  "id": "c_grounding",
+  "name": "Symbol grounding",
+  "type": "concept",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "Harnad 1990",
+  "desc": "How do a system’s symbols come to mean anything for the system itself? For language models trained on text, some argue that form alone cannot yield meaning (Bender and Koller 2020); others reply that use within a practice, or links to the world through perception, action and tools, may be enough, or that grounding is not necessary at all (Cappelen and Dever)."
+ },
+ {
+  "id": "c_4e",
+  "name": "Embodied and extended mind (4E)",
+  "type": "concept",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "Varela, Thompson and Rosch, The Embodied Mind (1991); Clark and Chalmers 1998",
+  "desc": "Cognition as embodied, embedded, enactive and extended: not a program running in the head but a process spread across brain, body and world. Its roots run through phenomenology, especially Merleau-Ponty. The extended-mind thesis adds that tools such as a notebook can be part of a cognitive process. A challenge to the idea that intelligence is disembodied computation.",
+  "sources": [
+   {
+    "t": "SEP: Embodied Cognition",
+    "u": "https://plato.stanford.edu/entries/embodied-cognition/"
+   }
+  ]
+ },
+ {
+  "id": "c_hardproblem",
+  "name": "Hard problem of consciousness",
+  "type": "concept",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "Chalmers 1995; Nagel 1974",
+  "desc": "Why is there something it is like to undergo some physical processes? Explaining the functions of the mind, the easy problems, seems to leave this open. For AI it splits the question: a system might match every function and the question of experience would remain.",
+  "sources": [
+   {
+    "t": "SEP: Consciousness",
+    "u": "https://plato.stanford.edu/entries/consciousness/"
+   }
+  ]
+ },
+ {
+  "id": "c_predictive",
+  "name": "Predictive processing",
+  "type": "concept",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "Clark 2016; Hohwy, The Predictive Mind (2013); Swanson, Frontiers in Systems Neuroscience 10 (2016)",
+  "desc": "The brain as a hierarchical prediction machine: it continually predicts its sensory input and updates on the errors, so perception is a controlled hypothesis about the causes of sensation. It descends from Helmholtz’s unconscious inference, and has been read as having Kantian roots, since what is perceived depends on the perceiver’s own prior structure."
+ },
+ {
+  "id": "q_machines_think",
+  "name": "Can machines think?",
+  "type": "question",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "desc": "Turing’s question (1950), which he thought “too meaningless to deserve discussion” and replaced with a test. Descartes had answered no: a machine could never arrange words to answer the sense of whatever is said in its presence (Discourse V). Wittgenstein treats the denial as grammar rather than discovery (PI §360). Language models have reopened it."
+ },
+ {
+  "id": "q_understanding",
+  "name": "Do language models understand?",
+  "type": "question",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "desc": "Is fluent, accurate text enough for understanding, or is something missing: grounding in perception and action, intrinsic intentionality, communicative intent, consciousness? Answers range from no (Searle’s heirs; Bender and Koller) to yes (Cappelen and Dever), with others urging care about which everyday words fit these systems at all (Shanahan)."
+ },
+ {
+  "id": "q_ai_conscious",
+  "name": "Could an AI be conscious?",
+  "type": "question",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "desc": "The answer depends on the theory of consciousness: functionalist theories allow it in principle, Searle’s biological view denies that computation suffices, and the hard problem makes any test uncertain. Recent work derives indicators from scientific theories (Butlin, Long et al. 2023) or weighs the case for language models directly (Chalmers 2023)."
+ },
+ {
+  "id": "s_gofai",
+  "name": "Symbolic AI (GOFAI)",
+  "type": "school",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "Haugeland, Artificial Intelligence: The Very Idea (1985); Newell and Simon 1976",
+  "desc": "“Good Old-Fashioned AI”, Haugeland’s name for the programme of building intelligence from explicit symbols and rules: logic, search, expert systems. Its working hypothesis was Newell and Simon’s: a physical symbol system has the means for general intelligent action. The main target of Dreyfus’s critique."
+ },
+ {
+  "id": "s_connectionism",
+  "name": "Connectionism and deep learning",
+  "type": "school",
+  "period": "Contemporary",
+  "domain": "Mind & AI",
+  "ref": "Rumelhart, McClelland and the PDP Research Group, Parallel Distributed Processing (1986)",
+  "desc": "Intelligence from networks of simple units whose connection weights are learned from data rather than written by hand: parallel distributed processing in the 1980s, and later deep learning, from which today’s language models descend. Fodor and Pylyshyn (1988) argued that such networks cannot explain the systematic structure of thought; the argument continues over what large models learn."
+ }
+]

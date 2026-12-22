@@ -1,0 +1,825 @@
+{
+ "categories": [
+  "Reality and existence",
+  "Mind and self",
+  "Free will and fate",
+  "Time and change",
+  "Right, wrong and meaning",
+  "Knowledge and reason",
+  "Machines and agency"
+ ],
+ "items": [
+  {
+   "id": "r1",
+   "c": "Reality and existence",
+   "q": "Why is there something rather than nothing?",
+   "n": [
+    [
+     "leibniz",
+     "nothing is without a sufficient reason"
+    ],
+    [
+     "k_psr",
+     "the argument itself"
+    ],
+    [
+     "heidegger",
+     "asks what it means to be"
+    ],
+    [
+     "k_antinomies",
+     "proofs on both sides about the world as a whole"
+    ],
+    [
+     "q_something"
+    ]
+   ]
+  },
+  {
+   "id": "r2",
+   "c": "Reality and existence",
+   "q": "Is the world real, or could everything be an illusion?",
+   "n": [
+    [
+     "descartes",
+     "doubt everything, then find the cogito"
+    ],
+    [
+     "sextus",
+     "suspend judgment on how things really are"
+    ],
+    [
+     "berkeley",
+     "to be is to be perceived"
+    ],
+    [
+     "kant",
+     "empirically real, transcendentally ideal"
+    ],
+    [
+     "k_scandal",
+     "can the external world be proved?"
+    ]
+   ]
+  },
+  {
+   "id": "r3",
+   "c": "Reality and existence",
+   "q": "Does anything exist when no one is perceiving it?",
+   "n": [
+    [
+     "berkeley",
+     "nothing outside perception, but God perceives all"
+    ],
+    [
+     "locke",
+     "primary qualities belong to things themselves"
+    ],
+    [
+     "c_phenomena",
+     "we know appearances; things in themselves can be thought, not known"
+    ],
+    [
+     "k_scandal"
+    ]
+   ]
+  },
+  {
+   "id": "r4",
+   "c": "Reality and existence",
+   "q": "Is reality fundamentally physical, or is mind more basic?",
+   "n": [
+    [
+     "democritus",
+     "atoms and void"
+    ],
+    [
+     "plato",
+     "the Forms are more real than bodies"
+    ],
+    [
+     "descartes",
+     "two substances, mind and extension"
+    ],
+    [
+     "spinoza",
+     "one substance, with thought and extension as attributes"
+    ],
+    [
+     "berkeley",
+     "only minds and their ideas exist"
+    ],
+    [
+     "hegel",
+     "reality is Spirit developing"
+    ]
+   ]
+  },
+  {
+   "id": "r5",
+   "c": "Reality and existence",
+   "q": "Is there a difference between the unknown and the unknowable?",
+   "n": [
+    [
+     "k_limits",
+     "limits and bounds of knowledge"
+    ],
+    [
+     "c_phenomena",
+     "things in themselves: thinkable, not knowable"
+    ],
+    [
+     "wittgenstein",
+     "what cannot be said must be passed over"
+    ]
+   ]
+  },
+  {
+   "id": "r6",
+   "c": "Reality and existence",
+   "q": "Is mathematics discovered, or invented by the human mind?",
+   "n": [
+    [
+     "plato",
+     "mathematical truths belong to the Forms"
+    ],
+    [
+     "k_spacetime",
+     "constructed in pure intuition, space and time"
+    ],
+    [
+     "frege",
+     "arithmetic reduces to logic"
+    ],
+    [
+     "russell",
+     "logicism in Principia Mathematica"
+    ],
+    [
+     "c_synthetic",
+     "7 + 5 = 12 as synthetic a priori"
+    ]
+   ]
+  },
+  {
+   "id": "s1",
+   "c": "Mind and self",
+   "q": "Are you the same person you were ten years ago?",
+   "n": [
+    [
+     "locke",
+     "personal identity rests on memory and consciousness"
+    ],
+    [
+     "hume",
+     "no impression of a self, only a bundle"
+    ],
+    [
+     "k_faculties",
+     "the “I think” accompanies all representations"
+    ],
+    [
+     "q_self"
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "c": "Mind and self",
+   "q": "Is your sense of a continuous self real, or a story?",
+   "n": [
+    [
+     "descartes",
+     "the self as a thinking thing"
+    ],
+    [
+     "hume",
+     "the self is a bundle of perceptions"
+    ],
+    [
+     "k_faculties",
+     "the unity of apperception"
+    ],
+    [
+     "sartre",
+     "consciousness is nothingness, not a thing"
+    ],
+    [
+     "q_self"
+    ]
+   ]
+  },
+  {
+   "id": "s3",
+   "c": "Mind and self",
+   "q": "Could a machine ever truly be conscious, or only act like it?",
+   "n": [
+    [
+     "descartes",
+     "mind is distinct from mechanism; machines lack flexible reason"
+    ],
+    [
+     "c_intentionality",
+     "consciousness is always of something"
+    ],
+    [
+     "merleau",
+     "the lived body is the basis of mind"
+    ],
+    [
+     "c_dasein",
+     "being in a world rather than processing"
+    ]
+   ]
+  },
+  {
+   "id": "s4",
+   "c": "Mind and self",
+   "q": "Can you ever truly know what another person experiences?",
+   "n": [
+    [
+     "wittgenstein",
+     "the private language argument"
+    ],
+    [
+     "hegel",
+     "selves are constituted by recognition"
+    ],
+    [
+     "sartre",
+     "the look of the other"
+    ],
+    [
+     "husserl",
+     "empathy and a shared world"
+    ]
+   ]
+  },
+  {
+   "id": "s5",
+   "c": "Mind and self",
+   "q": "Where do you end and the rest of the world begin?",
+   "n": [
+    [
+     "merleau",
+     "the body is how I belong to the world"
+    ],
+    [
+     "heidegger",
+     "being-in-the-world, not a subject facing it"
+    ],
+    [
+     "descartes",
+     "mind sharply separate from body and world"
+    ],
+    [
+     "k_spacetime",
+     "outer sense (space) and inner sense (time)"
+    ]
+   ]
+  },
+  {
+   "id": "f1",
+   "c": "Free will and fate",
+   "q": "Do you choose your actions, or only feel that you do?",
+   "n": [
+    [
+     "spinoza",
+     "freedom is understanding necessity"
+    ],
+    [
+     "stoics",
+     "what is up to us is our judgments"
+    ],
+    [
+     "k_freedom",
+     "freedom thinkable, not knowable"
+    ],
+    [
+     "sartre",
+     "radically free; denying it is bad faith"
+    ],
+    [
+     "schopenhauer",
+     "we can do what we will, not will what we will"
+    ],
+    [
+     "q_freedom"
+    ]
+   ]
+  },
+  {
+   "id": "f2",
+   "c": "Free will and fate",
+   "q": "If everything has a cause, is freedom an illusion?",
+   "n": [
+    [
+     "q_causation"
+    ],
+    [
+     "hume",
+     "liberty and necessity are compatible"
+    ],
+    [
+     "k_antinomies",
+     "third antinomy: causality through freedom"
+    ],
+    [
+     "epicurus",
+     "the atomic swerve"
+    ],
+    [
+     "k_freedom",
+     "nature and freedom, appearance and thing in itself"
+    ]
+   ]
+  },
+  {
+   "id": "f3",
+   "c": "Free will and fate",
+   "q": "Are you responsible for choices shaped by what you never picked?",
+   "n": [
+    [
+     "aristotle",
+     "voluntary action is the basis of responsibility"
+    ],
+    [
+     "c_catimperative",
+     "autonomy: acting from the law one gives oneself"
+    ],
+    [
+     "nietzsche",
+     "suspicious of free will and guilt"
+    ],
+    [
+     "sartre",
+     "bad faith: pretending we are not free"
+    ],
+    [
+     "stoics",
+     "what is up to us"
+    ]
+   ]
+  },
+  {
+   "id": "f4",
+   "c": "Free will and fate",
+   "q": "Does it matter whether free will is real, if we must act as though it is?",
+   "n": [
+    [
+     "kant",
+     "we must act under the idea of freedom"
+    ],
+    [
+     "hume",
+     "compatibilism: liberty of acting"
+    ],
+    [
+     "stoics",
+     "accept what is not up to us"
+    ],
+    [
+     "sartre",
+     "condemned to be free"
+    ]
+   ]
+  },
+  {
+   "id": "t1",
+   "c": "Time and change",
+   "q": "Does the past still exist, or only the present moment?",
+   "n": [
+    [
+     "augustine",
+     "time as a stretching of the soul"
+    ],
+    [
+     "husserl",
+     "retention and protention in consciousness"
+    ],
+    [
+     "heidegger",
+     "temporality as the structure of existence"
+    ]
+   ]
+  },
+  {
+   "id": "t2",
+   "c": "Time and change",
+   "q": "Is the flow of time real, or just how we experience it?",
+   "n": [
+    [
+     "newton",
+     "absolute, true time"
+    ],
+    [
+     "leibniz",
+     "time as the order of succession"
+    ],
+    [
+     "kant",
+     "time as the form of inner intuition"
+    ],
+    [
+     "k_schematism",
+     "categories applied as determinations of time"
+    ],
+    [
+     "heraclitus",
+     "everything flows"
+    ],
+    [
+     "parmenides",
+     "change is illusion"
+    ]
+   ]
+  },
+  {
+   "id": "t3",
+   "c": "Time and change",
+   "q": "Is it possible to step into the same river twice?",
+   "n": [
+    [
+     "heraclitus",
+     "you cannot step in the same river twice"
+    ],
+    [
+     "parmenides",
+     "change and multiplicity are illusory"
+    ],
+    [
+     "aristotle",
+     "substance persists through change"
+    ],
+    [
+     "c_substance"
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "c": "Right, wrong and meaning",
+   "q": "Is anything right or wrong on its own, or only because we agree?",
+   "n": [
+    [
+     "plato",
+     "the Form of the Good"
+    ],
+    [
+     "hume",
+     "no ought from is"
+    ],
+    [
+     "kant",
+     "the categorical imperative"
+    ],
+    [
+     "nietzsche",
+     "values have a history"
+    ],
+    [
+     "hobbes",
+     "morality as agreement under a sovereign"
+    ],
+    [
+     "mill",
+     "the greatest happiness"
+    ],
+    [
+     "q_morality"
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "c": "Right, wrong and meaning",
+   "q": "If no one would ever find out, would it still be wrong?",
+   "n": [
+    [
+     "plato",
+     "the Ring of Gyges: justice for its own sake"
+    ],
+    [
+     "kant",
+     "duty, whether or not anyone knows"
+    ],
+    [
+     "mill",
+     "consequences decide"
+    ],
+    [
+     "stoics",
+     "virtue is its own reward"
+    ]
+   ]
+  },
+  {
+   "id": "e3",
+   "c": "Right, wrong and meaning",
+   "q": "Can a good person do bad things and stay good?",
+   "n": [
+    [
+     "aristotle",
+     "virtue is a settled character, not single acts"
+    ],
+    [
+     "kant",
+     "moral worth lies in the will"
+    ],
+    [
+     "arendt",
+     "the banality of evil"
+    ],
+    [
+     "socrates",
+     "no one does wrong willingly"
+    ]
+   ]
+  },
+  {
+   "id": "e4",
+   "c": "Right, wrong and meaning",
+   "q": "Does meaning come from the universe, or do we make it ourselves?",
+   "n": [
+    [
+     "sartre",
+     "existence precedes essence: we make meaning"
+    ],
+    [
+     "nietzsche",
+     "after the death of God, create values"
+    ],
+    [
+     "kierkegaard",
+     "meaning through subjective commitment"
+    ],
+    [
+     "aquinas",
+     "purpose given in creation"
+    ],
+    [
+     "aristotle",
+     "eudaimonia as the human end"
+    ],
+    [
+     "q_good_life"
+    ]
+   ]
+  },
+  {
+   "id": "e5",
+   "c": "Right, wrong and meaning",
+   "q": "Is it better to live a comfortable lie or a painful truth?",
+   "n": [
+    [
+     "plato",
+     "the cave: truth costs comfort"
+    ],
+    [
+     "nietzsche",
+     "how much truth can a spirit bear?"
+    ],
+    [
+     "socrates",
+     "the unexamined life is not worth living"
+    ],
+    [
+     "epicurus",
+     "tranquillity as the good"
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "c": "Knowledge and reason",
+   "q": "Can reason know its own limits?",
+   "n": [
+    [
+     "k_tribunal",
+     "reason sits as judge of itself"
+    ],
+    [
+     "k_limits",
+     "where reason must stop"
+    ],
+    [
+     "hegel",
+     "like learning to swim before entering the water"
+    ],
+    [
+     "k_critique"
+    ],
+    [
+     "k_propaedeutic"
+    ]
+   ]
+  },
+  {
+   "id": "k2",
+   "c": "Knowledge and reason",
+   "q": "Can we know anything independently of experience?",
+   "n": [
+    [
+     "c_synthetic",
+     "necessary and informative at once"
+    ],
+    [
+     "hume",
+     "matters of fact come from experience"
+    ],
+    [
+     "leibniz",
+     "truths of reason are known by reason alone"
+    ],
+    [
+     "s_rationalism"
+    ],
+    [
+     "s_empiricism"
+    ],
+    [
+     "kant"
+    ]
+   ]
+  },
+  {
+   "id": "k3",
+   "c": "Knowledge and reason",
+   "q": "Is knowledge something we receive, or something we make?",
+   "n": [
+    [
+     "k_judge",
+     "reason as judge, not pupil"
+    ],
+    [
+     "k_copernican",
+     "objects conform to our cognition"
+    ],
+    [
+     "locke",
+     "the mind begins as a blank slate"
+    ],
+    [
+     "k_prescribes",
+     "the understanding prescribes laws to nature"
+    ],
+    [
+     "bacon",
+     "experiment questions nature"
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "c": "Knowledge and reason",
+   "q": "Why do metaphysical disputes never end?",
+   "n": [
+    [
+     "k_battlefield",
+     "the endless battlefield"
+    ],
+    [
+     "k_antinomies",
+     "equally strong proofs on both sides"
+    ],
+    [
+     "q_metaphysics"
+    ],
+    [
+     "k_dogmatism",
+     "proceeding without critiquing reason"
+    ],
+    [
+     "k_psr",
+     "one such argument"
+    ]
+   ]
+  },
+  {
+   "id": "k5",
+   "c": "Knowledge and reason",
+   "q": "Is there a necessary connection between cause and effect, or only habit?",
+   "n": [
+    [
+     "hume",
+     "necessity is habit, not insight"
+    ],
+    [
+     "k_perception",
+     "judgments of experience need the category of cause"
+    ],
+    [
+     "k_schematism",
+     "cause as succession by a rule"
+    ],
+    [
+     "q_causation"
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "c": "Machines and agency",
+   "q": "Can an artificial system act for reasons, or only produce outputs?",
+   "n": [
+    [
+     "kant",
+     "autonomy: acting from a law one gives oneself"
+    ],
+    [
+     "descartes",
+     "machines cannot use language or reason flexibly"
+    ],
+    [
+     "wittgenstein",
+     "following a rule is a practice, not a calculation"
+    ],
+    [
+     "arendt",
+     "action as beginning something new"
+    ],
+    [
+     "heidegger",
+     "technology as a way of revealing"
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "c": "Machines and agency",
+   "q": "Could a machine judge without a rule?",
+   "n": [
+    [
+     "kant",
+     "judgment is a talent that cannot be taught by rules"
+    ],
+    [
+     "k_schematism",
+     "applying a concept needs a mediating rule"
+    ],
+    [
+     "wittgenstein",
+     "rule-following without a further rule"
+    ],
+    [
+     "arendt",
+     "judgment without a given standard"
+    ]
+   ]
+  },
+  {
+   "id": "w1",
+   "c": "Knowledge and reason",
+   "q": "Is there anything that can be shown but not said?",
+   "n": [
+    [
+     "w_showsay",
+     "TLP 4.1212"
+    ],
+    [
+     "w_mystical",
+     "ethics and the sense of the world"
+    ],
+    [
+     "w_ladder",
+     "the book’s own sentences"
+    ],
+    [
+     "kant",
+     "the thing in itself: thinkable, not knowable"
+    ],
+    [
+     "wittgenstein",
+     "the cardinal problem of philosophy"
+    ]
+   ]
+  },
+  {
+   "id": "w2",
+   "c": "Machines and agency",
+   "q": "Can a machine follow a rule, or only act in accordance with one?",
+   "n": [
+    [
+     "w_rules",
+     "PI §201–202"
+    ],
+    [
+     "q_wmachine",
+     ""
+    ],
+    [
+     "kripke",
+     "the sceptical paradox"
+    ],
+    [
+     "w_formlife",
+     "agreement in form of life"
+    ],
+    [
+     "anscombe",
+     "intention and action"
+    ]
+   ]
+  }
+ ]
+}

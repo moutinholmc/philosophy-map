@@ -1,0 +1,378 @@
+{
+ "kantA": [
+  {
+   "ref": "A vii",
+   "id": "k_fate",
+   "title": "Reason’s peculiar fate",
+   "gist": "Reason poses questions it can neither dismiss nor answer. The whole book starts from this predicament."
+  },
+  {
+   "ref": "A viii",
+   "id": "k_battlefield",
+   "title": "Metaphysics as battlefield",
+   "gist": "Principles valid within experience are carried beyond it; contradictions follow that no experience can settle. The former queen of the sciences, now mocked like Hecuba."
+  },
+  {
+   "ref": "A ix",
+   "id": "k_dogmatism",
+   "title": "Despots, nomads, and Locke",
+   "gist": "Dogmatic rule was despotic and collapsed into anarchy; sceptical nomads broke up the settlement. Locke’s “physiology of the understanding” promised peace and failed."
+  },
+  {
+   "ref": "A x",
+   "id": "k_indifferentism",
+   "title": "Indifferentism",
+   "gist": "Weariness now reigns, the mother of chaos in the sciences, yet also the prelude to their reform. The indifference is feigned: metaphysics keeps returning."
+  },
+  {
+   "ref": "A xi–xii",
+   "id": "k_tribunal",
+   "title": "The call to self-knowledge",
+   "gist": "The age will no longer accept illusory knowledge. Reason must examine itself and set up a court. Footnote: ours is the age of criticism."
+  },
+  {
+   "ref": "A xii–xiv",
+   "id": "k_critique",
+   "title": "What is on trial",
+   "gist": "The faculty of reason, not books and systems. Kant claims completeness: questions reason itself generates must be answerable from reason."
+  },
+  {
+   "ref": "A xv–xvii",
+   "id": "k_clarity",
+   "title": "Certainty",
+   "gist": "No opinions are allowed in a priori matters. The deduction of the categories has an objective side (essential) and a subjective side (less so)."
+  },
+  {
+   "ref": "A xvii–xix",
+   "id": "k_clarity",
+   "title": "Clarity",
+   "gist": "Clarity through concepts rather than examples. Too many aids to clarity would obscure the structure of the whole."
+  },
+  {
+   "ref": "A xix–xxii",
+   "id": "kant",
+   "title": "What comes next",
+   "gist": "A system of metaphysics is promised to follow. The reader is asked to judge the critique as a whole, on its own terms."
+  }
+ ],
+ "kantB": [
+  {
+   "ref": "B ii",
+   "id": "bacon",
+   "title": "The motto from Bacon",
+   "gist": "“Of ourselves we say nothing”: the work concerns a common matter, not its author."
+  },
+  {
+   "ref": "B vii–ix",
+   "id": "k_surepath",
+   "title": "The sure path of a science",
+   "gist": "The test is agreement and steady progress. Logic has taken no step back since Aristotle, and none forward either."
+  },
+  {
+   "ref": "B ix–xii",
+   "id": "thales",
+   "title": "Mathematics",
+   "gist": "A revolution: the first demonstrator (Thales, or whoever it was) saw that he must construct the figure from his concept, not merely observe it."
+  },
+  {
+   "ref": "B xii–xiv",
+   "id": "k_judge",
+   "title": "Natural science: reason as judge",
+   "gist": "Galileo, Torricelli, Stahl. Reason sees only what it produces by its own design; nature must answer reason’s questions like a witness before a judge."
+  },
+  {
+   "ref": "B xiv–xv",
+   "id": "q_metaphysics",
+   "title": "Metaphysics still gropes",
+   "gist": "Older than the other sciences, it still moves among mere concepts. Why has it not found the path?"
+  },
+  {
+   "ref": "B xvi–xviii",
+   "id": "k_copernican",
+   "title": "The Copernican hypothesis",
+   "gist": "Try the reverse: objects conform to our cognition. Applied first to intuition, then to concepts."
+  },
+  {
+   "ref": "B xviii–xxi",
+   "id": "k_experiment",
+   "title": "The experiment of pure reason",
+   "gist": "The hypothesis is tested by its result: the unconditioned produces contradiction if we know things in themselves, and none if we know only appearances."
+  },
+  {
+   "ref": "B xxii n.",
+   "id": "copernicus",
+   "title": "Copernicus and Newton",
+   "gist": "A hypothesis later proven. Kant presents his own as a hypothesis only in the preface; the Critique itself is meant to prove it."
+  },
+  {
+   "ref": "B xxiv–xxv",
+   "id": "k_negpos",
+   "title": "Is critique only negative?",
+   "gist": "No: like a police force, it protects the practical use of reason by keeping speculative reason within bounds."
+  },
+  {
+   "ref": "B xxv–xxix",
+   "id": "k_freedom",
+   "title": "Thinking versus knowing",
+   "gist": "Things in themselves can be thought, though not known. The will can be free as thing in itself and determined as appearance."
+  },
+  {
+   "ref": "B xxix–xxx",
+   "id": "k_faith",
+   "title": "Room for faith",
+   "gist": "The same holds for God and immortality. Knowledge must be limited to make room for faith."
+  },
+  {
+   "ref": "B xxxi–xxxv",
+   "id": "k_schools",
+   "title": "Schools and the public",
+   "gist": "The public never depended on the schools’ proofs. Critique ends the schools’ claim to guard truths that matter to everyone."
+  },
+  {
+   "ref": "B xxxv–xxxvii",
+   "id": "wolff",
+   "title": "Dogmatism versus dogmatic procedure",
+   "gist": "Critique opposes dogmatism, not rigorous proof. Wolff showed how to proceed; his fault was not critiquing reason first."
+  },
+  {
+   "ref": "B xxxvii–xliv",
+   "id": "k_scandal",
+   "title": "Changes in this edition",
+   "gist": "What was revised. A footnote on the “scandal of philosophy” adds a refutation of idealism."
+  }
+ ],
+ "tlp": [
+  {
+   "ref": "Preface",
+   "id": "w_limits",
+   "title": "Drawing a limit",
+   "gist": "The book draws a limit not to thinking but to the expression of thoughts: to limit thinking we would have to think both sides of the limit. What lies beyond is simply nonsense. The problems are solved “in essentials”, which shows how little is achieved when they are solved."
+  },
+  {
+   "ref": "1–1.21",
+   "id": "w_facts",
+   "title": "The world is all that is the case",
+   "gist": "The world is the totality of facts, not of things (1.1). Any fact can obtain or not while everything else stays the same (1.21)."
+  },
+  {
+   "ref": "2–2.063",
+   "id": "w_facts",
+   "title": "States of affairs and objects",
+   "gist": "A fact is the existence of states of affairs (2); a state of affairs is a combination of objects (2.01). Objects are simple (2.02) and form the substance of the world (2.021)."
+  },
+  {
+   "ref": "2.1–2.225",
+   "id": "w_picture",
+   "title": "Pictures",
+   "gist": "We picture facts to ourselves (2.1). A picture is a model of reality (2.12). What it must share with reality to depict it is logical form (2.18). No picture is true a priori (2.225)."
+  },
+  {
+   "ref": "3–3.5",
+   "id": "w_picture",
+   "title": "Thought and proposition",
+   "gist": "A logical picture of facts is a thought (3). A proposition is a thought expressed perceptibly. Only in the context of a proposition does a name have meaning (3.3)."
+  },
+  {
+   "ref": "4–4.116",
+   "id": "w_ladder",
+   "title": "Philosophy as critique of language",
+   "gist": "Most philosophical questions arise from failing to understand the logic of our language (4.003). All philosophy is a critique of language (4.0031). Philosophy is not a natural science (4.111); it is an activity, the logical clarification of thoughts (4.112). Psychology is no closer to philosophy than any other science (4.1121)."
+  },
+  {
+   "ref": "4.01–4.1212",
+   "id": "w_showsay",
+   "title": "Saying and showing",
+   "gist": "A proposition is a picture of reality (4.01). It shows its sense and says that things stand so (4.022). It cannot represent logical form, which shows itself (4.12–4.121). What can be shown cannot be said (4.1212)."
+  },
+  {
+   "ref": "4.46–5.143; 6.1",
+   "id": "w_truthfn",
+   "title": "Truth-functions and tautology",
+   "gist": "Tautology and contradiction say nothing: senseless, not nonsensical (4.46–4.4611). Every proposition is a truth-function of elementary propositions (5). The propositions of logic are tautologies (6.1). Fundamental idea: the logical constants do not represent (4.0312)."
+  },
+  {
+   "ref": "5.6–5.641",
+   "id": "w_subject",
+   "title": "The limits of my world",
+   "gist": "The limits of my language mean the limits of my world (5.6). The subject does not belong to the world: it is a limit of the world (5.632), like the eye and its visual field (5.633). Solipsism, strictly followed, coincides with pure realism (5.64)."
+  },
+  {
+   "ref": "6–6.13",
+   "id": "w_logform",
+   "title": "Logic is transcendental",
+   "gist": "The general form of a truth-function (6). Logic is not a body of doctrine but a mirror image of the world; logic is transcendental (6.13)."
+  },
+  {
+   "ref": "6.3–6.372",
+   "id": "q_causation",
+   "title": "Science and laws of nature",
+   "gist": "The law of causality is a form of laws, not a law (6.32). The modern view of the world rests on the illusion that the so-called laws of nature explain natural phenomena (6.371). Compare Hume and Kant."
+  },
+  {
+   "ref": "6.4–6.522",
+   "id": "w_mystical",
+   "title": "Value, ethics, the mystical",
+   "gist": "The sense of the world must lie outside the world (6.41). There can be no ethical propositions; ethics is transcendental (6.42–6.421). That the world is, not how it is, is the mystical (6.44). The problems of life remain untouched by science (6.52). Some things cannot be put into words; they show themselves (6.522)."
+  },
+  {
+   "ref": "6.53–6.54",
+   "id": "w_ladder",
+   "title": "The ladder",
+   "gist": "The right method: say nothing except what can be said, the propositions of natural science, and show anyone who says something metaphysical that some signs have no meaning (6.53). Whoever understands me recognises my propositions as nonsensical and throws away the ladder (6.54)."
+  },
+  {
+   "ref": "7",
+   "id": "w_mystical",
+   "title": "Silence",
+   "gist": "“Whereof one cannot speak, thereof one must be silent” (Ogden). “What we cannot speak about we must pass over in silence” (Pears and McGuinness)."
+  }
+ ],
+ "pi": [
+  {
+   "ref": "Preface (1945)",
+   "id": "wittgenstein",
+   "title": "An album of sketches",
+   "gist": "Remarks criss-crossing a wide field in every direction. He had to recognise grave mistakes in the first book, helped by Ramsey and above all by Sraffa, and thinks the new thoughts are best seen against the old."
+  },
+  {
+   "ref": "§1–§4",
+   "id": "w_augustine",
+   "title": "Augustine’s picture",
+   "gist": "Every word has a meaning; the meaning is the object it stands for. The shopkeeper and “five red apples” (§1). A system of communication, but not everything we call language (§3)."
+  },
+  {
+   "ref": "§2–§21",
+   "id": "w_langgame",
+   "title": "The builders; language games",
+   "gist": "Block, pillar, slab, beam (§2). Language and the actions into which it is woven: the language-game (§7). Words as tools in a toolbox (§11). To imagine a language is to imagine a form of life (§19)."
+  },
+  {
+   "ref": "§23",
+   "id": "w_langgame",
+   "title": "Countless uses",
+   "gist": "Giving orders, describing, reporting, speculating, making up a story, telling a joke, thanking, praying. Compare this multiplicity with what logicians have said, “including the author of the Tractatus”."
+  },
+  {
+   "ref": "§43",
+   "id": "w_use",
+   "title": "Meaning as use",
+   "gist": "For a large class of cases, though not for all, the meaning of a word is its use in the language."
+  },
+  {
+   "ref": "§65–§71",
+   "id": "w_family",
+   "title": "Family resemblance",
+   "gist": "What is common to all games? “Don’t think, but look!” (§66). Overlapping and criss-crossing similarities (§67). A concept with blurred edges can still be what we need (§71)."
+  },
+  {
+   "ref": "§89–§133",
+   "id": "w_therapy",
+   "title": "Philosophy",
+   "gist": "The crystalline purity of logic was a requirement, not a result (§107). A battle against bewitchment by language (§109). A picture held us captive (§115). Back to everyday use (§116). Perspicuous representation (§122). “I don’t know my way about” (§123). Philosophy leaves everything as it is (§124). No single method, but methods, like therapies (§133)."
+  },
+  {
+   "ref": "§185–§202",
+   "id": "w_rules",
+   "title": "Following a rule",
+   "gist": "The pupil and “+2”: 1000, 1004, 1008 (§185). The paradox (§201). Obeying a rule is a practice; one cannot obey a rule privately (§202)."
+  },
+  {
+   "ref": "§217–§242",
+   "id": "w_formlife",
+   "title": "Bedrock and agreement",
+   "gist": "“I have reached bedrock, and my spade is turned” (§217). I obey the rule blindly (§219). Agreement not in opinions but in form of life (§241), and in judgments (§242)."
+  },
+  {
+   "ref": "§243–§315",
+   "id": "w_private",
+   "title": "Private language",
+   "gist": "Words for what only the speaker can know (§243). The diary sign “S” (§258). The beetle in the box (§293). The fly in the fly-bottle (§309)."
+  },
+  {
+   "ref": "§281; §359–360",
+   "id": "q_wmachine",
+   "title": "Could a machine think?",
+   "gist": "Only of a living human being and what resembles one do we say it has sensations, sees, is conscious (§281). “But a machine surely cannot think!” Not an empirical statement: we only say of a human being and what is like one that it thinks (§360)."
+  },
+  {
+   "ref": "Part II xi (PPF §118 ff.)",
+   "id": "w_formlife",
+   "title": "Seeing-as; the lion",
+   "gist": "The duck–rabbit and the dawning of an aspect. “If a lion could talk, we could not understand him.” What has to be accepted, the given, is forms of life."
+  }
+ ],
+ "witLife": [
+  {
+   "ref": "1889",
+   "id": "wittgenstein",
+   "title": "Vienna",
+   "gist": "Born on 26 April into one of the richest industrial families of Vienna, a house at the centre of the city’s musical life. Trains as an engineer in Berlin and then Manchester (aeronautics)."
+  },
+  {
+   "ref": "1908–1911",
+   "id": "frege",
+   "title": "From engineering to logic",
+   "gist": "Questions about the foundations of mathematics take over. He visits Frege in Jena, who sends him to Russell in Cambridge."
+  },
+  {
+   "ref": "1911–1913",
+   "id": "russell",
+   "title": "Russell’s student, then critic",
+   "gist": "Within a year Russell sees him as his successor in logic. His objection to Russell’s theory of judgment (1913) shakes Russell badly. He then works alone in Norway."
+  },
+  {
+   "ref": "1914–1918",
+   "id": "w_mystical",
+   "title": "The book written at war",
+   "gist": "Volunteers for the Austro-Hungarian army. In the wartime notebooks the work widens from the foundations of logic to the nature of the world, ethics and the meaning of life. Finishes the book in 1918 and sends it to Russell from a prisoner-of-war camp in Italy."
+  },
+  {
+   "ref": "1921–1922",
+   "id": "b_tlp",
+   "title": "Publication",
+   "gist": "Published in German in 1921, then as a German–English edition in 1922 (translation by C. K. Ogden with F. P. Ramsey), with an introduction by Russell that Wittgenstein thought missed the point. Moore suggested the Latin title."
+  },
+  {
+   "ref": "1919–1926",
+   "id": "w_ladder",
+   "title": "Leaving philosophy",
+   "gist": "Believing he has solved the problems “in essentials” (Preface), he gives his fortune to his siblings, trains as a teacher and teaches in village schools in Lower Austria. Then works as a gardener and designs a house in Vienna for his sister Margarethe (1926–28)."
+  },
+  {
+   "ref": "1927–1929",
+   "id": "vienna_circle",
+   "title": "The Vienna Circle",
+   "gist": "Meets Schlick, Waismann, Carnap and Feigl, who read the Tractatus as the charter of logical positivism. He resists: Carnap recalls him turning his back to read them poetry."
+  },
+  {
+   "ref": "1929",
+   "id": "ramsey",
+   "title": "Back to Cambridge",
+   "gist": "Submits the Tractatus as his PhD thesis (examiners Russell and Moore). Conversations with Frank Ramsey and Piero Sraffa expose what he will call “grave mistakes” in the first book. In “Some Remarks on Logical Form” he concedes that elementary propositions are not independent (the colour problem, TLP 6.3751)."
+  },
+  {
+   "ref": "1933–1935",
+   "id": "w_langgame",
+   "title": "Blue and Brown Books",
+   "gist": "Notes dictated to students. Language games appear as objects of comparison; meaning as use, family resemblance and rule-following take shape."
+  },
+  {
+   "ref": "1936–1945",
+   "id": "b_pi",
+   "title": "Writing the Investigations",
+   "gist": "Starts the book in Norway (1936). Professor at Cambridge from 1939, succeeding Moore; lectures on the foundations of mathematics are attended by Alan Turing. In the Second World War works as a porter at Guy’s Hospital, London. Preface dated January 1945."
+  },
+  {
+   "ref": "1947–1951",
+   "id": "w_formlife",
+   "title": "Last years",
+   "gist": "Resigns his chair (1947), works in Ireland and elsewhere on the philosophy of psychology and on certainty (On Certainty). Dies in Cambridge on 29 April 1951: “Tell them I’ve had a wonderful life.”"
+  },
+  {
+   "ref": "1953",
+   "id": "anscombe",
+   "title": "Investigations published",
+   "gist": "Edited by G. E. M. Anscombe and Rush Rhees, translated by Anscombe. Her own Intention (1957) carries his method into the philosophy of action. The 4th edition (2009, Hacker and Schulte) renames Part II “Philosophy of Psychology – A Fragment” (PPF)."
+  }
+ ]
+}

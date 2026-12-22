@@ -1,0 +1,66 @@
+{
+ "compare": [
+  {
+   "t": "Language",
+   "e": "One essence: the general form of the proposition, “this is how things stand” (4.5)",
+   "l": "No common essence: a family of language games (§65–67)",
+   "a": "w_truthfn",
+   "b": "w_family"
+  },
+  {
+   "t": "Meaning",
+   "e": "A name means the object it stands for; a proposition pictures a fact (3.203; 4.01)",
+   "l": "The meaning of a word is its use in the language (§43)",
+   "a": "w_picture",
+   "b": "w_use"
+  },
+  {
+   "t": "Logic",
+   "e": "Hidden, crystalline structure, uncovered by analysis; logic is transcendental (6.13)",
+   "l": "Crystalline purity was a requirement, not a result (§107); grammar lies open to view (§126)",
+   "a": "w_logform",
+   "b": "w_grammar"
+  },
+  {
+   "t": "What grounds sense",
+   "e": "Logical form shared by language and world (2.18)",
+   "l": "Practice, and agreement in form of life (§202; §241)",
+   "a": "w_logform",
+   "b": "w_formlife"
+  },
+  {
+   "t": "Limits",
+   "e": "One limit, drawn from inside language; beyond it, nonsense or what shows itself (Preface; 5.6)",
+   "l": "No single boundary; nonsense arises when language goes on holiday (§38) or idles (§132)",
+   "a": "w_limits",
+   "b": "w_therapy"
+  },
+  {
+   "t": "The subject",
+   "e": "The metaphysical subject is a limit of the world, not in it (5.632)",
+   "l": "No private inner object; an inner process stands in need of outward criteria (§580)",
+   "a": "w_subject",
+   "b": "w_private"
+  },
+  {
+   "t": "Philosophy",
+   "e": "An activity of logical clarification; a critique of language (4.112; 4.0031)",
+   "l": "Therapy: assembling reminders; it leaves everything as it is (§124; §127)",
+   "a": "w_ladder",
+   "b": "w_therapy"
+  },
+  {
+   "t": "Form of the book",
+   "e": "Seven numbered propositions; one system; finished",
+   "l": "An album of remarks, examples and dialogues with an interlocutor; never finished",
+   "a": "b_tlp",
+   "b": "b_pi"
+  }
+ ],
+ "same": [
+  "Philosophy is an activity, not a doctrine (TLP 4.112; PI §109, §128).",
+  "Philosophical problems come from misunderstanding how our language works (TLP 4.003; PI §109).",
+  "Philosophy is not a science and adds no explanations (TLP 4.111; PI §109, §126).",
+  "The aim is to dissolve problems, not to add theses (TLP 6.53; PI §127–128, §133)."
+ ]
+}

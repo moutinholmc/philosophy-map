@@ -1,0 +1,364 @@
+{
+ "kant": {
+  "title": "Concept chain: Kant, Prefaces",
+  "chain": [
+   {
+    "node": "q_metaphysics",
+    "ref": "A vii–viii",
+    "pre": true,
+    "a": "The queen of the sciences: it asks questions reason cannot dismiss and cannot answer.",
+    "r": "Why is its record one of endless dispute?",
+    "label": "Metaphysics"
+   },
+   {
+    "node": "k_surepath",
+    "ref": "B vii–xv",
+    "pre": true,
+    "a": "Logic, mathematics and physics found the sure path of a science; metaphysics only gropes among concepts.",
+    "r": "Should reason try yet another system, or do something else first?",
+    "label": "The problem"
+   },
+   {
+    "node": "k_tribunal",
+    "ref": "A xi–xii",
+    "pre": true,
+    "a": "Reason puts itself on trial, judged by its own laws. Not a critique of books or systems.",
+    "r": "What exactly is being examined?",
+    "label": "Critique"
+   },
+   {
+    "node": "k_critique",
+    "ref": "A xii",
+    "pre": true,
+    "a": "The sources, extent and limits of reason’s a priori knowledge, and a claim to completeness.",
+    "r": "What assumption produced the impasse, and what replaces it?",
+    "label": "Conditions of knowledge"
+   },
+   {
+    "node": "k_copernican",
+    "ref": "B xvi–xviii",
+    "pre": true,
+    "a": "Hypothesis: objects must conform to our cognition, not our cognition to objects.",
+    "r": "What in us makes objects knowable? How are they given?",
+    "label": "Copernican revolution"
+   },
+   {
+    "node": "k_spacetime",
+    "ref": "A19/B33",
+    "pre": false,
+    "a": "Receptivity: objects are given to us in intuition under the forms of space and time.",
+    "r": "Given is not yet thought. What thinks them?",
+    "label": "Sensibility"
+   },
+   {
+    "node": "k_faculties",
+    "ref": "A51/B75",
+    "pre": false,
+    "a": "The faculty of concepts and rules; it thinks what sensibility gives.",
+    "r": "Which concepts, and where do they come from?",
+    "label": "Understanding"
+   },
+   {
+    "node": "c_categories",
+    "ref": "A66/B91",
+    "pre": false,
+    "a": "Twelve pure concepts, derived from the forms of judgment; they structure any object of experience.",
+    "r": "What do they do for knowledge?",
+    "label": "Categories"
+   },
+   {
+    "node": "k_synthesis",
+    "ref": "A51/B75",
+    "pre": false,
+    "a": "Intuition and concepts together: thoughts without content are empty, intuitions without concepts are blind.",
+    "r": "If our own forms shape experience, what exactly do we know?",
+    "label": "Experience"
+   },
+   {
+    "node": "c_phenomena",
+    "ref": "B xviii–xxi",
+    "pre": true,
+    "a": "We know things as they appear to us, not as they are in themselves. That distinction is the price of the turn.",
+    "r": "Where does that leave reason’s reach?",
+    "label": "Appearance / thing in itself"
+   },
+   {
+    "node": "k_negpos",
+    "ref": "B xxiv–xxx",
+    "pre": true,
+    "a": "Knowledge is confined to possible experience. The unconditioned is thinkable but not knowable, which leaves room for faith.",
+    "r": "Back to the start: metaphysics as speculative knowledge ends; as a guide to reason it survives.",
+    "label": "Limits of reason"
+   }
+  ],
+  "core": [
+   {
+    "n": 1,
+    "blk": "Diagnosis",
+    "node": "q_metaphysics",
+    "ref": "A vii–viii",
+    "pre": true,
+    "a": "Questions that reason cannot dismiss and cannot settle; its history is a battlefield.",
+    "label": "The problem of metaphysics"
+   },
+   {
+    "n": 2,
+    "blk": "Diagnosis",
+    "node": "k_dogmatism",
+    "ref": "A ix; B xxxv",
+    "pre": true,
+    "a": "Dogmatism trusts reason without examining it; scepticism distrusts it without examining it; critique examines it first.",
+    "label": "Dogmatism / scepticism / critique"
+   },
+   {
+    "n": 3,
+    "blk": "Diagnosis",
+    "node": "k_tribunal",
+    "ref": "A xi–xii",
+    "pre": true,
+    "a": "A tribunal in which reason judges its own claims by its own laws. It concerns the faculty, not books or systems.",
+    "label": "What “critique” means"
+   },
+   {
+    "n": 4,
+    "blk": "Method",
+    "node": "k_critique",
+    "ref": "Introduction, B25",
+    "pre": false,
+    "a": "“Transcendental” concerns the a priori conditions that make knowledge of objects possible, not the objects themselves.",
+    "label": "The transcendental project"
+   },
+   {
+    "n": 5,
+    "blk": "Method",
+    "node": "k_copernican",
+    "ref": "B xvi–xviii",
+    "pre": true,
+    "a": "Hypothesis that objects conform to our cognition; it explains how a priori knowledge of objects is possible.",
+    "label": "The Copernican revolution"
+   },
+   {
+    "n": 6,
+    "blk": "Logical tools",
+    "node": "c_synthetic",
+    "ref": "Introduction, B1–3",
+    "pre": false,
+    "a": "Independent of all experience versus dependent on it. Marks of the a priori: necessity and strict universality.",
+    "label": "A priori / a posteriori"
+   },
+   {
+    "n": 7,
+    "blk": "Logical tools",
+    "node": "c_synthetic",
+    "ref": "A6–7/B10–11",
+    "pre": false,
+    "a": "Analytic: the predicate is contained in the subject, so it only explicates. Synthetic: the predicate adds.",
+    "label": "Analytic / synthetic"
+   },
+   {
+    "n": 8,
+    "blk": "Logical tools",
+    "node": "c_synthetic",
+    "ref": "B19",
+    "pre": false,
+    "a": "Judgments that extend knowledge yet are necessary. If metaphysics is possible, it must consist of them.",
+    "label": "Synthetic a priori judgments"
+   },
+   {
+    "n": 9,
+    "blk": "Mechanism",
+    "node": "k_spacetime",
+    "ref": "A19/B33",
+    "pre": false,
+    "a": "Receptivity gives objects in intuition, under the a priori forms of space and time.",
+    "label": "Sensibility → space and time"
+   },
+   {
+    "n": 10,
+    "blk": "Mechanism",
+    "node": "c_categories",
+    "ref": "A64/B89",
+    "pre": false,
+    "a": "The faculty of concepts; its pure concepts, the categories, are derived from the forms of judgment.",
+    "label": "Understanding → categories"
+   },
+   {
+    "n": 11,
+    "blk": "Mechanism",
+    "node": "k_synthesis",
+    "ref": "A79/B105",
+    "pre": false,
+    "a": "They unify the manifold given in intuition under rules, which is what makes experience of objects possible.",
+    "label": "The function of the categories"
+   },
+   {
+    "n": 12,
+    "blk": "Result",
+    "node": "c_phenomena",
+    "ref": "B xviii–xxi",
+    "pre": true,
+    "a": "We know appearances, not things in themselves. The same object, considered in two ways.",
+    "label": "Appearance / thing in itself"
+   },
+   {
+    "n": 13,
+    "blk": "Result",
+    "node": "k_freedom",
+    "ref": "B xxvi n.",
+    "pre": true,
+    "a": "We may think the non-contradictory (the thing in itself, freedom); we know only what can be given in possible experience.",
+    "label": "Thinking is not knowing"
+   }
+  ],
+  "coreLabel": "Core 13",
+  "start": "Start: what is the subject at stake?",
+  "lightTitle": "From metaphysics to the limits of reason",
+  "hint": "Read it as one sentence: each link raises the question the next one answers. Dashed links are anticipated by the prefaces but developed later in the book."
+ },
+ "tlp": {
+  "title": "Concept chain: Tractatus (early Wittgenstein)",
+  "chain": [
+   {
+    "node": "w_facts",
+    "ref": "TLP 1–2.063",
+    "a": "The world is the totality of facts, not of things. Facts are combinations of simple objects.",
+    "r": "How can language be about facts?",
+    "label": "Facts"
+   },
+   {
+    "node": "w_picture",
+    "ref": "TLP 2.1–4.01",
+    "a": "We picture facts. A proposition is a picture of reality: its arrangement of names says how objects are arranged.",
+    "r": "What must a picture share with what it depicts?",
+    "label": "Pictures"
+   },
+   {
+    "node": "w_logform",
+    "ref": "TLP 2.18; 4.12",
+    "a": "Picture and world share logical form, which the picture cannot itself depict.",
+    "r": "If it cannot be depicted, how is it there at all?",
+    "label": "Logical form"
+   },
+   {
+    "node": "w_showsay",
+    "ref": "TLP 4.022; 4.1212",
+    "a": "Propositions say how things are; logical form shows itself. What can be shown cannot be said.",
+    "r": "Then what is logic, if it says nothing?",
+    "label": "Saying and showing"
+   },
+   {
+    "node": "w_truthfn",
+    "ref": "TLP 5; 6.1; 6.13",
+    "a": "Every proposition is a truth-function of elementary ones. Logic consists of tautologies: they say nothing, and logic is transcendental.",
+    "r": "Where, then, does what can be said end?",
+    "label": "Truth-functions and tautology"
+   },
+   {
+    "node": "w_limits",
+    "ref": "TLP Preface; 5.6",
+    "a": "The limit can only be drawn in language. The limits of my language mean the limits of my world.",
+    "r": "Whose world, and who is the “my”?",
+    "label": "Limits of language"
+   },
+   {
+    "node": "w_subject",
+    "ref": "TLP 5.632–5.633",
+    "a": "The metaphysical subject is not in the world but its limit, as the eye is not in its visual field.",
+    "r": "And value, ethics, the meaning of life: where are they?",
+    "label": "The subject as limit"
+   },
+   {
+    "node": "w_mystical",
+    "ref": "TLP 6.41–6.522",
+    "a": "The sense of the world lies outside it. Ethics cannot be put into words; it shows itself.",
+    "r": "Then what were the book’s own sentences?",
+    "label": "The mystical"
+   },
+   {
+    "node": "w_ladder",
+    "ref": "TLP 6.54; 7",
+    "a": "They are nonsense, used as steps and then thrown away. Whereof one cannot speak, thereof one must be silent.",
+    "r": "The late Wittgenstein asks: was the picture in step 2 itself the mistake? Go to the Investigations chain.",
+    "label": "The ladder and silence"
+   }
+  ],
+  "start": "Start: what is the world made of?",
+  "lightTitle": "Tractatus: from facts to silence",
+  "sib": "pi",
+  "sibLabel": "Switch to Investigations",
+  "hint": "Read it as one argument, in the book’s own order: each link raises the question the next one answers. References are proposition numbers."
+ },
+ "pi": {
+  "title": "Concept chain: Investigations (late Wittgenstein)",
+  "chain": [
+   {
+    "node": "w_augustine",
+    "ref": "PI §1–4",
+    "a": "Words name objects; sentences combine names. A picture also behind the Tractatus.",
+    "r": "Does it fit how words actually work?",
+    "label": "Augustine’s picture"
+   },
+   {
+    "node": "w_langgame",
+    "ref": "PI §2; §7",
+    "a": "The builders’ game. Language is woven into activity: the language-game.",
+    "r": "How many kinds of game are there?",
+    "label": "Language games"
+   },
+   {
+    "node": "w_langgame",
+    "ref": "PI §11; §23",
+    "a": "Countless kinds of use, as different as the tools in a toolbox.",
+    "r": "Then what is the meaning of a word?",
+    "label": "Words as tools"
+   },
+   {
+    "node": "w_use",
+    "ref": "PI §43",
+    "a": "For a large class of cases, the meaning of a word is its use in the language.",
+    "r": "But surely all uses of “game” share an essence?",
+    "label": "Meaning as use"
+   },
+   {
+    "node": "w_family",
+    "ref": "PI §66–67",
+    "a": "Look, and you find overlapping similarities, not one common feature.",
+    "r": "Where did the demand for an essence come from?",
+    "label": "Family resemblance"
+   },
+   {
+    "node": "w_therapy",
+    "ref": "PI §109; §115–116",
+    "a": "A picture held us captive. Bring words back from metaphysical to everyday use.",
+    "r": "If meaning is use, what makes a use correct?",
+    "label": "Philosophy as therapy"
+   },
+   {
+    "node": "w_rules",
+    "ref": "PI §185; §201–202",
+    "a": "Any action can be made to accord with a rule under some interpretation. Obeying a rule is a practice.",
+    "r": "Could someone have a language only they could understand?",
+    "label": "Rule-following"
+   },
+   {
+    "node": "w_private",
+    "ref": "PI §243; §258; §293",
+    "a": "No: with no criterion of correctness, whatever seems right is right, so there is no right.",
+    "r": "What, in the end, grounds our agreement?",
+    "label": "Private language"
+   },
+   {
+    "node": "w_formlife",
+    "ref": "PI §241; PPF §345",
+    "a": "Agreement not in opinions but in form of life. What has to be accepted, the given, is forms of life.",
+    "r": "Thesis question: does a machine share a form of life, and can it follow a rule? See “Can a machine follow a rule?”.",
+    "label": "Forms of life"
+   }
+  ],
+  "start": "Start: what picture of language does the book open with?",
+  "lightTitle": "Investigations: from Augustine to forms of life",
+  "sib": "tlp",
+  "sibLabel": "Switch to Tractatus",
+  "hint": "The late work is not a chain of theses but a chain of questions an interlocutor raises and Wittgenstein dissolves. References are section numbers (§)."
+ }
+}

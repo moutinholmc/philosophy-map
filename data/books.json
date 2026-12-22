@@ -1,0 +1,225 @@
+[
+ {
+  "id": "b_cpr",
+  "title": "Critique of Pure Reason",
+  "cite": "A/B page numbers (first and second edition), printed in the margin of most editions",
+  "purpose": "Kant’s main work (1781, revised 1787). It asks what the sources, extent and limits of human reason are, and builds the answer from sensibility up through understanding to reason.",
+  "notes": [
+   "The prefaces differ between A and B, and the Transcendental Deduction was rewritten in B.",
+   "Architecture of the Critique (under Kant in depth) maps each part to the graph; the visual map of the same name shows how the parts converge."
+  ],
+  "parts": [
+   {
+    "ref": "A vii–xxii; B vii–xliv",
+    "title": "Prefaces",
+    "node": "k_fate"
+   },
+   {
+    "ref": "A1/B1",
+    "title": "Introduction",
+    "node": "c_synthetic"
+   },
+   {
+    "ref": "A19/B33",
+    "title": "Transcendental Aesthetic",
+    "node": "k_spacetime"
+   },
+   {
+    "ref": "A50/B74",
+    "title": "Transcendental Logic: Analytic",
+    "node": "c_categories"
+   },
+   {
+    "ref": "A293/B349",
+    "title": "Transcendental Dialectic",
+    "node": "k_ideas"
+   },
+   {
+    "ref": "A707/B735",
+    "title": "Doctrine of Method",
+    "node": "k_structure"
+   }
+  ]
+ },
+ {
+  "id": "b_prol",
+  "title": "Prolegomena to Any Future Metaphysics",
+  "cite": "§ numbers and Akademie edition volume 4 (Ak 4:page), not A/B",
+  "purpose": "A shorter route through the Critique’s problem (1783). Its four questions, and where each is answered in the Critique, are below.",
+  "notes": [
+   "Method: the Prolegomena is analytic (regressive): it starts from the fact that mathematics and natural science exist and asks what makes them possible. The Critique is synthetic (progressive): it starts from the faculties and builds up.",
+   "It does not replace the Transcendental Deduction. For that argument, go to the Critique.",
+   "In §21 the tables use short names: Substance, Cause, Community (relation) and Unity, Plurality, Totality (quantity). The fuller labels are in The twelve categories.",
+   "The cosmological idea is also said to rouse philosophy from its dogmatic slumber (§50), not only Hume.",
+   "See the Visual maps section for the route of the whole argument.",
+   "Section numbers checked against the Carus translation (Open Court, 1912). Other editions may divide the text differently."
+  ],
+  "parts": [
+   {
+    "ref": "Preface (called Introduction in the Carus translation)",
+    "title": "Hume and the dogmatic slumber",
+    "node": "hume",
+    "cpr": "Prefaces",
+    "note": "Hume’s problem is the origin of the concept of cause; the Critique is its general form. Kant also explains here why the Prolegomena use the analytic method."
+   },
+   {
+    "ref": "§§1–5",
+    "title": "Preamble: analytic and synthetic judgments",
+    "node": "c_synthetic",
+    "cpr": "Introduction"
+   },
+   {
+    "ref": "§§6–13",
+    "title": "How is pure mathematics possible?",
+    "node": "k_spacetime",
+    "cpr": "Transcendental Aesthetic",
+    "note": "Includes §13 on incongruent counterparts (left and right hand) as an argument for space as a form of intuition, and Remarks I–III against the charge of idealism."
+   },
+   {
+    "ref": "§§14–39",
+    "title": "How is pure natural science possible?",
+    "node": "c_categories",
+    "cpr": "Analytic: Deduction and Principles",
+    "note": "Judgments of perception and of experience (§§18–22); the tables of judgments and categories (§21); “the understanding prescribes laws to nature” (§36); the system of the categories (§39)."
+   },
+   {
+    "ref": "§§40–56",
+    "title": "How is metaphysics in general possible?",
+    "node": "k_ideas",
+    "cpr": "Dialectic: Paralogisms, Antinomy, Ideal",
+    "note": "Psychological idea §§46–49; cosmological idea §§50–54 (the antinomies); theological idea §55."
+   },
+   {
+    "ref": "§§57–60",
+    "title": "Conclusion: the determination of the bounds of pure reason",
+    "node": "k_limits",
+    "cpr": "End of the Dialectic; Doctrine of Method",
+    "note": "§§57–59 on limits and bounds; §60 on the natural ends of metaphysics."
+   },
+   {
+    "ref": "Scholia (unnumbered)",
+    "title": "Solution of the general question: how is metaphysics possible as a science?",
+    "node": "k_surepath",
+    "cpr": "Doctrine of Method",
+    "note": "Only through a complete Critique. Critique is to common metaphysics as chemistry is to alchemy."
+   },
+   {
+    "ref": "Appendix",
+    "title": "The Göttingen review (19 Jan 1782) and how to make metaphysics actual as a science",
+    "node": "k_clarity",
+    "cpr": "B preface; Refutation of Idealism",
+    "note": "Kant defends critical idealism against the charge of Berkeleyan idealism, and says he is least satisfied with the Deduction and the Paralogisms of the first edition."
+   }
+  ]
+ },
+ {
+  "id": "b_tlp",
+  "title": "Tractatus Logico-Philosophicus",
+  "cite": "Proposition numbers (TLP 4.1212), the same in every edition and translation",
+  "purpose": "Wittgenstein’s only philosophical book published in his lifetime (1921). Seven main propositions, each commented on by the decimals below it.",
+  "notes": [
+   "Numbering: n.1, n.2 comment on n; n.m1 comments on n.m. The number shows logical weight (footnote to proposition 1).",
+   "English: Ogden with Ramsey (1922); Pears and McGuinness (1961).",
+   "To Ludwig von Ficker (1919): the book’s point is ethical; it has a written part and an unwritten one, and the unwritten one is the important one."
+  ],
+  "parts": [
+   {
+    "ref": "Preface",
+    "title": "Drawing a limit to the expression of thought",
+    "node": "w_limits"
+   },
+   {
+    "ref": "1–2.063",
+    "title": "The world: facts, states of affairs, objects",
+    "node": "w_facts"
+   },
+   {
+    "ref": "2.1–3.5",
+    "title": "Pictures, thoughts, propositions",
+    "node": "w_picture"
+   },
+   {
+    "ref": "4–4.2",
+    "title": "Critique of language; saying and showing",
+    "node": "w_showsay"
+   },
+   {
+    "ref": "4.3–5.5",
+    "title": "Truth-functions and logic",
+    "node": "w_truthfn"
+   },
+   {
+    "ref": "5.6–5.641",
+    "title": "The limits of my world; the subject",
+    "node": "w_subject"
+   },
+   {
+    "ref": "6–6.3751",
+    "title": "Logic, mathematics, science",
+    "node": "w_logform"
+   },
+   {
+    "ref": "6.4–6.522",
+    "title": "Value, ethics, the mystical",
+    "node": "w_mystical"
+   },
+   {
+    "ref": "6.53–7",
+    "title": "The ladder and silence",
+    "node": "w_ladder"
+   }
+  ]
+ },
+ {
+  "id": "b_pi",
+  "title": "Philosophical Investigations",
+  "cite": "Section numbers (PI §43). Part II by page in older editions, as PPF § in the 4th edition (2009)",
+  "purpose": "Written 1936–1945, published in 1953 by Anscombe and Rhees. Wittgenstein wanted it read against the background of the Tractatus.",
+  "notes": [
+   "Not a treatise: remarks, examples and dialogues with an interlocutor, whose voice often appears in quotation marks or after a dash. Ask of each remark: who is speaking?",
+   "The section numbers are the same in every edition and translation."
+  ],
+  "parts": [
+   {
+    "ref": "Preface (1945)",
+    "title": "An album; grave mistakes in the first book",
+    "node": "wittgenstein"
+   },
+   {
+    "ref": "§1–§64",
+    "title": "Augustine’s picture; language games",
+    "node": "w_augustine"
+   },
+   {
+    "ref": "§65–§88",
+    "title": "Family resemblance; vagueness",
+    "node": "w_family"
+   },
+   {
+    "ref": "§89–§133",
+    "title": "Philosophy, logic and grammar",
+    "node": "w_therapy"
+   },
+   {
+    "ref": "§134–§242",
+    "title": "Understanding and following a rule",
+    "node": "w_rules"
+   },
+   {
+    "ref": "§243–§315",
+    "title": "Private language and sensations",
+    "node": "w_private"
+   },
+   {
+    "ref": "§316–§693",
+    "title": "Thinking, imagining, intending, meaning (machines: §359–360)",
+    "node": "q_wmachine"
+   },
+   {
+    "ref": "Part II / PPF",
+    "title": "Seeing-as; forms of life",
+    "node": "w_formlife"
+   }
+  ]
+ }
+]
