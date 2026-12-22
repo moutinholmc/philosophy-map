@@ -18,6 +18,9 @@ A list of nodes.
 | `works` | see below | Key works, for thinkers |
 | `sources` | see below | List of `{ "t": title, "u": "https://…" }`, for secondary sources or the paper itself |
 | `years` | no | `[born, died]`, or `[born, null]` for living authors; negative numbers are BCE |
+| `circa` | no | `true` if the years are approximate; shown as “c.” |
+| `short` | no | Short label for the timeline, e.g. `Avicenna` for “Ibn Sina (Avicenna)”; default is the last word of `name` |
+| `tradition` | no | `Indian`, `Chinese`, `Arabic–Persian`…; used by the Tradition filter. Default `Western` |
 | `impact` | no | One sentence, for thinkers |
 | `concepts`, `questions` | no | Short tags shown in the panel |
 | `de`, `en` | no | The German term and its English rendering |
@@ -27,6 +30,8 @@ Every node except a `question` needs at least one of `ref`, `works` or `sources`
 ## edges.json
 
 A list of labelled connections: `{ "s": source id, "t": target id, "rel": "influences" }`. Relations listed in `meta.json` under `critical` (challenges, critiques, opposes…) are drawn in red.
+
+A connection may carry a `"note"`: a sentence on what the parallel, anticipation or turning point is, with a reference. Noted connections are listed under “Parallels and turning points” and marked in the panel.
 
 A **bridge** links the classic map to the mind-and-AI debate and is drawn as a dashed gold line: add `"bridge": true` and a `"note"` saying what the parallel or influence is, with a reference.
 

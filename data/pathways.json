@@ -270,6 +270,78 @@
   ]
  },
  {
+  "button": "pathBeyond",
+  "title": "Beyond the West: India, China and the Islamic world",
+  "steps": [
+   {
+    "id": "b_upanishads",
+    "type": "India",
+    "label": "The Upanishads: the self is brahman",
+    "note": "“That you are” (Chandogya 6.8)"
+   },
+   {
+    "id": "s_buddhism",
+    "type": "India",
+    "label": "Buddhism: there is no permanent self",
+    "note": "Five aggregates; dependent origination"
+   },
+   {
+    "id": "nagarjuna",
+    "type": "India",
+    "label": "Nagarjuna: everything is empty",
+    "note": "Nothing has intrinsic nature, not even emptiness"
+   },
+   {
+    "id": "s_nyaya",
+    "type": "India",
+    "label": "Nyaya: four means of knowledge",
+    "note": "Perception, inference, comparison, testimony"
+   },
+   {
+    "id": "confucius",
+    "type": "China",
+    "label": "Confucius: character, ritual and rule",
+    "note": "Humaneness (ren) and ritual propriety (li)"
+   },
+   {
+    "id": "b_daodejing",
+    "type": "China",
+    "label": "The Daodejing: the way that cannot be spoken",
+    "note": "Acting without forcing (wu wei)"
+   },
+   {
+    "id": "zhuangzi",
+    "type": "China",
+    "label": "Zhuangzi: the butterfly dream",
+    "note": "No standpoint settles every dispute"
+   },
+   {
+    "id": "avicenna",
+    "type": "Islamic world",
+    "label": "Avicenna: essence, existence and the floating man",
+    "note": "The Book of Healing"
+   },
+   {
+    "id": "ghazali",
+    "type": "Islamic world",
+    "label": "Al-Ghazali: no necessity in causes",
+    "note": "The Incoherence of the Philosophers (1095)"
+   },
+   {
+    "id": "averroes",
+    "type": "Islamic world",
+    "label": "Averroes: the Commentator replies",
+    "note": "The Incoherence of the Incoherence"
+   },
+   {
+    "id": "aquinas",
+    "type": "Latin West",
+    "label": "Aquinas reads them all",
+    "note": "Essence and existence; against the single intellect"
+   }
+  ]
+ },
+ {
   "button": "pathMachines",
   "title": "Can machines think? From Descartes to language models",
   "steps": [

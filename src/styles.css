@@ -258,6 +258,7 @@ canvas { width: 100%; height: 100%; display: block; }
 .conn-item.bridge{border-left:2px dashed #f2c76e;padding-left:8px}
 .br-note{display:block;color:#a9b1cf;font-size:11.5px;line-height:1.45;margin-top:4px}
 .br-item{border-left:2px dashed #f2c76e;padding:6px 0 8px 10px;margin:10px 0}
+.br-item.noted,.conn-item.noted{border-left:2px solid #6f7fd6;padding-left:8px}
 .br-n{cursor:pointer;color:#e7d39a}.br-n:hover{text-decoration:underline}
 .br-rel{color:#7d86a8;font-size:12px}
 .src-list{display:flex;flex-direction:column;gap:4px;font-size:12px}
