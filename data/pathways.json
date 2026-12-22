@@ -120,6 +120,60 @@
   ]
  },
  {
+  "button": "pathEvil",
+  "title": "Lisbon, 1755: why is there evil?",
+  "steps": [
+   {
+    "id": "q_evil",
+    "type": "Question",
+    "label": "Why is there evil?",
+    "note": "If God is good and all-powerful"
+   },
+   {
+    "id": "augustine",
+    "type": "Privation",
+    "label": "Augustine: evil is a lack of good",
+    "note": "Evil has no being of its own"
+   },
+   {
+    "id": "boethius",
+    "type": "Consolation",
+    "label": "Boethius: fortune and providence",
+    "note": "The Consolation of Philosophy, Book IV"
+   },
+   {
+    "id": "leibniz",
+    "type": "Theodicy",
+    "label": "Leibniz: the best of all possible worlds",
+    "note": "Theodicy (1710)"
+   },
+   {
+    "id": "voltaire",
+    "type": "Lisbon, 1755",
+    "label": "Voltaire: the poem and Candide",
+    "note": "Optimism mocked (1756, 1759)"
+   },
+   {
+    "id": "rousseau",
+    "type": "Lisbon, 1755",
+    "label": "Rousseau: the harm was ours",
+    "note": "Letter to Voltaire, 18 August 1756"
+   },
+   {
+    "id": "hume",
+    "type": "Scepticism",
+    "label": "Hume: no good designer from this world",
+    "note": "Dialogues X–XI (1779)"
+   },
+   {
+    "id": "kant",
+    "type": "Critique",
+    "label": "Kant: every theodicy fails",
+    "note": "On the miscarriage of theodicy (1791)"
+   }
+  ]
+ },
+ {
   "button": "pathMind",
   "title": "Mind, self, and consciousness",
   "steps": [
