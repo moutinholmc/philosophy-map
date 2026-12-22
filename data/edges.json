@@ -262,7 +262,8 @@
  {
   "s": "hume",
   "t": "kant",
-  "rel": "awakens"
+  "rel": "awakens",
+  "note": "“It was the remembrance of David Hume which, many years ago, first interrupted my dogmatic slumber” (Prolegomena, Preface, Ak 4:260). What woke Kant was Hume’s analysis of cause and effect, which he generalised into the question of how synthetic a priori judgments are possible."
  },
  {
   "s": "leibniz",
@@ -417,12 +418,14 @@
  {
   "s": "frege",
   "t": "russell",
-  "rel": "influences"
+  "rel": "influences",
+  "note": "Russell’s letter of 16 June 1902 showed that Frege’s system allowed a contradiction: the class of all classes that are not members of themselves. Frege conceded the problem in an appendix to volume II of the Basic Laws of Arithmetic (1903)."
  },
  {
   "s": "frege",
   "t": "wittgenstein",
-  "rel": "influences"
+  "rel": "influences",
+  "note": "Wittgenstein visited Frege in Jena in 1911 and was advised to study with Russell in Cambridge. The preface of the Tractatus acknowledges “Frege’s great works and the writings of my friend Mr Bertrand Russell”."
  },
  {
   "s": "russell",
@@ -452,7 +455,8 @@
  {
   "s": "husserl",
   "t": "heidegger",
-  "rel": "influences"
+  "rel": "influences",
+  "note": "Being and Time (1927) first appeared in Husserl’s phenomenological yearbook and is dedicated to him; it turned phenomenology from the analysis of consciousness to being-in-the-world."
  },
  {
   "s": "husserl",
@@ -657,7 +661,8 @@
  {
   "s": "copernicus",
   "t": "k_copernican",
-  "rel": "model for"
+  "rel": "model for",
+  "note": "Kant’s own comparison (B xvi): Copernicus explained the motions of the heavens by letting the observer move; metaphysics should try supposing that objects conform to our cognition. The phrase “Copernican revolution” is his readers’, not Kant’s."
  },
  {
   "s": "newton",
@@ -1557,7 +1562,8 @@
  {
   "s": "wittgenstein",
   "t": "vienna_circle",
-  "rel": "meets (1927–29)"
+  "rel": "meets (1927–29)",
+  "note": "From 1927 Wittgenstein met Schlick, Waismann and a few other members of the Circle. He would not discuss philosophy on their terms, and is reported to have once turned his back and read them Tagore’s poetry."
  },
  {
   "s": "vienna_circle",
@@ -1950,5 +1956,593 @@
   "rel": "used by",
   "note": "Embodiment and the Inner Life (2010) opens by introducing Wittgenstein’s private language remarks, to dissolve the inner/outer dualism before offering a scientific account of consciousness.",
   "bridge": true
+ },
+ {
+  "s": "pythagoras",
+  "t": "plato",
+  "rel": "influences"
+ },
+ {
+  "s": "pythagoras",
+  "t": "q_reality",
+  "rel": "addresses"
+ },
+ {
+  "s": "parmenides",
+  "t": "zeno",
+  "rel": "teacher of"
+ },
+ {
+  "s": "zeno",
+  "t": "q_reality",
+  "rel": "addresses"
+ },
+ {
+  "s": "zeno",
+  "t": "k_antinomies",
+  "rel": "discussed in",
+  "note": "In resolving the antinomies Kant defends Zeno of Elea against the charge of denying both of two contradictory claims (A502–503/B530–531): two claims that look contradictory can both be false when they rest on an incoherent concept, here the world as a whole taken as a thing in itself."
+ },
+ {
+  "s": "protagoras",
+  "t": "q_knowledge",
+  "rel": "addresses"
+ },
+ {
+  "s": "plato",
+  "t": "protagoras",
+  "rel": "critiques"
+ },
+ {
+  "s": "plotinus",
+  "t": "plato",
+  "rel": "develops"
+ },
+ {
+  "s": "plotinus",
+  "t": "augustine",
+  "rel": "influences"
+ },
+ {
+  "s": "boethius",
+  "t": "aristotle",
+  "rel": "translates"
+ },
+ {
+  "s": "boethius",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "boethius",
+  "t": "aquinas",
+  "rel": "influences"
+ },
+ {
+  "s": "anselm",
+  "t": "k_ideas",
+  "rel": "argument refuted in",
+  "note": "Kant calls this kind of proof “ontological” and rejects it in the form Descartes and Leibniz gave it: being is not a real predicate, so existence adds nothing to the concept of a thing (A592–602/B620–630, especially A598/B626). The objection applies equally to Anselm’s version."
+ },
+ {
+  "s": "aquinas",
+  "t": "anselm",
+  "rel": "rejects the proof of"
+ },
+ {
+  "s": "anselm",
+  "t": "descartes",
+  "rel": "restated by"
+ },
+ {
+  "s": "avicenna",
+  "t": "aristotle",
+  "rel": "comments on"
+ },
+ {
+  "s": "avicenna",
+  "t": "aquinas",
+  "rel": "influences"
+ },
+ {
+  "s": "avicenna",
+  "t": "q_self",
+  "rel": "addresses"
+ },
+ {
+  "s": "avicenna",
+  "t": "c_cogito",
+  "rel": "parallel",
+  "note": "The floating man (On the Soul I.1, V.7) and the cogito both find the self’s awareness of itself independent of any awareness of the body. Avicenna argues for the soul’s distinctness from the body; Descartes seeks a certainty that survives doubt. Whether Descartes knew the argument is debated."
+ },
+ {
+  "s": "avicenna",
+  "t": "c_4e",
+  "rel": "in tension with",
+  "note": "The floating man claims that a mind with no bodily sensation at all would still be aware of itself. Embodied and enactive accounts of cognition deny that self-awareness, or cognition generally, can be separated from a body and its sensorimotor engagement with the world.",
+  "bridge": true
+ },
+ {
+  "s": "ghazali",
+  "t": "avicenna",
+  "rel": "critiques"
+ },
+ {
+  "s": "ghazali",
+  "t": "q_causation",
+  "rel": "addresses"
+ },
+ {
+  "s": "ghazali",
+  "t": "hume",
+  "rel": "anticipates",
+  "note": "Incoherence of the Philosophers, Discussion 17: we see burning occur with contact with fire, never fire producing it; the expectation that one follows the other is a habit. Hume (Enquiry, section 7) also finds no necessary connection in what we observe and traces the idea to custom. Grayling notes the anticipation; al-Ghazali grounds the regularity in God’s will, Hume in the mind."
+ },
+ {
+  "s": "averroes",
+  "t": "ghazali",
+  "rel": "replies to"
+ },
+ {
+  "s": "averroes",
+  "t": "aristotle",
+  "rel": "comments on"
+ },
+ {
+  "s": "averroes",
+  "t": "aquinas",
+  "rel": "influences"
+ },
+ {
+  "s": "b_upanishads",
+  "t": "q_self",
+  "rel": "addresses"
+ },
+ {
+  "s": "s_buddhism",
+  "t": "b_upanishads",
+  "rel": "rejects"
+ },
+ {
+  "s": "s_buddhism",
+  "t": "q_self",
+  "rel": "answers no"
+ },
+ {
+  "s": "s_buddhism",
+  "t": "q_good_life",
+  "rel": "addresses"
+ },
+ {
+  "s": "s_buddhism",
+  "t": "hume",
+  "rel": "parallel",
+  "note": "The Buddhist analysis of the person into changing aggregates, with no self beyond them, resembles Hume’s self as “a bundle or collection of different perceptions” (Treatise 1.4.6). A possible historical route through Jesuit reports has been proposed (Gopnik, Hume Studies 35, 2009), but no influence is established."
+ },
+ {
+  "s": "nagarjuna",
+  "t": "s_buddhism",
+  "rel": "develops"
+ },
+ {
+  "s": "nagarjuna",
+  "t": "s_nyaya",
+  "rel": "critiques"
+ },
+ {
+  "s": "s_nyaya",
+  "t": "q_knowledge",
+  "rel": "addresses"
+ },
+ {
+  "s": "confucius",
+  "t": "q_good_life",
+  "rel": "addresses"
+ },
+ {
+  "s": "confucius",
+  "t": "q_political",
+  "rel": "addresses"
+ },
+ {
+  "s": "b_daodejing",
+  "t": "confucius",
+  "rel": "in tension with"
+ },
+ {
+  "s": "zhuangzi",
+  "t": "b_daodejing",
+  "rel": "develops"
+ },
+ {
+  "s": "zhuangzi",
+  "t": "descartes",
+  "rel": "parallel",
+  "note": "Zhuangzi ch. 2, the butterfly dream, and Descartes, Meditations I, both use dreaming to unsettle what we take to be awake experience. Descartes uses it on the way to a certainty; Zhuangzi uses it to loosen the hold of any single standpoint, his own included."
+ },
+ {
+  "s": "bentham",
+  "t": "mill",
+  "rel": "influences"
+ },
+ {
+  "s": "bentham",
+  "t": "q_morality",
+  "rel": "addresses"
+ },
+ {
+  "s": "brentano",
+  "t": "c_intentionality",
+  "rel": "develops"
+ },
+ {
+  "s": "brentano",
+  "t": "husserl",
+  "rel": "teacher of"
+ },
+ {
+  "s": "s_pragmatism",
+  "t": "q_knowledge",
+  "rel": "addresses"
+ },
+ {
+  "s": "s_pragmatism",
+  "t": "quine",
+  "rel": "influences"
+ },
+ {
+  "s": "moore",
+  "t": "russell",
+  "rel": "influences"
+ },
+ {
+  "s": "moore",
+  "t": "q_morality",
+  "rel": "addresses"
+ },
+ {
+  "s": "moore",
+  "t": "k_scandal",
+  "rel": "answers",
+  "note": "“Proof of an External World” (1939) opens with Kant’s footnote in the B preface (B xxxix) calling it a scandal that the existence of things outside us must be taken on faith, and offers Moore’s own proof: here is one hand, and here is another."
+ },
+ {
+  "s": "quine",
+  "t": "c_synthetic",
+  "rel": "challenges",
+  "note": "“Two Dogmas of Empiricism” (1951) rejects the analytic–synthetic distinction itself. Without it, Kant’s grid of four kinds of judgment, in which the synthetic a priori has its place, loses one of its two axes."
+ },
+ {
+  "s": "quine",
+  "t": "carnap",
+  "rel": "critiques"
+ },
+ {
+  "s": "quine",
+  "t": "vienna_circle",
+  "rel": "critiques"
+ },
+ {
+  "s": "popper",
+  "t": "vienna_circle",
+  "rel": "critiques"
+ },
+ {
+  "s": "popper",
+  "t": "hume",
+  "rel": "answers"
+ },
+ {
+  "s": "popper",
+  "t": "q_knowledge",
+  "rel": "addresses"
+ },
+ {
+  "s": "austin",
+  "t": "searle",
+  "rel": "teacher of"
+ },
+ {
+  "s": "austin",
+  "t": "w_use",
+  "rel": "parallel"
+ },
+ {
+  "s": "strawson",
+  "t": "kant",
+  "rel": "reinterprets",
+  "note": "The Bounds of Sense (1966) separates what Strawson takes to be valuable in the Critique, an analysis of the most general conditions of any experience we could make sense of, from transcendental idealism and the “imaginary subject” of transcendental psychology, which he rejects."
+ },
+ {
+  "s": "strawson",
+  "t": "russell",
+  "rel": "critiques"
+ },
+ {
+  "s": "moore",
+  "t": "wittgenstein",
+  "rel": "provokes",
+  "note": "Wittgenstein’s last notes, published as On Certainty (written 1949–51; 1969), start from Moore’s “A Defence of Common Sense” and “Proof of an External World”: Moore is right that such propositions cannot be doubted, but wrong to say he knows them; they are the hinges on which our doubts and questions turn (On Certainty §§341–343)."
+ },
+ {
+  "s": "anaxagoras",
+  "t": "q_reality",
+  "rel": "addresses"
+ },
+ {
+  "s": "anaxagoras",
+  "t": "socrates",
+  "rel": "disappoints",
+  "note": "In Plato’s Phaedo (97b–99d) Socrates recalls hearing that Anaxagoras made Mind the cause of all things, and hoping to learn why each thing is as it is best for it to be; instead he found causes in air, ether and water. The complaint, that a cause is not yet a reason, starts the search for explanation by purpose that runs through Plato and Aristotle."
+ },
+ {
+  "s": "socrates",
+  "t": "s_cynics",
+  "rel": "inspires"
+ },
+ {
+  "s": "s_cynics",
+  "t": "stoics",
+  "rel": "influences"
+ },
+ {
+  "s": "s_cynics",
+  "t": "q_good_life",
+  "rel": "addresses"
+ },
+ {
+  "s": "boethius",
+  "t": "c_universals",
+  "rel": "transmits"
+ },
+ {
+  "s": "plato",
+  "t": "c_universals",
+  "rel": "answers (Forms)"
+ },
+ {
+  "s": "aristotle",
+  "t": "c_universals",
+  "rel": "answers (in things)"
+ },
+ {
+  "s": "abelard",
+  "t": "c_universals",
+  "rel": "answers"
+ },
+ {
+  "s": "scotus",
+  "t": "c_universals",
+  "rel": "answers"
+ },
+ {
+  "s": "ockham",
+  "t": "c_universals",
+  "rel": "answers (nominalism)"
+ },
+ {
+  "s": "abelard",
+  "t": "q_morality",
+  "rel": "addresses"
+ },
+ {
+  "s": "scotus",
+  "t": "aquinas",
+  "rel": "critiques"
+ },
+ {
+  "s": "ockham",
+  "t": "scotus",
+  "rel": "critiques"
+ },
+ {
+  "s": "heidegger",
+  "t": "scotus",
+  "rel": "writes on",
+  "note": "Heidegger’s habilitation thesis (1915) was on “the doctrine of categories and meaning in Duns Scotus”; its second part treats the Grammatica speculativa, since shown to be by Thomas of Erfurt. Medieval logic and the theory of meaning were part of his starting point."
+ },
+ {
+  "s": "machiavelli",
+  "t": "q_political",
+  "rel": "addresses"
+ },
+ {
+  "s": "rousseau",
+  "t": "machiavelli",
+  "rel": "reads as republican",
+  "note": "Social Contract III.6: pretending to give lessons to kings, Machiavelli gave great ones to peoples; The Prince is the book of republicans."
+ },
+ {
+  "s": "voltaire",
+  "t": "locke",
+  "rel": "popularises"
+ },
+ {
+  "s": "voltaire",
+  "t": "newton",
+  "rel": "popularises"
+ },
+ {
+  "s": "voltaire",
+  "t": "q_evil",
+  "rel": "addresses"
+ },
+ {
+  "s": "voltaire",
+  "t": "leibniz",
+  "rel": "mocks (Candide)",
+  "note": "Candide (1759) gives Leibniz’s claim that this is the best of all possible worlds to Dr Pangloss, who repeats it through war, shipwreck, the Lisbon earthquake and an auto-da-fé. It is a caricature: Leibniz never said that everything is good, only that this world is the best God could create (Theodicy, 1710; Monadology §§53–55)."
+ },
+ {
+  "s": "rousseau",
+  "t": "voltaire",
+  "rel": "replies to",
+  "note": "Letter to Voltaire of 18 August 1756, answering the Poem on the Lisbon Disaster: most of the harm was our own doing, since nature had not built twenty thousand houses of six and seven storeys in one place; Providence should be defended, not accused."
+ },
+ {
+  "s": "la_mettrie",
+  "t": "descartes",
+  "rel": "extends the machine of"
+ },
+ {
+  "s": "la_mettrie",
+  "t": "q_machines_think",
+  "rel": "answers yes, for humans",
+  "note": "Man a Machine (1747) treats the whole human being, thought included, as a machine: not a computer but a self-moving organised body, “a machine that winds its own springs”. Its question, whether organised matter alone can think, is the one Turing turned in 1950 into a question about behaviour.",
+  "bridge": true
+ },
+ {
+  "s": "darwin",
+  "t": "spencer",
+  "rel": "influences"
+ },
+ {
+  "s": "darwin",
+  "t": "dewey",
+  "rel": "influences"
+ },
+ {
+  "s": "darwin",
+  "t": "s_pragmatism",
+  "rel": "influences"
+ },
+ {
+  "s": "nietzsche",
+  "t": "darwin",
+  "rel": "critiques"
+ },
+ {
+  "s": "spencer",
+  "t": "darwin",
+  "rel": "gives a phrase to",
+  "note": "Spencer coined “survival of the fittest” in The Principles of Biology (1864) as a mechanical restatement of natural selection. At Wallace’s urging, Darwin used it in the fifth edition of the Origin (1869)."
+ },
+ {
+  "s": "peirce",
+  "t": "s_pragmatism",
+  "rel": "founds"
+ },
+ {
+  "s": "james",
+  "t": "s_pragmatism",
+  "rel": "develops"
+ },
+ {
+  "s": "dewey",
+  "t": "s_pragmatism",
+  "rel": "develops"
+ },
+ {
+  "s": "peirce",
+  "t": "james",
+  "rel": "influences"
+ },
+ {
+  "s": "james",
+  "t": "dewey",
+  "rel": "influences"
+ },
+ {
+  "s": "james",
+  "t": "spencer",
+  "rel": "critiques"
+ },
+ {
+  "s": "james",
+  "t": "q_self",
+  "rel": "addresses"
+ },
+ {
+  "s": "russell",
+  "t": "dewey",
+  "rel": "critiques"
+ },
+ {
+  "s": "russell",
+  "t": "bergson",
+  "rel": "critiques"
+ },
+ {
+  "s": "peirce",
+  "t": "q_machines_think",
+  "rel": "asks how far reasoning is mechanical",
+  "note": "In “Logical Machines” (1887) Peirce discussed the logic machines of Jevons and Marquand: every machine reasons in the sense that its parts are bound by necessary relations, but such a machine has no initiative and cannot find its own problems. In a letter to Allan Marquand of 1886 he suggested building one with electrical circuits, half a century before Claude Shannon’s 1937 thesis showed that relay circuits can carry out Boolean logic.",
+  "bridge": true
+ },
+ {
+  "s": "james",
+  "t": "wittgenstein",
+  "rel": "read by",
+  "note": "Wittgenstein read The Principles of Psychology closely and argued with it in the Investigations. PI §413 takes James’s introspective search for the “self of selves”, which found mostly feelings in the head and throat, as an example of how introspection mistakes what a word means: it shows the state of the philosopher’s attention, not the meaning of “self”."
+ },
+ {
+  "s": "dewey",
+  "t": "c_4e",
+  "rel": "anticipates",
+  "note": "“The Reflex Arc Concept in Psychology” (1896) rejects the picture of a stimulus that triggers a separate response: perception and action form one coordinated circuit, in which what the organism is doing helps fix what counts as a stimulus. Embodied and enactive accounts of cognition cite Dewey as a forerunner.",
+  "bridge": true
+ },
+ {
+  "s": "bergson",
+  "t": "q_freedom",
+  "rel": "addresses"
+ },
+ {
+  "s": "bergson",
+  "t": "q_reality",
+  "rel": "addresses"
+ },
+ {
+  "s": "bergson",
+  "t": "einstein",
+  "rel": "debates (1922)",
+  "note": "On 6 April 1922, at the Société française de philosophie in Paris, Bergson argued that the relativity of simultaneity concerns measured time, not lived duration. Einstein replied that there is no “time of the philosophers”, only psychological time and physical time. Jimena Canales tells the story in The Physicist and the Philosopher (2015)."
+ },
+ {
+  "s": "einstein",
+  "t": "newton",
+  "rel": "revises"
+ },
+ {
+  "s": "einstein",
+  "t": "vienna_circle",
+  "rel": "influences"
+ },
+ {
+  "s": "einstein",
+  "t": "k_spacetime",
+  "rel": "challenges",
+  "note": "If Euclidean geometry is synthetic a priori knowledge of the space of our experience (B40–41), general relativity, which describes physical space-time as curved, seems to refute Kant. Replies separate pure from physical geometry, or keep a “relativised” a priori that can change with science (Reichenbach 1920; Michael Friedman)."
+ },
+ {
+  "s": "augustine",
+  "t": "q_evil",
+  "rel": "addresses"
+ },
+ {
+  "s": "boethius",
+  "t": "q_evil",
+  "rel": "addresses"
+ },
+ {
+  "s": "leibniz",
+  "t": "q_evil",
+  "rel": "answers (Theodicy)"
+ },
+ {
+  "s": "rousseau",
+  "t": "q_evil",
+  "rel": "addresses"
+ },
+ {
+  "s": "hume",
+  "t": "q_evil",
+  "rel": "addresses"
+ },
+ {
+  "s": "kant",
+  "t": "q_evil",
+  "rel": "addresses",
+  "note": "In 1756 Kant wrote three short works on the Lisbon earthquake, treating it as a natural event to be explained, not a judgment. In 1791 (“On the Miscarriage of All Philosophical Trials in Theodicy”) he argued that every philosophical theodicy fails, and that only Job’s sincerity, against his friends’ defences of God, survives."
  }
 ]

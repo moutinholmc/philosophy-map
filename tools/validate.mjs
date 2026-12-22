@@ -28,6 +28,9 @@ export function validate(root) {
     for (const k of ['name', 'domain', 'desc']) need(typeof n[k] === 'string' && n[k].trim(), `${w}: missing ${k}`);
     need(TYPES.has(n.type), `${w}: type must be one of ${[...TYPES].join(', ')}`);
     if (n.years !== undefined) need(Array.isArray(n.years) && n.years.length === 2 && Number.isInteger(n.years[0]) && (n.years[1] === null || Number.isInteger(n.years[1])), `${w}: years must be [born, died] or [born, null]`);
+    if (n.circa !== undefined) need(n.circa === true && Array.isArray(n.years), `${w}: circa must be true and needs years`);
+    if (n.short !== undefined) need(typeof n.short === 'string' && n.short.trim(), `${w}: short must be a non-empty string`);
+    if (n.tradition !== undefined) need(typeof n.tradition === 'string' && n.tradition.trim(), `${w}: tradition must be a non-empty string`);
     if (n.sources !== undefined) {
       need(Array.isArray(n.sources), `${w}: sources must be a list`);
       (n.sources || []).forEach((s, i) => {

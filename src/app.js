@@ -4,8 +4,10 @@
 const D = window.PM_DATA;
 const nodes = D.nodes.map(n => Object.assign({}, n));
 const edges = D.edges.map(e => [e.s, e.t, e.rel]);
+// connections with a note: bridges to the mind-and-AI arm (dashed gold) and other annotated links
 const edgeInfo = {}; D.edges.forEach(e => { if (e.note) edgeInfo[e.s + '|' + e.t] = e; });
-const bridgeKey = (a, b) => edgeInfo[a + '|' + b] || edgeInfo[b + '|' + a] || null;
+const noteKey = (a, b) => edgeInfo[a + '|' + b] || edgeInfo[b + '|' + a] || null;
+const bridgeKey = (a, b) => { const e = noteKey(a, b); return e && e.bridge ? e : null; };
 const CRIT = new Set(D.meta.critical);
 
 const nodeMap = {}; nodes.forEach(n => { nodeMap[n.id] = n; n.x = 0; n.y = 0; });
@@ -44,16 +46,19 @@ let visualMode = 'constellation';
 // ── SIDEBAR ──
 const pf = document.getElementById('periodFilters');
 periods.forEach(p => { const b = document.createElement('button'); b.className='fbtn'; b.dataset.period=p; b.textContent=p; pf.appendChild(b); });
+const traditions = [...new Set(nodes.map(n => n.tradition || 'Western'))];
+const tf = document.getElementById('tradFilters');
+traditions.forEach(t => { const b = document.createElement('button'); b.className='fbtn'; b.dataset.trad=t; b.textContent=t; tf.appendChild(b); });
 const df = document.getElementById('domainFilters');
 domains.forEach(d => { const b = document.createElement('button'); b.className='fbtn'; b.dataset.domain=d; b.textContent=d; df.appendChild(b); });
 
-let activeType='all', activePeriod=null, activeDomain=null, selectedId=null, neighbors=null, relHL=null;
+let activeType='all', activePeriod=null, activeDomain=null, activeTrad=null, selectedId=null, neighbors=null, relHL=null;
 
 document.getElementById('typeFilters').addEventListener('click', e => {
   const btn=e.target.closest('.fbtn'); if(!btn) return;
   document.querySelectorAll('#typeFilters .fbtn').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active'); activeType=btn.dataset.type; neighbors=null; relHL=null; selectedId=null;
-  if (activeType==='all') { activePeriod=null; activeDomain=null; selectedId=null; neighbors=null; relHL=null; document.querySelectorAll('#periodFilters .fbtn, #domainFilters .fbtn').forEach(b=>b.classList.remove('active')); }
+  if (activeType==='all') { activePeriod=null; activeDomain=null; activeTrad=null; selectedId=null; neighbors=null; relHL=null; document.querySelectorAll('#periodFilters .fbtn, #domainFilters .fbtn, #tradFilters .fbtn').forEach(b=>b.classList.remove('active')); }
   draw(); if (activeType==='all') setTimeout(fitAll, 50);
 });
 document.getElementById('periodFilters').addEventListener('click', e => {
@@ -61,6 +66,13 @@ document.getElementById('periodFilters').addEventListener('click', e => {
   neighbors=null; relHL=null; selectedId=null;
   activePeriod = activePeriod===btn.dataset.period ? null : btn.dataset.period;
   document.querySelectorAll('#periodFilters .fbtn').forEach(b=>b.classList.toggle('active',b.dataset.period===activePeriod)); draw();
+});
+document.getElementById('tradFilters').addEventListener('click', e => {
+  const btn=e.target.closest('.fbtn'); if(!btn) return;
+  neighbors=null; relHL=null; selectedId=null;
+  activeTrad = activeTrad===btn.dataset.trad ? null : btn.dataset.trad;
+  document.querySelectorAll('#tradFilters .fbtn').forEach(b=>b.classList.toggle('active',b.dataset.trad===activeTrad)); draw();
+  if (activeTrad && activeTrad !== 'Western') fitTo(nodes.filter(n => (n.tradition || 'Western') === activeTrad));
 });
 document.getElementById('domainFilters').addEventListener('click', e => {
   const btn=e.target.closest('.fbtn'); if(!btn) return;
@@ -73,6 +85,7 @@ function isVisible(n) {
   if (activeType!=='all' && n.type!==activeType) return false;
   if (activePeriod && n.period!==activePeriod) return false;
   if (activeDomain && n.domain!==activeDomain) return false;
+  if (activeTrad && (n.tradition || 'Western')!==activeTrad) return false;
   return true;
 }
 
@@ -262,12 +275,12 @@ function selectNode(id) {
   const conns = edges.filter(e => e[0]===id || e[1]===id);
   const connNodes = conns.map(e => {
     const oid = e[0]===id ? e[1] : e[0];
-    return { node: nodeMap[oid], label: e[2], dir: e[0]===id ? '→' : '←', br: bridgeKey(e[0], e[1]) };
+    return { node: nodeMap[oid], label: e[2], dir: e[0]===id ? '→' : '←', br: noteKey(e[0], e[1]) };
   }).filter(c => c.node);
 
   document.getElementById('detailContent').innerHTML = `
     ${relHL && lastRelation ? '<button class="cbtn" id="relBack" style="margin-bottom:10px">Back to relation</button><br>' : ''}
-    <span class="detail-badge">${n.type}${n.period?' · '+n.period:''} · ${n.domain}</span>
+    <span class="detail-badge">${n.type}${n.period?' · '+n.period:''} · ${n.domain}${n.tradition?' · '+n.tradition:''}</span>
     <div class="detail-title">${n.name}</div>
     ${n.ref ? `<span class="ref">${n.ref}</span>` : ''}
     <div class="detail-desc">${n.desc}</div>
@@ -276,7 +289,7 @@ function selectNode(id) {
     ${n.concepts?.length ? `<div class="slabel">Key concepts</div><div class="tag-list">${n.concepts.map(c=>`<span class="tag">${c}</span>`).join('')}</div>` : ''}
     ${n.questions?.length ? `<div class="slabel">Questions</div><div class="tag-list">${n.questions.map(q=>`<span class="tag">${q}</span>`).join('')}</div>` : ''}
     <div class="slabel">Connections (${connNodes.length})</div>
-    ${connNodes.map(c=>`<div class="conn-item${c.br ? ' bridge' : ''}" data-id="${c.node.id}">${c.dir} <b>${c.node.name}</b> <span style="color:#5a6380">· ${c.label}</span>${c.br ? `<span class="br-note">${c.br.note}</span>` : ''}</div>`).join('')}
+    ${connNodes.map(c=>`<div class="conn-item${c.br ? (c.br.bridge ? ' bridge' : ' noted') : ''}" data-id="${c.node.id}">${c.dir} <b>${c.node.name}</b> <span style="color:#5a6380">· ${c.label}</span>${c.br ? `<span class="br-note">${c.br.note}</span>` : ''}</div>`).join('')}
     ${sourcesHTML(n)}
     <div class="hint-box">${n.type==='question'
       ? 'Trace which philosophers address this question differently and why their answers conflict.'
@@ -336,7 +349,7 @@ document.addEventListener('click', e => { if (!e.target.closest('.search-wrap'))
 
 // ── CONTROLS ──
 document.getElementById('resetBtn').addEventListener('click', () => {
-  activeType='all'; activePeriod=null; activeDomain=null; selectedId=null; neighbors=null; relHL=null;
+  activeType='all'; activePeriod=null; activeDomain=null; activeTrad=null; selectedId=null; neighbors=null; relHL=null;
   document.querySelectorAll('.fbtn').forEach(b=>b.classList.remove('active'));
   document.querySelector('[data-type="all"]').classList.add('active');
   d3.select(canvas).transition().duration(500).call(zoomBehavior.transform, d3.zoomIdentity);
@@ -603,13 +616,13 @@ function buildPrompt() {
   }).join(''))).map(x => '- ' + x).join('\n') || '- (no connecting path in the graph)';
   const deepLines = picks.map(id => { const k = deepFor(id); return k ? `In depth on ${nodeMap[id].name}: ${stripTags(deep[k].html).slice(0, 1800)}` : ''; }).filter(Boolean).join('\n\n');
   const lang = 'English';
-  return `You are a philosophy tutor helping a doctoral student who is reading the prefaces of Kant's Critique of Pure Reason in a seminar. The student has a physics background.
+  return `You are a philosophy tutor helping a reader who is exploring a study map of philosophy, centred on Kant's Critique of Pure Reason and Wittgenstein.
 
 Explain how these ideas relate: ${picks.map(id => nodeMap[id].name).join('; ')}.
 
-Ground your answer in the knowledge-graph excerpt below (node descriptions, connecting paths with relation labels, and A/B references). You may add standard, uncontroversial Kant scholarship to make the connection intelligible, but never invent page references: cite A/B pages only if they appear in the excerpt. If the graph connection is loose or only indirect, say so plainly.
+Ground your answer in the excerpt from the map below (node descriptions, connecting paths with relation labels, and A/B references). You may add standard, uncontroversial scholarship to make the connection intelligible, but never invent page or section references: cite them only if they appear in the excerpt. If the graph connection is loose or only indirect, say so plainly.
 
-Write in ${lang}: 2 or 3 short paragraphs, 170 to 260 words, plain prose, no headings, no lists, no Markdown. Lead with the most important connection. End with one precise question worth raising in the seminar.
+Write in ${lang}: 2 or 3 short paragraphs, 170 to 260 words, plain prose, no headings, no lists, no Markdown. Lead with the most important connection. End with one precise question worth thinking about next.
 
 EXCERPT
 Connecting paths:
@@ -761,7 +774,7 @@ async function explainQuestion(q) {
   out.innerHTML = '<p class="rel-wait">Thinking…</p>';
   const lines = q.n.filter(x => nodeMap[x[0]]).map(([i, t]) => `- ${nodeMap[i].name}${t ? ': ' + t : ''}. ${nodeMap[i].desc}`).join('\n');
   const lang = 'English';
-  const prompt = `You are a philosophy tutor for a doctoral student with a physics background who is reading Kant’s Critique of Pure Reason in a seminar.\n\nQuestion: ${q.q}\n\nPositions and concepts from the student’s knowledge graph:\n${lines}\n\nWrite in ${lang}: 2 or 3 short paragraphs, 150 to 230 words, plain prose, no headings, lists or Markdown. Show how these positions disagree or build on each other, name the central disagreement, and end with one question worth thinking about. Do not invent quotations or page references.`;
+  const prompt = `You are a philosophy tutor for a reader exploring a study map of philosophy.\n\nQuestion: ${q.q}\n\nPositions and concepts from the map:\n${lines}\n\nWrite in ${lang}: 2 or 3 short paragraphs, 150 to 230 words, plain prose, no headings, lists or Markdown. Show how these positions disagree or build on each other, name the central disagreement, and end with one question worth thinking about. Do not invent quotations or page references.`;
   try { const { text } = await sampleNS(prompt, { modelTier: 'default', onText: ({ text }) => { out.innerHTML = fmtText(text); } }); out.innerHTML = fmtText(text); }
   catch (e) { out.innerHTML = '<p class="rel-err">Couldn’t get an explanation right now.</p>'; }
 }
@@ -869,8 +882,8 @@ document.getElementById('witGloss').addEventListener('click', () => showGlossary
 function profileHTML(n) {
   let h = '';
   if (Array.isArray(n.years) && n.years.length === 2) h += n.years[1] == null
-    ? `<div class="slabel">Born</div><div class="detail-desc" style="margin-bottom:8px">${fmtY(n.years[0])}</div>`
-    : `<div class="slabel">Lived</div><div class="detail-desc" style="margin-bottom:8px">${fmtY(n.years[0])} to ${fmtY(n.years[1])}</div>`;
+    ? `<div class="slabel">Born</div><div class="detail-desc" style="margin-bottom:8px">${fmtY(n.years[0], n.circa)}</div>`
+    : `<div class="slabel">Lived</div><div class="detail-desc" style="margin-bottom:8px">${fmtY(n.years[0], n.circa)} to ${fmtY(n.years[1], n.circa)}</div>`;
   if (Array.isArray(n.works) && n.works.length) h += `<div class="slabel">Key works</div><div class="tag-list">${n.works.map(x => `<span class="tag">${x}</span>`).join('')}</div>`;
   if (n.impact) h += `<div class="slabel">Impact</div><div class="detail-desc">${n.impact}</div>`;
   return h;
@@ -880,20 +893,20 @@ const TL_PTS = [[-650,0],[-300,260],[400,380],[1500,600],[1800,1250],[2030,1916]
 function tlX(y) {
   for (let i = 1; i < TL_PTS.length; i++) if (y <= TL_PTS[i][0] || i === TL_PTS.length - 1) { const [y0, x0] = TL_PTS[i-1], [y1, x1] = TL_PTS[i]; return x0 + (y - y0) / (y1 - y0) * (x1 - x0); }
 }
-const fmtY = y => y < 0 ? (-y) + ' BCE' : String(y);
+const fmtY = (y, c) => (c ? 'c. ' : '') + (y < 0 ? (-y) + ' BCE' : String(y));
 const NOW_Y = new Date().getFullYear();
 let tlOpen = lsGet('pm:tl') === '1', tlFirst = true;
 function renderTimeline() {
   const box = document.getElementById('tlScroll'); if (!box) return;
   const items = nodes.filter(n => Array.isArray(n.years) && n.years.length === 2 && Number.isFinite(n.years[0]))
-    .map(n => { const x0 = tlX(n.years[0]), x1 = tlX(n.years[1] ?? NOW_Y); const label = n.id === 'sextus' ? 'Sextus' : n.name.split(' ').pop(); return { n, label, x0, w: Math.max(6, x1 - x0), lw: label.length * 6 + 12 }; })
+    .map(n => { const x0 = tlX(n.years[0]), x1 = tlX(n.years[1] ?? NOW_Y); const label = n.short || n.name.split(' ').pop(); return { n, label, x0, w: Math.max(6, x1 - x0), lw: label.length * 6 + 12 }; })
     .sort((a, b) => a.x0 - b.x0);
   const lanes = [];
   items.forEach(it => { let k = lanes.findIndex(e => e <= it.x0); if (k < 0) { k = lanes.length; lanes.push(0); } lanes[k] = it.x0 + Math.max(it.w, it.lw) + 4; it.k = k; });
   const LH = 17;
   box.style.width = (tlX(2030) + 40) + 'px'; box.style.height = (lanes.length * LH + 20) + 'px';
-  box.innerHTML = [-600,-400,-200,0,500,1000,1500,1600,1700,1800,1900,2000].map(y => `<div class="tl-tick" style="left:${tlX(y)}px"><i>${fmtY(y)}</i></div>`).join('') +
-    items.map(it => `<div class="tl-b" data-id="${it.n.id}" title="${esc(it.n.name)}, ${it.n.years[1] == null ? 'born ' + fmtY(it.n.years[0]) : fmtY(it.n.years[0]) + ' to ' + fmtY(it.n.years[1])}" style="left:${it.x0}px;top:${it.k * LH}px;width:${it.w}px"><span>${esc(it.label)}</span></div>`).join('');
+  box.innerHTML = [-600,-400,-200,500,1000,1500,1600,1700,1800,1900,2000].map(y => `<div class="tl-tick" style="left:${tlX(y)}px"><i>${fmtY(y)}</i></div>`).join('') +
+    items.map(it => `<div class="tl-b" data-id="${it.n.id}" title="${esc(it.n.name)}, ${it.n.years[1] == null ? 'born ' + fmtY(it.n.years[0], it.n.circa) : fmtY(it.n.years[0], it.n.circa) + ' to ' + fmtY(it.n.years[1], it.n.circa)}" style="left:${it.x0}px;top:${it.k * LH}px;width:${it.w}px"><span>${esc(it.label)}</span></div>`).join('');
   if (tlFirst) { tlFirst = false; document.getElementById('tlWrap').scrollLeft = Math.max(0, tlX(1724) - 260); }
   applyTl();
 }
@@ -967,17 +980,19 @@ async function copyPrompt(text, out) {
 })();
 
 // bridges between the classic map and the mind-and-AI arm
-function showBridges() {
-  const list = D.edges.filter(e => e.bridge && nodeMap[e.s] && nodeMap[e.t]);
+function showBridges(kind) {
+  const notes = kind === 'notes';
+  const list = D.edges.filter(e => e.note && (notes ? !e.bridge : e.bridge) && nodeMap[e.s] && nodeMap[e.t]);
   const ol = document.getElementById('overlay'); ol.classList.add('wide');
   ol.innerHTML = `<button class="overlay-close" onclick="this.parentElement.style.display='none'">×</button>
-    <div class="overlay-title">Bridges: from the classic map to machine minds</div>
-    <div class="gl-hint">Each bridge links a classic text to a debate about minds and machines. They are drawn as dashed gold lines. A bridge is a parallel or an influence, not a claim that the older author was writing about computers. Click a name to open it in the graph.</div>
-    ${list.map(e => `<div class="br-item"><div><b class="br-n" data-id="${e.s}">${esc(nodeMap[e.s].name)}</b> <span class="br-rel">${esc(e.rel)}</span> <b class="br-n" data-id="${e.t}">${esc(nodeMap[e.t].name)}</b></div><div class="br-note">${e.note}</div></div>`).join('')}`;
+    <div class="overlay-title">${notes ? 'Parallels and turning points' : 'Bridges: from the classic map to machine minds'}</div>
+    <div class="gl-hint">${notes ? 'Connections that carry a note: parallels across traditions and moments where one thinker answers another. A parallel is a likeness worth comparing, not a claim of influence unless the note says so. Click a name to open it in the graph.' : 'Each bridge links a classic text to a debate about minds and machines. They are drawn as dashed gold lines. A bridge is a parallel or an influence, not a claim that the older author was writing about computers. Click a name to open it in the graph.'}</div>
+    ${list.map(e => `<div class="br-item${notes ? ' noted' : ''}"><div><b class="br-n" data-id="${e.s}">${esc(nodeMap[e.s].name)}</b> <span class="br-rel">${esc(e.rel)}</span> <b class="br-n" data-id="${e.t}">${esc(nodeMap[e.t].name)}</b></div><div class="br-note">${e.note}</div></div>`).join('')}`;
   ol.style.display = 'block'; ol.scrollTop = 0;
   ol.querySelectorAll('.br-n').forEach(b => b.addEventListener('click', () => selectNode(b.dataset.id)));
 }
-document.getElementById('bridgesBtn').addEventListener('click', showBridges);
+document.getElementById('bridgesBtn').addEventListener('click', () => showBridges('bridges'));
+document.getElementById('notesBtn').addEventListener('click', () => showBridges('notes'));
 document.getElementById('armBtn').addEventListener('click', () => {
   const b = document.querySelector(`#domainFilters .fbtn[data-domain="Mind & AI"]`);
   if (b) b.click();
@@ -1018,10 +1033,10 @@ function showAbout() {
   ol.innerHTML = `<button class="overlay-close" onclick="this.parentElement.style.display='none'">×</button>
     <div class="overlay-title">About this map</div>
     <div class="dd">
-      <p class="lead">A study map of Western philosophy built around one line: how Kant and Wittgenstein draw the limits of thought and language, and what those limits mean for current debates about minds and machines.</p>
+      <p class="lead">A study map of philosophy built around one line: how Kant and Wittgenstein draw the limits of thought and language, and what those limits mean for current debates about minds and machines.</p>
       <h3>What is in it</h3>
       <ul>
-        <li>${nodes.length} nodes (thinkers, concepts, questions, schools and books) and ${edges.length} labelled connections, ${D.edges.filter(e => e.bridge).length} of them bridges to the mind-and-AI debate.</li>
+        <li>${nodes.length} nodes (thinkers, concepts, questions, schools and books) and ${edges.length} labelled connections, ${D.edges.filter(e => e.bridge).length} of them bridges to the mind-and-AI debate. Mainly Western, with the Indian, Chinese and Arabic–Persian traditions in outline.</li>
         <li>Reading guides to the prefaces of the Critique of Pure Reason, the Tractatus and the Investigations; concept chains to rebuild from memory; in-depth pages; glossaries with the German.</li>
         <li>Guided routes, a timeline, visual maps of arguments, and a tool to find how two or more ideas connect.</li>
       </ul>

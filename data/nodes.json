@@ -20,7 +20,16 @@
   "years": [
    -624,
    -546
-  ]
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. II: The Milesian School"
+   }
+  ],
+  "circa": true
  },
  {
   "id": "heraclitus",
@@ -44,7 +53,16 @@
   "years": [
    -535,
    -475
-  ]
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. IV: Heraclitus"
+   }
+  ],
+  "circa": true
  },
  {
   "id": "parmenides",
@@ -68,7 +86,16 @@
   "years": [
    -515,
    -450
-  ]
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. V: Parmenides"
+   }
+  ],
+  "circa": true
  },
  {
   "id": "democritus",
@@ -90,7 +117,16 @@
   "years": [
    -460,
    -370
-  ]
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. IX: The Atomists"
+   }
+  ],
+  "circa": true
  },
  {
   "id": "socrates",
@@ -116,7 +152,19 @@
   "years": [
    -470,
    -399
-  ]
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. XI: Socrates"
+   },
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. I: Plato"
+   }
+  ],
+  "circa": true
  },
  {
   "id": "plato",
@@ -146,7 +194,19 @@
   "years": [
    -428,
    -348
-  ]
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, chs. XIII–XVIII: Plato"
+   },
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. I: Plato"
+   }
+  ],
+  "circa": true
  },
  {
   "id": "aristotle",
@@ -179,6 +239,17 @@
   "years": [
    -384,
    -322
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, chs. XIX–XXIII: Aristotle"
+   },
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. II: Aristotle and Greek Science"
+   }
   ]
  },
  {
@@ -204,6 +275,14 @@
   "years": [
    -341,
    -270
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. XXVII: The Epicureans"
+   }
   ]
  },
  {
@@ -232,6 +311,14 @@
   "years": [
    -334,
    180
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. XXVIII: Stoicism"
+   }
   ]
  },
  {
@@ -256,7 +343,17 @@
   "years": [
    160,
    210
-  ]
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. XXVI: Cynics and Sceptics"
+   }
+  ],
+  "circa": true,
+  "short": "Sextus"
  },
  {
   "id": "augustine",
@@ -284,6 +381,14 @@
   "years": [
    354,
    430
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part II: Medieval and Renaissance Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Two, ch. IV: Saint Augustine"
+   }
   ]
  },
  {
@@ -310,6 +415,14 @@
   "years": [
    1225,
    1274
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part II: Medieval and Renaissance Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Two, ch. XIII: Saint Thomas Aquinas"
+   }
   ]
  },
  {
@@ -335,6 +448,14 @@
   "years": [
    1287,
    1347
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part II: Medieval and Renaissance Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Two, ch. XIV: Franciscan Schoolmen"
+   }
   ]
  },
  {
@@ -364,6 +485,14 @@
   "years": [
    1596,
    1650
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. IX: Descartes"
+   }
   ]
  },
  {
@@ -390,6 +519,14 @@
   "years": [
    1588,
    1679
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. VIII: Hobbes’s Leviathan"
+   }
   ]
  },
  {
@@ -417,6 +554,17 @@
   "years": [
    1632,
    1677
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. X: Spinoza"
+   },
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. IV: Spinoza"
+   }
   ]
  },
  {
@@ -444,6 +592,14 @@
   "years": [
    1646,
    1716
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XI: Leibniz"
+   }
   ]
  },
  {
@@ -473,6 +629,14 @@
   "years": [
    1632,
    1704
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, chs. XIII–XV: Locke"
+   }
   ]
  },
  {
@@ -498,6 +662,14 @@
   "years": [
    1685,
    1753
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XVI: Berkeley"
+   }
   ]
  },
  {
@@ -529,6 +701,14 @@
   "years": [
    1711,
    1776
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XVII: Hume"
+   }
   ]
  },
  {
@@ -557,6 +737,17 @@
   "years": [
    1712,
    1778
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XIX: Rousseau"
+   },
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. V: Voltaire and the French Enlightenment"
+   }
   ]
  },
  {
@@ -592,6 +783,17 @@
   "years": [
    1724,
    1804
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XX: Kant"
+   },
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. VI: Immanuel Kant and German Idealism"
+   }
   ]
  },
  {
@@ -671,6 +873,17 @@
   "years": [
    1770,
    1831
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XXII: Hegel"
+   },
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. VI: Immanuel Kant and German Idealism"
+   }
   ]
  },
  {
@@ -696,6 +909,17 @@
   "years": [
    1788,
    1860
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XXIV: Schopenhauer"
+   },
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. VII: Schopenhauer"
+   }
   ]
  },
  {
@@ -750,6 +974,14 @@
   "years": [
    1818,
    1883
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XXVII: Karl Marx"
+   }
   ]
  },
  {
@@ -777,6 +1009,14 @@
   "years": [
    1806,
    1873
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XXVI: The Utilitarians"
+   }
   ]
  },
  {
@@ -805,6 +1045,17 @@
   "years": [
    1844,
    1900
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XXV: Nietzsche"
+   },
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. IX: Friedrich Nietzsche"
+   }
   ]
  },
  {
@@ -831,6 +1082,14 @@
   "years": [
    1848,
    1925
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XXXI: The Philosophy of Logical Analysis"
+   }
   ]
  },
  {
@@ -858,6 +1117,11 @@
   "years": [
    1859,
    1938
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
   ]
  },
  {
@@ -887,6 +1151,11 @@
   "years": [
    1889,
    1976
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
   ]
  },
  {
@@ -920,7 +1189,12 @@
    1889,
    1951
   ],
-  "ref": "Tractatus Logico-Philosophicus (1921); Philosophical Investigations (1953)"
+  "ref": "Tractatus Logico-Philosophicus (1921); Philosophical Investigations (1953)",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
+  ]
  },
  {
   "id": "russell",
@@ -947,6 +1221,17 @@
   "years": [
    1872,
    1970
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XXXI: The Philosophy of Logical Analysis"
+   },
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. X: Contemporary European Philosophers"
+   }
   ]
  },
  {
@@ -974,6 +1259,11 @@
   "years": [
    1905,
    1980
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
   ]
  },
  {
@@ -1000,6 +1290,11 @@
   "years": [
    1908,
    1961
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
   ]
  },
  {
@@ -1303,6 +1598,17 @@
   "years": [
    1561,
    1626
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. VII: Francis Bacon"
+   },
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. III: Francis Bacon"
+   }
   ]
  },
  {
@@ -1327,6 +1633,11 @@
   "years": [
    1564,
    1642
+  ],
+  "sources": [
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. VI: The Rise of Science"
+   }
   ]
  },
  {
@@ -1393,6 +1704,11 @@
   "years": [
    1473,
    1543
+  ],
+  "sources": [
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. VI: The Rise of Science"
+   }
   ]
  },
  {
@@ -1416,6 +1732,11 @@
   "years": [
    1643,
    1727
+  ],
+  "sources": [
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. VI: The Rise of Science"
+   }
   ]
  },
  {
@@ -1482,6 +1803,11 @@
   "concepts": [
    "Doubt",
    "Suspension of judgment"
+  ],
+  "sources": [
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. XXVI: Cynics and Sceptics"
+   }
   ]
  },
  {
@@ -2143,7 +2469,12 @@
   "period": "19th–20th C.",
   "domain": "Logic",
   "desc": "Schlick, Carnap, Neurath, Waismann, Feigl and others, meeting from 1924. They read the Tractatus as a charter: a statement’s meaning is its method of verification, and metaphysics is meaningless. Wittgenstein met some of them from 1927 and rejected the reading: they took the book’s limits and ignored what it said lay beyond them.",
-  "ref": "Hahn, Neurath and Carnap, Wissenschaftliche Weltauffassung: Der Wiener Kreis (1929)"
+  "ref": "Hahn, Neurath and Carnap, Wissenschaftliche Weltauffassung: Der Wiener Kreis (1929)",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
+  ]
  },
  {
   "id": "carnap",
@@ -2169,6 +2500,11 @@
   "years": [
    1891,
    1970
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
   ]
  },
  {
@@ -2245,6 +2581,11 @@
   "years": [
    1940,
    2022
+  ],
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
   ]
  },
  {
@@ -2325,7 +2666,12 @@
    "The Concept of Mind (1949)"
   ],
   "impact": "Made the critique of Cartesian dualism a starting point for analytic philosophy of mind; the knowing-how and knowing-that distinction comes from him.",
-  "desc": "Attacked the “official doctrine”, descended from Descartes, that a person is a body plus a hidden inner mind, and named it “the dogma of the Ghost in the Machine”. Treating the mind as a second, inner thing is a category mistake; much of what we call mind is a matter of capacities and dispositions to act, and knowing how is not reducible to knowing that."
+  "desc": "Attacked the “official doctrine”, descended from Descartes, that a person is a body plus a hidden inner mind, and named it “the dogma of the Ghost in the Machine”. Treating the mind as a second, inner thing is a category mistake; much of what we call mind is a matter of capacities and dispositions to act, and knowing how is not reducible to knowing that.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
+  ]
  },
  {
   "id": "putnam",
@@ -2368,6 +2714,9 @@
    {
     "t": "SEP: The Chinese Room Argument",
     "u": "https://plato.stanford.edu/entries/chinese-room/"
+   },
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
    }
   ]
  },
@@ -2747,5 +3096,1244 @@
   "domain": "Mind & AI",
   "ref": "Rumelhart, McClelland and the PDP Research Group, Parallel Distributed Processing (1986)",
   "desc": "Intelligence from networks of simple units whose connection weights are learned from data rather than written by hand: parallel distributed processing in the 1980s, and later deep learning, from which today’s language models descend. Fodor and Pylyshyn (1988) argued that such networks cannot explain the systematic structure of thought; the argument continues over what large models learn."
+ },
+ {
+  "id": "pythagoras",
+  "name": "Pythagoras",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "years": [
+   -570,
+   -495
+  ],
+  "ref": "No writings survive; Aristotle, Metaphysics I.5 (985b23 ff.) on “the so-called Pythagoreans”",
+  "works": [
+   "No writings survive; known through Aristotle and later biographers"
+  ],
+  "impact": "Gave Plato the picture of a mathematically ordered cosmos and of philosophy as a way of life.",
+  "concepts": [
+   "Number",
+   "Harmony",
+   "Transmigration of souls"
+  ],
+  "questions": [
+   "Is the world at bottom mathematical?"
+  ],
+  "desc": "Founded a community at Croton in southern Italy that was at once a school and a religious brotherhood. The Pythagoreans held that the order of the world is mathematical: things are, or are modelled on, numbers, as the ratios of musical harmony suggest. They also taught that souls pass from body to body. Little can be attributed to Pythagoras himself rather than to his followers.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. III: Pythagoras"
+   }
+  ],
+  "circa": true
+ },
+ {
+  "id": "zeno",
+  "name": "Zeno of Elea",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "years": [
+   -490,
+   -430
+  ],
+  "ref": "Aristotle, Physics VI.9 (the four arguments against motion); Plato, Parmenides 127a–128e",
+  "works": [
+   "A book of some forty arguments, lost; fewer than ten survive, mostly through Aristotle"
+  ],
+  "impact": "Made the derivation of contradictions from an opponent’s assumption a central tool of philosophy, and posed puzzles about the continuum that occupied mathematicians until the nineteenth century.",
+  "concepts": [
+   "Paradoxes of motion",
+   "Achilles and the tortoise",
+   "Reductio ad absurdum"
+  ],
+  "desc": "Parmenides’ pupil, who defended the claim that reality is one and unchanging indirectly: by showing that the opposite assumption, that there is plurality and motion, leads to contradiction. Achilles can never overtake the tortoise, since he must first reach the point it has just left; the flying arrow is at rest at every instant.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. V: Parmenides"
+   }
+  ],
+  "circa": true,
+  "short": "Zeno"
+ },
+ {
+  "id": "protagoras",
+  "name": "Protagoras",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Epistemology",
+  "years": [
+   -490,
+   -420
+  ],
+  "ref": "Plato, Theaetetus 151e–152c; Plato, Protagoras",
+  "works": [
+   "Truth (lost); On the Gods (lost, one sentence survives)"
+  ],
+  "impact": "The first great relativist; Plato’s answer to him in the Theaetetus is a founding text of epistemology.",
+  "concepts": [
+   "Man is the measure",
+   "Relativism",
+   "Sophists"
+  ],
+  "questions": [
+   "Is truth relative to the one who judges?"
+  ],
+  "desc": "The most famous of the Sophists, the paid teachers of argument and public speaking in fifth-century Athens. His saying that man is the measure of all things was read by Plato as relativism about truth: what seems true to each person is true for that person. He was also agnostic about the gods.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. X: Protagoras"
+   }
+  ],
+  "circa": true
+ },
+ {
+  "id": "plotinus",
+  "name": "Plotinus",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "years": [
+   204,
+   270
+  ],
+  "ref": "Enneads (arranged by Porphyry, c. 301), esp. V.1 and VI.9",
+  "works": [
+   "Enneads (54 treatises, edited by Porphyry)"
+  ],
+  "impact": "Founded Neoplatonism, the form in which Plato reached Augustine, the Islamic philosophers and the Renaissance.",
+  "concepts": [
+   "The One",
+   "Emanation",
+   "Intellect",
+   "World-soul"
+  ],
+  "desc": "Founder of Neoplatonism. All reality flows from a single first principle, the One, beyond being and thought; from it come Intellect, which contains the Forms, and Soul, which animates the sensible world. The soul’s task is to turn inward and return to its source.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. XXX: Plotinus"
+   }
+  ]
+ },
+ {
+  "id": "boethius",
+  "name": "Boethius",
+  "type": "philosopher",
+  "period": "Medieval",
+  "domain": "Metaphysics",
+  "years": [
+   477,
+   524
+  ],
+  "ref": "The Consolation of Philosophy (c. 524), Book V",
+  "works": [
+   "The Consolation of Philosophy",
+   "Translations of and commentaries on Aristotle’s Categories and On Interpretation"
+  ],
+  "impact": "For six centuries the Latin West’s main access to Aristotle’s logic, and the author of its most read work of philosophy.",
+  "concepts": [
+   "Divine foreknowledge",
+   "Eternity",
+   "Fortune"
+  ],
+  "questions": [
+   "Does foreknowledge rule out freedom?"
+  ],
+  "desc": "Roman statesman under the Ostrogothic king Theodoric, executed for treason. In prison he wrote The Consolation of Philosophy, in which Lady Philosophy argues that happiness lies in the good, not in fortune, and that God’s foreknowledge does not take away human freedom, because God knows from outside time.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part II: Medieval and Renaissance Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Two, ch. V: The Fifth and Sixth Centuries"
+   }
+  ],
+  "circa": true
+ },
+ {
+  "id": "anselm",
+  "name": "Anselm of Canterbury",
+  "type": "philosopher",
+  "period": "Medieval",
+  "domain": "Metaphysics",
+  "years": [
+   1033,
+   1109
+  ],
+  "ref": "Proslogion (1077–78), ch. 2–4; Gaunilo, On Behalf of the Fool, and Anselm’s Reply",
+  "works": [
+   "Monologion",
+   "Proslogion",
+   "Why God Became Man"
+  ],
+  "impact": "His argument for God from the concept of God has been defended and attacked by almost every major philosopher since.",
+  "concepts": [
+   "Faith seeking understanding",
+   "Ontological argument"
+  ],
+  "questions": [
+   "Can existence be proved from a concept?"
+  ],
+  "desc": "Benedictine monk and later Archbishop of Canterbury. In the Proslogion he argues that God is that than which nothing greater can be conceived; such a being cannot exist in the understanding alone, since one existing in reality as well would be greater; so God exists. The monk Gaunilo replied with a perfect island. Aquinas rejected the argument; Descartes and Leibniz restated it; Kant named it “ontological” and refuted it.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part II: Medieval and Renaissance Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Two, ch. IX: Ecclesiastical Reform in the Eleventh Century"
+   }
+  ],
+  "short": "Anselm"
+ },
+ {
+  "id": "avicenna",
+  "name": "Ibn Sina (Avicenna)",
+  "type": "philosopher",
+  "period": "Medieval",
+  "domain": "Metaphysics",
+  "tradition": "Arabic–Persian",
+  "years": [
+   980,
+   1037
+  ],
+  "ref": "The Book of Healing (al-Shifa): On the Soul I.1 and V.7 (the “floating man”); Metaphysics (Ilahiyyat), Book I",
+  "works": [
+   "The Canon of Medicine",
+   "The Book of Healing (al-Shifa)",
+   "The Book of Salvation (al-Najat)"
+  ],
+  "impact": "The most influential philosopher of the Islamic world; his distinction between essence and existence shaped Aquinas and Duns Scotus.",
+  "concepts": [
+   "Essence and existence",
+   "Necessary Existent",
+   "Floating man"
+  ],
+  "questions": [
+   "Does the soul know itself without the body?"
+  ],
+  "desc": "Physician and philosopher from near Bukhara, whose Canon of Medicine was taught in Europe for centuries and whose Book of Healing built a complete philosophical system on Aristotle. What a thing is does not include that it is, so every contingent being needs a cause, ending in a Necessary Existent. His “floating man”, created in mid-air with no sensation of his own body, would still affirm that he exists: an argument that the soul knows itself independently of the body.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part V: Indian, Chinese, Arabic–Persian and African Philosophy"
+   },
+   {
+    "t": "SEP: Ibn Sina [Avicenna]",
+    "u": "https://plato.stanford.edu/entries/ibn-sina/"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Two, ch. X: Mohammedan Culture and Philosophy"
+   }
+  ],
+  "circa": true,
+  "short": "Avicenna"
+ },
+ {
+  "id": "ghazali",
+  "name": "Al-Ghazali",
+  "type": "philosopher",
+  "period": "Medieval",
+  "domain": "Epistemology",
+  "tradition": "Arabic–Persian",
+  "years": [
+   1058,
+   1111
+  ],
+  "ref": "The Incoherence of the Philosophers (Tahafut al-Falasifa, 1095), Discussion 17; Deliverance from Error (al-Munqidh min al-Dalal)",
+  "works": [
+   "The Incoherence of the Philosophers",
+   "Deliverance from Error",
+   "The Revival of the Religious Sciences"
+  ],
+  "impact": "His attack on the philosophers shaped Islamic thought for centuries; his analysis of causation is often compared with Hume’s.",
+  "concepts": [
+   "Occasionalism",
+   "Critique of necessary causation",
+   "Sceptical crisis"
+  ],
+  "questions": [
+   "Is there necessity in causation?"
+  ],
+  "desc": "Theologian and jurist in Baghdad who, after a crisis of doubt described in his autobiography, turned to Sufism. In The Incoherence of the Philosophers he charged al-Farabi and Avicenna with twenty errors, three of them amounting to unbelief. Discussing causation, he argues that we observe only that burning occurs together with contact with fire, never that fire produces it; the connection is a habit God has created, not a necessity in things.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part V: Indian, Chinese, Arabic–Persian and African Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "averroes",
+  "name": "Ibn Rushd (Averroes)",
+  "type": "philosopher",
+  "period": "Medieval",
+  "domain": "Metaphysics",
+  "tradition": "Arabic–Persian",
+  "years": [
+   1126,
+   1198
+  ],
+  "ref": "The Incoherence of the Incoherence (Tahafut al-Tahafut, c. 1180); The Decisive Treatise (Fasl al-Maqal)",
+  "works": [
+   "Commentaries on Aristotle (short, middle and long)",
+   "The Incoherence of the Incoherence",
+   "The Decisive Treatise"
+  ],
+  "impact": "Known in Latin Europe simply as “the Commentator”; his reading of Aristotle set the agenda of thirteenth-century Paris.",
+  "concepts": [
+   "Commentary on Aristotle",
+   "Harmony of philosophy and revelation",
+   "Unity of the intellect"
+  ],
+  "desc": "Judge and physician in Córdoba and Seville who wrote commentaries on almost all of Aristotle. In The Incoherence of the Incoherence he answered al-Ghazali point by point, and in The Decisive Treatise he argued that philosophy and revelation, rightly understood, cannot conflict. Latin “Averroists” took from him the thesis of one intellect shared by all humans, which Aquinas opposed.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part V: Indian, Chinese, Arabic–Persian and African Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Two, ch. X: Mohammedan Culture and Philosophy"
+   }
+  ],
+  "short": "Averroes"
+ },
+ {
+  "id": "b_upanishads",
+  "name": "The Upanishads",
+  "type": "book",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "tradition": "Indian",
+  "ref": "Brihadaranyaka Upanishad; Chandogya Upanishad 6.8–16 (“that you are”)",
+  "concepts": [
+   "Atman",
+   "Brahman",
+   "Moksha"
+  ],
+  "questions": [
+   "What is the self?"
+  ],
+  "desc": "The philosophical texts that close the Vedas, the oldest probably from the seventh or sixth century BCE. Their central teaching is that the self (atman) is identical with the reality underlying the world (brahman): “that you are” (tat tvam asi). Liberation (moksha) comes from knowing this. They are the root of the Vedanta schools.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part V: Indian, Chinese, Arabic–Persian and African Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "s_buddhism",
+  "name": "Buddhism (no-self)",
+  "type": "school",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "tradition": "Indian",
+  "ref": "Pali Canon: Anattalakkhana Sutta (Samyutta Nikaya 22.59); Questions of King Milinda (the chariot)",
+  "concepts": [
+   "No-self (anatta)",
+   "Five aggregates",
+   "Dependent origination",
+   "Four Noble Truths"
+  ],
+  "questions": [
+   "Is there a self?"
+  ],
+  "desc": "From the teaching of Siddhartha Gautama, the Buddha (fifth century BCE on most current estimates). Suffering arises from craving and can be ended. Against the Upanishads it holds that there is no permanent self (anatta): a person is a changing combination of five aggregates (body, feeling, perception, mental formations, consciousness), as a chariot is only its parts in their arrangement, and everything arises in dependence on conditions.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part V: Indian, Chinese, Arabic–Persian and African Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "nagarjuna",
+  "name": "Nagarjuna",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "tradition": "Indian",
+  "years": [
+   150,
+   250
+  ],
+  "ref": "Fundamental Verses on the Middle Way (Mulamadhyamakakarika); Dispeller of Disputes (Vigrahavyavartani), v. 29 (no thesis) and the verses after it on the means of knowledge",
+  "works": [
+   "Fundamental Verses on the Middle Way",
+   "Dispeller of Disputes"
+  ],
+  "impact": "Founder of the Madhyamaka school, the most influential philosophy in Mahayana Buddhism.",
+  "concepts": [
+   "Emptiness (shunyata)",
+   "Intrinsic nature (svabhava)",
+   "Two truths"
+  ],
+  "desc": "Founder of the Madhyamaka (“middle way”) school of Buddhism. Nothing has intrinsic nature: everything exists only in dependence on other things, and is in that sense empty. Emptiness is itself empty, which is why he could say that he defends no thesis of his own. He also asked the Nyaya logicians what validates their means of knowledge.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part V: Indian, Chinese, Arabic–Persian and African Philosophy"
+   }
+  ],
+  "circa": true
+ },
+ {
+  "id": "s_nyaya",
+  "name": "Nyaya (logic and means of knowledge)",
+  "type": "school",
+  "period": "Ancient",
+  "domain": "Epistemology",
+  "tradition": "Indian",
+  "ref": "Nyaya Sutras (compiled by about the second century CE) I.1.3–8 and I.1.32",
+  "concepts": [
+   "Pramanas (means of knowledge)",
+   "Five-step inference",
+   "Testimony"
+  ],
+  "questions": [
+   "What makes a way of knowing reliable?"
+  ],
+  "desc": "The Indian school of logic and epistemology founded on the Nyaya Sutras attributed to Gautama (Akshapada), later joined with the Vaisheshika school of natural philosophy. It names four valid means of knowledge (pramanas): perception, inference, comparison and testimony, and sets out a five-step form of inference. Its long debate with Buddhist philosophers was about what makes these means reliable.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part V: Indian, Chinese, Arabic–Persian and African Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "confucius",
+  "name": "Confucius (Kongzi)",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Ethics",
+  "tradition": "Chinese",
+  "years": [
+   -551,
+   -479
+  ],
+  "ref": "Analects (Lunyu), e.g. 2.3, 12.1",
+  "works": [
+   "The Analects (sayings collected by his followers)"
+  ],
+  "impact": "The founding figure of the tradition that shaped Chinese ethics, education and government for two thousand years.",
+  "concepts": [
+   "Humaneness (ren)",
+   "Ritual propriety (li)",
+   "Exemplary person (junzi)"
+  ],
+  "questions": [
+   "What makes a good person and a good ruler?"
+  ],
+  "desc": "Teacher from the state of Lu whose sayings were collected by his followers in the Analects. A good life and good government rest on cultivated character: humaneness (ren), ritual propriety (li) and the example of the exemplary person (junzi), extended outward from family relations to the state. Lead people by virtue and ritual, not by laws and punishments. Mencius and Xunzi later disagreed about whether human nature is good or must be shaped.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part V: Indian, Chinese, Arabic–Persian and African Philosophy"
+   }
+  ],
+  "circa": true,
+  "short": "Confucius"
+ },
+ {
+  "id": "b_daodejing",
+  "name": "Daodejing (attributed to Laozi)",
+  "type": "book",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "tradition": "Chinese",
+  "ref": "Daodejing, ch. 1, 37, 48",
+  "concepts": [
+   "Dao",
+   "Wu wei (non-forcing action)",
+   "De (virtue, power)"
+  ],
+  "desc": "The founding text of Daoism, eighty-one short chapters traditionally ascribed to Laozi (“Old Master”), who may be legendary; the text probably took shape between the fifth and third centuries BCE. It opens by saying that the Dao that can be spoken of is not the constant Dao. The sage follows the way of things through wu wei, acting without forcing, and values the soft, the low and the empty over striving and fixed moral rules.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part V: Indian, Chinese, Arabic–Persian and African Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "zhuangzi",
+  "name": "Zhuangzi",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Epistemology",
+  "tradition": "Chinese",
+  "ref": "Zhuangzi, ch. 2 (“Discussion on Making All Things Equal”), the butterfly dream",
+  "works": [
+   "The Zhuangzi (the seven “inner chapters” are probably his own)"
+  ],
+  "impact": "The second classic of Daoism, and one of the great works of philosophical scepticism and humour.",
+  "concepts": [
+   "Perspectivism",
+   "Transformation of things",
+   "The butterfly dream"
+  ],
+  "desc": "Daoist thinker of the fourth century BCE and namesake of the book whose first seven chapters are probably his own. Playful and sceptical, it doubts that any standpoint can settle disputes about right and wrong, and treats life and death as phases of one transformation. He dreams he is a butterfly and, on waking, cannot tell whether he is Zhuang Zhou who dreamt of being a butterfly or a butterfly dreaming that it is Zhuang Zhou.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part V: Indian, Chinese, Arabic–Persian and African Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "bentham",
+  "name": "Jeremy Bentham",
+  "type": "philosopher",
+  "period": "Enlightenment",
+  "domain": "Ethics",
+  "years": [
+   1748,
+   1832
+  ],
+  "ref": "An Introduction to the Principles of Morals and Legislation (1789), ch. 1",
+  "works": [
+   "A Fragment on Government (1776)",
+   "An Introduction to the Principles of Morals and Legislation (1789)"
+  ],
+  "impact": "Founder of modern utilitarianism and of much of the reform movement in British law and government.",
+  "concepts": [
+   "Principle of utility",
+   "Felicific calculus",
+   "Greatest happiness"
+  ],
+  "desc": "“Nature has placed mankind under the governance of two sovereign masters, pain and pleasure” (1789). The right action or law is the one that produces the greatest happiness of the greatest number, and pleasures can be compared by intensity, duration, certainty and other dimensions. He campaigned for legal and prison reform; John Stuart Mill was raised as his intellectual heir.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XXVI: The Utilitarians"
+   }
+  ]
+ },
+ {
+  "id": "brentano",
+  "name": "Franz Brentano",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Epistemology",
+  "years": [
+   1838,
+   1917
+  ],
+  "ref": "Psychology from an Empirical Standpoint (1874), Book II, ch. 1, §5",
+  "works": [
+   "Psychology from an Empirical Standpoint (1874)"
+  ],
+  "impact": "Put intentionality at the centre of the philosophy of mind; teacher of Husserl and Freud.",
+  "concepts": [
+   "Intentionality",
+   "Descriptive psychology",
+   "Inner perception"
+  ],
+  "desc": "Philosopher and psychologist in Vienna who made intentionality the mark of the mental: every mental phenomenon is directed at an object, which it contains “intentionally” even when the object does not exist. Husserl studied with him, and phenomenology grew out of his descriptive psychology; the same idea runs through analytic philosophy of mind to the debate about whether machines understand.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   },
+   {
+    "t": "SEP: Franz Brentano",
+    "u": "https://plato.stanford.edu/entries/brentano/"
+   }
+  ]
+ },
+ {
+  "id": "s_pragmatism",
+  "name": "Pragmatism",
+  "type": "school",
+  "period": "19th–20th C.",
+  "domain": "Epistemology",
+  "ref": "Peirce, “How to Make Our Ideas Clear” (1878); James, Pragmatism (1907) and The Principles of Psychology (1890), ch. 9; Dewey, Logic: The Theory of Inquiry (1938)",
+  "concepts": [
+   "Pragmatic maxim",
+   "Truth as what works",
+   "Inquiry",
+   "Stream of consciousness"
+  ],
+  "desc": "American philosophy founded by Charles Sanders Peirce (1839–1914) and William James (1842–1910) and continued by John Dewey (1859–1952): the meaning of a concept lies in its practical consequences, and beliefs are tools for action, judged by how they work in experience. Peirce stressed inquiry and the community of investigators; James applied the method to religion and the self, and described consciousness as a stream.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "moore",
+  "name": "G. E. Moore",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Epistemology",
+  "years": [
+   1873,
+   1958
+  ],
+  "ref": "Principia Ethica (1903), §§10–13; “A Defence of Common Sense” (1925); “Proof of an External World” (1939)",
+  "works": [
+   "Principia Ethica (1903)",
+   "“A Defence of Common Sense” (1925)",
+   "“Proof of an External World” (1939)"
+  ],
+  "impact": "With Russell, turned British philosophy from idealism to analysis; his defence of common sense provoked Wittgenstein’s On Certainty.",
+  "concepts": [
+   "Naturalistic fallacy",
+   "Common sense",
+   "Open question argument"
+  ],
+  "desc": "With Russell, led the Cambridge revolt against idealism around 1900. In Principia Ethica he argued that goodness is a simple, indefinable property, and that defining it in natural terms commits the “naturalistic fallacy”. In “Proof of an External World” he held up his hands: here is one hand, here is another, so external things exist. Common-sense certainties, he argued, outweigh any philosophical argument against them.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
+  ]
+ },
+ {
+  "id": "quine",
+  "name": "W. V. O. Quine",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Logic",
+  "years": [
+   1908,
+   2000
+  ],
+  "ref": "“Two Dogmas of Empiricism”, Philosophical Review 60 (1951): 20–43; Word and Object (1960), ch. 2",
+  "works": [
+   "“Two Dogmas of Empiricism” (1951)",
+   "Word and Object (1960)",
+   "“Epistemology Naturalized” (1969)"
+  ],
+  "impact": "Ended the logical positivists’ programme from within and made philosophy continuous with science for a generation of analytic philosophers.",
+  "concepts": [
+   "Against the analytic–synthetic distinction",
+   "Holism",
+   "Naturalized epistemology",
+   "Indeterminacy of translation"
+  ],
+  "desc": "Harvard logician who argued in “Two Dogmas of Empiricism” that there is no principled line between analytic truths, true by meaning, and synthetic truths, true by fact: our beliefs face experience as a whole, and any of them can be revised. He replaced first philosophy with a naturalized epistemology, continuous with science, and argued that translation between languages is indeterminate.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
+  ]
+ },
+ {
+  "id": "popper",
+  "name": "Karl Popper",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Epistemology",
+  "years": [
+   1902,
+   1994
+  ],
+  "ref": "Logik der Forschung (1934; The Logic of Scientific Discovery, 1959); Conjectures and Refutations (1963)",
+  "works": [
+   "The Logic of Scientific Discovery",
+   "The Open Society and Its Enemies (1945)",
+   "Conjectures and Refutations"
+  ],
+  "impact": "His falsificationism became the working philosophy of science of many scientists.",
+  "concepts": [
+   "Falsifiability",
+   "Conjectures and refutations",
+   "Demarcation"
+  ],
+  "questions": [
+   "What makes a theory scientific?"
+  ],
+  "desc": "Vienna-born philosopher of science, in contact with the Vienna Circle but a critic of its verificationism. No number of confirming observations proves a universal theory, but one counter-instance refutes it; so what marks a theory as scientific is that it could be falsified, and science advances by bold conjectures and attempted refutations. The Open Society and Its Enemies attacked Plato, Hegel and Marx as sources of totalitarian thought.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
+  ]
+ },
+ {
+  "id": "austin",
+  "name": "J. L. Austin",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Language",
+  "years": [
+   1911,
+   1960
+  ],
+  "ref": "How to Do Things with Words (William James Lectures, 1955; published 1962); Sense and Sensibilia (1962)",
+  "works": [
+   "How to Do Things with Words",
+   "Sense and Sensibilia",
+   "Philosophical Papers"
+  ],
+  "impact": "Founded speech act theory and was the central figure of Oxford ordinary language philosophy.",
+  "concepts": [
+   "Speech acts",
+   "Performative utterances",
+   "Ordinary language"
+  ],
+  "desc": "Leading figure of Oxford ordinary language philosophy. Many utterances do things rather than describe them: to say “I promise” in the right circumstances is to promise. This became speech act theory, developed by his student John Searle. Sense and Sensibilia attacked the theory that we perceive sense-data rather than things.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
+  ]
+ },
+ {
+  "id": "strawson",
+  "name": "P. F. Strawson",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Metaphysics",
+  "years": [
+   1919,
+   2006
+  ],
+  "ref": "“On Referring”, Mind 59 (1950); Individuals (1959); The Bounds of Sense (1966)",
+  "works": [
+   "“On Referring” (1950)",
+   "Individuals (1959)",
+   "The Bounds of Sense (1966)"
+  ],
+  "impact": "Revived metaphysics within analytic philosophy and brought Kant back into its centre.",
+  "concepts": [
+   "Descriptive metaphysics",
+   "Reference and presupposition",
+   "Basic particulars"
+  ],
+  "desc": "Oxford philosopher. “On Referring” argued against Russell that it is speakers, not words, who refer, and that a statement whose subject refers to nothing is neither true nor false. Individuals defended a “descriptive metaphysics” of the basic framework of our thought. The Bounds of Sense reread Kant’s Critique, keeping its analysis of the conditions of experience and rejecting transcendental idealism.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
+  ]
+ },
+ {
+  "id": "anaxagoras",
+  "name": "Anaxagoras",
+  "type": "philosopher",
+  "period": "Ancient",
+  "domain": "Metaphysics",
+  "years": [
+   -500,
+   -428
+  ],
+  "circa": true,
+  "ref": "Fragment B12 (Mind), via Simplicius; Plato, Phaedo 97b–99d",
+  "works": [
+   "On Nature (fragments survive, mainly through Simplicius)"
+  ],
+  "impact": "The first to make mind (nous) the cause of order in the cosmos; brought philosophy to Athens.",
+  "concepts": [
+   "Nous (mind)",
+   "Everything in everything"
+  ],
+  "desc": "Ionian philosopher who taught in Athens for about thirty years under Pericles, until he was prosecuted for impiety, reportedly for calling the sun a fiery stone. Everything contains a portion of everything; what orders the mixture is Mind (nous), unmixed and set apart from all things. In Plato’s Phaedo Socrates says he was thrilled to read that Mind arranges all things, then disappointed that Anaxagoras explained the world by air and water instead of by what is best.",
+  "sources": [
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. VIII: Anaxagoras"
+   },
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "s_cynics",
+  "name": "Cynics",
+  "type": "school",
+  "period": "Ancient",
+  "domain": "Ethics",
+  "ref": "Diogenes Laertius, Lives of the Eminent Philosophers, Book VI",
+  "concepts": [
+   "Living according to nature",
+   "Self-sufficiency",
+   "Contempt for convention"
+  ],
+  "desc": "Followers of Antisthenes, a companion of Socrates, and of Diogenes of Sinope (c. 412–323 BCE), who lived in a storage jar in Athens and begged for his food. Virtue is the only good and is enough for happiness; wealth, reputation and custom are worthless, and the wise person lives according to nature with as few needs as possible. Crates, a Cynic, taught Zeno of Citium, who founded Stoicism.",
+  "sources": [
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book One, ch. XXVI: Cynics and Sceptics"
+   },
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part I: Ancient Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "abelard",
+  "name": "Peter Abelard",
+  "short": "Abelard",
+  "type": "philosopher",
+  "period": "Medieval",
+  "domain": "Logic",
+  "years": [
+   1079,
+   1142
+  ],
+  "ref": "Logica “ingredientibus” (glosses on Porphyry); Sic et Non, prologue; Historia calamitatum",
+  "works": [
+   "Logica “ingredientibus”",
+   "Sic et Non",
+   "Ethics, or Know Yourself",
+   "Historia calamitatum"
+  ],
+  "impact": "The sharpest logician of the twelfth century; his account of universals and his method of setting authorities against each other shaped scholastic teaching.",
+  "concepts": [
+   "Universals and “status”",
+   "Sic et Non",
+   "Ethics of intention"
+  ],
+  "desc": "Logician and theologian in Paris, known also for his love affair with Heloise and its violent end. On universals he held that only individual things exist: a general word applies to many things not because they share some thing, but because of a shared condition (“status”) and the concept we form of it, a position between realism and later nominalism. Sic et Non sets contradictory quotations from the Church Fathers side by side on 158 questions and leaves the reader to reconcile them. His Ethics places sin in the intention, the consent to wrong, rather than in the act.",
+  "sources": [
+   {
+    "t": "Glenn, The History of Philosophy (1929), Part Second: Scholastic Philosophy"
+   },
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part II: Medieval and Renaissance Philosophy"
+   },
+   {
+    "t": "SEP: Peter Abelard",
+    "u": "https://plato.stanford.edu/entries/abelard/"
+   }
+  ]
+ },
+ {
+  "id": "c_universals",
+  "name": "The problem of universals",
+  "type": "concept",
+  "period": "Medieval",
+  "domain": "Metaphysics",
+  "ref": "Porphyry, Isagoge (c. 270), opening paragraph; Boethius, second commentary on the Isagoge, Book I",
+  "concepts": [
+   "Realism",
+   "Conceptualism",
+   "Nominalism"
+  ],
+  "questions": [
+   "Do kinds exist apart from individuals?"
+  ],
+  "desc": "Porphyry’s introduction to Aristotle’s Categories set three questions aside: do genera and species exist, or only in thought? If they exist, are they bodies or not? Are they separate from sensible things, or in them? Through Boethius’s commentary these became the problem of universals of the Middle Ages. Answers run from realism (Plato’s Forms; for Aristotle and Aquinas, universals in things) through Abelard’s account in terms of words, status and concepts and Scotus’s common natures to Ockham’s nominalism, for which only individuals exist.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part II: Medieval and Renaissance Philosophy"
+   },
+   {
+    "t": "SEP: The Medieval Problem of Universals",
+    "u": "https://plato.stanford.edu/entries/universals-medieval/"
+   }
+  ]
+ },
+ {
+  "id": "scotus",
+  "name": "John Duns Scotus",
+  "short": "Scotus",
+  "type": "philosopher",
+  "period": "Medieval",
+  "domain": "Metaphysics",
+  "years": [
+   1266,
+   1308
+  ],
+  "circa": true,
+  "ref": "Ordinatio I, d. 3 (univocity of being); Ordinatio II, d. 3, part 1 (individuation)",
+  "works": [
+   "Ordinatio (Oxford commentary on the Sentences)",
+   "Reportatio (Paris lectures)",
+   "Treatise on the First Principle"
+  ],
+  "impact": "The “Subtle Doctor”: his univocity of being and his account of individuation set the terms of late medieval metaphysics.",
+  "concepts": [
+   "Univocity of being",
+   "Haecceity (thisness)",
+   "Formal distinction"
+  ],
+  "questions": [
+   "What makes an individual this individual?"
+  ],
+  "desc": "Franciscan who taught at Oxford, Paris and Cologne. Against Aquinas he held that “being” is said of God and creatures in one and the same sense (univocity), which lets natural reason reach God. What makes an individual this one is not its matter but a positive principle of its own, its “thisness” (haecceitas), added to a nature it shares with others. He also used a “formal distinction” between aspects of one thing. Ockham rejected the shared natures this account assumes.",
+  "sources": [
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Two, ch. XIV: Franciscan Schoolmen"
+   },
+   {
+    "t": "Glenn, The History of Philosophy (1929), Part Second: Scholastic Philosophy"
+   },
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part II: Medieval and Renaissance Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "machiavelli",
+  "name": "Niccolò Machiavelli",
+  "short": "Machiavelli",
+  "type": "philosopher",
+  "period": "Early Modern",
+  "domain": "Political Philosophy",
+  "years": [
+   1469,
+   1527
+  ],
+  "ref": "The Prince (written 1513, published 1532), ch. 15, 17, 18, 25; Discourses on Livy (c. 1517)",
+  "works": [
+   "The Prince",
+   "Discourses on the First Ten Books of Livy",
+   "The Art of War"
+  ],
+  "impact": "Separated the study of politics from moral theology: how power is gained and kept, not how rulers ought to be.",
+  "concepts": [
+   "Virtù and fortuna",
+   "Reason of state",
+   "Republican liberty"
+  ],
+  "desc": "Florentine diplomat who, after the Medici returned and he was dismissed, imprisoned and tortured, wrote The Prince: a ruler who wants to keep his state must learn how not to be good, should be feared rather than loved if he cannot be both, and must meet fortune with virtù. The Discourses on Livy defend republican liberty, which is why some readers, Rousseau among them, took The Prince as a lesson to the people rather than advice to princes.",
+  "sources": [
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. III: Machiavelli"
+   },
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part II: Medieval and Renaissance Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "voltaire",
+  "name": "Voltaire",
+  "type": "philosopher",
+  "period": "Enlightenment",
+  "domain": "Political Philosophy",
+  "years": [
+   1694,
+   1778
+  ],
+  "ref": "Letters on the English (1733–34), Letter 13 (on Locke); Poem on the Lisbon Disaster (1756); Candide (1759)",
+  "works": [
+   "Letters on the English (Lettres philosophiques)",
+   "Elements of the Philosophy of Newton (1738)",
+   "Candide, or Optimism (1759)",
+   "Treatise on Tolerance (1763)",
+   "Philosophical Dictionary (1764)"
+  ],
+  "impact": "Made Locke and Newton the heroes of the French Enlightenment and turned philosophy into a public campaign for tolerance.",
+  "concepts": [
+   "Tolerance",
+   "Against optimism",
+   "Deism"
+  ],
+  "desc": "Pen name of François-Marie Arouet. After two spells in the Bastille he spent nearly three years in England, and his Letters on the English presented Locke, Newton and English toleration to France. The Lisbon earthquake of 1 November 1755 drew from him the Poem on the Lisbon Disaster and then Candide, in which Dr Pangloss insists that all is for the best in the best of all possible worlds. His campaign for Jean Calas, a Protestant executed in Toulouse in 1762, produced the Treatise on Tolerance.",
+  "sources": [
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. V: Voltaire and the French Enlightenment"
+   },
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "la_mettrie",
+  "name": "Julien Offray de La Mettrie",
+  "short": "La Mettrie",
+  "type": "philosopher",
+  "period": "Enlightenment",
+  "domain": "Mind & AI",
+  "years": [
+   1709,
+   1751
+  ],
+  "ref": "Man a Machine (L’Homme machine, Leiden, 1747)",
+  "works": [
+   "Natural History of the Soul (1745)",
+   "Man a Machine (1747)"
+  ],
+  "impact": "The first thoroughgoing materialist account of the human mind as a function of the organised body.",
+  "concepts": [
+   "Man a machine",
+   "Materialism",
+   "Organised matter"
+  ],
+  "desc": "Physician who took from a fever of his own the lesson that thought depends on the state of the body. Descartes had made animals machines but kept a rational soul for humans; La Mettrie dropped the exception: “soul” is only a word for the thinking part of the brain, and the human body is “a machine that winds its own springs”. Man a Machine appeared anonymously in Leiden; he spent his last years at the court of Frederick the Great in Berlin.",
+  "sources": [
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. V: Voltaire and the French Enlightenment"
+   }
+  ]
+ },
+ {
+  "id": "darwin",
+  "name": "Charles Darwin",
+  "short": "Darwin",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Epistemology",
+  "years": [
+   1809,
+   1882
+  ],
+  "ref": "On the Origin of Species (1859), ch. 4 and 14; The Descent of Man (1871), ch. 3–5",
+  "works": [
+   "On the Origin of Species (1859)",
+   "The Descent of Man (1871)",
+   "The Expression of the Emotions in Man and Animals (1872)"
+  ],
+  "impact": "Gave a natural explanation of apparent design in living things, which changed the questions philosophy asks about mind, morality and purpose.",
+  "concepts": [
+   "Natural selection",
+   "Common descent"
+  ],
+  "desc": "Naturalist whose voyage on the Beagle (1831–36) and decades of research led to the theory of evolution by natural selection, published in 1859 after Alfred Russel Wallace reached the same idea. Variation, inheritance and competition for limited resources are enough to produce adaptation without a designer. The Descent of Man extended the account to human mental and moral faculties. Philosophers drew opposite lessons: Spencer a cosmic law of progress, Nietzsche a contest of powers, the pragmatists a view of mind as a tool of adaptation.",
+  "sources": [
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XXI: Currents of Thought in the Nineteenth Century"
+   },
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. VIII: Herbert Spencer"
+   }
+  ]
+ },
+ {
+  "id": "spencer",
+  "name": "Herbert Spencer",
+  "short": "Spencer",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Metaphysics",
+  "years": [
+   1820,
+   1903
+  ],
+  "ref": "First Principles (1862); The Principles of Biology, vol. I (1864), §164 (“survival of the fittest”)",
+  "works": [
+   "Social Statics (1851)",
+   "First Principles (1862)",
+   "The Principles of Biology (1864–67)",
+   "The Man versus the State (1884)"
+  ],
+  "impact": "The most widely read philosopher of the later nineteenth century, now remembered chiefly for “survival of the fittest” and for social Darwinism.",
+  "concepts": [
+   "Synthetic philosophy",
+   "Evolution as cosmic law",
+   "Survival of the fittest",
+   "The Unknowable"
+  ],
+  "desc": "Engineer and journalist who built a “synthetic philosophy” on one law: evolution, a change from simple, undifferentiated wholes to complex, integrated ones, governs stars, organisms, minds and societies alike. He coined “survival of the fittest” in 1864, a phrase Darwin later adopted. In politics he defended minimal government and opposed state relief as interference with social evolution. Behind the knowable world he placed an Unknowable, of which science and religion both speak.",
+  "sources": [
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. VIII: Herbert Spencer"
+   },
+   {
+    "t": "SEP: Herbert Spencer",
+    "u": "https://plato.stanford.edu/entries/spencer/"
+   }
+  ]
+ },
+ {
+  "id": "peirce",
+  "name": "Charles Sanders Peirce",
+  "short": "Peirce",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Logic",
+  "years": [
+   1839,
+   1914
+  ],
+  "ref": "“The Fixation of Belief” (1877); “How to Make Our Ideas Clear” (1878); “Logical Machines”, American Journal of Psychology 1 (1887)",
+  "works": [
+   "“The Fixation of Belief” (1877)",
+   "“How to Make Our Ideas Clear” (1878)",
+   "“On the Algebra of Logic” (1885)",
+   "“Logical Machines” (1887)"
+  ],
+  "impact": "Founder of pragmatism and of modern semiotics; with his student O. H. Mitchell he introduced quantifiers into logic independently of Frege.",
+  "concepts": [
+   "Pragmatic maxim",
+   "Abduction",
+   "Icon, index, symbol",
+   "Inquiry"
+  ],
+  "desc": "Logician, scientist and founder of pragmatism, who never held a permanent academic post. The meaning of a concept lies in the practical effects we conceive its object to have; belief is a habit of action, and inquiry is the struggle to replace doubt with settled belief, which only the method of science achieves in the long run. He added abduction, inference to an explaining hypothesis, to deduction and induction, and built a theory of signs (icon, index, symbol).",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   },
+   {
+    "t": "SEP: Charles Sanders Peirce",
+    "u": "https://plato.stanford.edu/entries/peirce/"
+   }
+  ]
+ },
+ {
+  "id": "james",
+  "name": "William James",
+  "short": "James",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Mind & AI",
+  "years": [
+   1842,
+   1910
+  ],
+  "ref": "The Principles of Psychology (1890), ch. 9 (the stream of thought) and ch. 10 (the self); “Does ‘Consciousness’ Exist?” (1904)",
+  "works": [
+   "The Principles of Psychology (1890)",
+   "The Will to Believe (1897)",
+   "The Varieties of Religious Experience (1902)",
+   "Pragmatism (1907)",
+   "Essays in Radical Empiricism (1912)"
+  ],
+  "impact": "Founded psychology as a science in America and made pragmatism a public movement.",
+  "concepts": [
+   "Stream of consciousness",
+   "Radical empiricism",
+   "Pure experience",
+   "The will to believe"
+  ],
+  "desc": "Trained as a physician, he became a psychologist and philosopher at Harvard. The Principles of Psychology describes consciousness as a continuous stream rather than a chain of separate ideas, and the self in layers (material, social, spiritual); looking inward for the core “self of selves”, James found mostly bodily feelings in the head and throat. In “Does ‘Consciousness’ Exist?” he denied that consciousness is a substance: there is one stuff, pure experience, which counts as mind or as world depending on its relations. Truth, in his pragmatism, is what works in the long run of experience.",
+  "sources": [
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. XI: Contemporary American Philosophers"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XXIX: William James"
+   },
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part III: Modern Philosophy"
+   }
+  ]
+ },
+ {
+  "id": "dewey",
+  "name": "John Dewey",
+  "short": "Dewey",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Epistemology",
+  "years": [
+   1859,
+   1952
+  ],
+  "ref": "“The Reflex Arc Concept in Psychology”, Psychological Review 3 (1896); Democracy and Education (1916); Logic: The Theory of Inquiry (1938)",
+  "works": [
+   "Democracy and Education (1916)",
+   "Experience and Nature (1925)",
+   "The Quest for Certainty (1929)",
+   "Logic: The Theory of Inquiry (1938)"
+  ],
+  "impact": "The most influential American philosopher of the first half of the twentieth century, in education and democratic theory as much as in philosophy.",
+  "concepts": [
+   "Instrumentalism",
+   "Warranted assertibility",
+   "Inquiry",
+   "Experience as interaction"
+  ],
+  "desc": "Pragmatist who called his view instrumentalism: ideas are tools for resolving problematic situations, and in place of “truth” he preferred “warranted assertibility”. Thinking is part of an organism’s active dealings with its surroundings, not a spectator’s view of them; his 1896 paper on the reflex arc argued that stimulus and response are phases of one coordinated circuit, not separate links in a chain. He founded the Laboratory School in Chicago and wrote on education as the growth of experience in a democratic community.",
+  "sources": [
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. XI: Contemporary American Philosophers"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XXX: John Dewey"
+   },
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
+  ]
+ },
+ {
+  "id": "bergson",
+  "name": "Henri Bergson",
+  "short": "Bergson",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Metaphysics",
+  "years": [
+   1859,
+   1941
+  ],
+  "ref": "Time and Free Will (Essai sur les données immédiates de la conscience, 1889), ch. 2; Matter and Memory (1896); Creative Evolution (1907)",
+  "works": [
+   "Time and Free Will (1889)",
+   "Matter and Memory (1896)",
+   "Creative Evolution (1907)",
+   "Duration and Simultaneity (1922)"
+  ],
+  "impact": "The most celebrated philosopher of the early twentieth century; Nobel Prize in Literature, 1927.",
+  "concepts": [
+   "Duration (durée)",
+   "Intuition and intellect",
+   "Élan vital"
+  ],
+  "questions": [
+   "Is lived time the time of physics?"
+  ],
+  "desc": "French philosopher who distinguished the time of physics, measured and laid out like space, from lived duration (durée), in which states run into one another and nothing repeats. The intellect cuts reality into fixed pieces in order to act on it; intuition grasps change from within. Matter and Memory argues that memories are not stored in the brain, which selects what serves action. Creative Evolution replaces both mechanism and design with a vital impulse (élan vital) that drives life along divergent lines. Russell gave him a long, hostile chapter.",
+  "sources": [
+   {
+    "t": "Durant, The Story of Philosophy (rev. ed. 1933), ch. X: Contemporary European Philosophers"
+   },
+   {
+    "t": "Russell, A History of Western Philosophy (1945), Book Three, ch. XXVIII: Bergson"
+   },
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   }
+  ]
+ },
+ {
+  "id": "einstein",
+  "name": "Albert Einstein",
+  "short": "Einstein",
+  "type": "philosopher",
+  "period": "19th–20th C.",
+  "domain": "Epistemology",
+  "years": [
+   1879,
+   1955
+  ],
+  "ref": "“On the Electrodynamics of Moving Bodies” (1905); “Geometry and Experience” (lecture, Berlin, 1921)",
+  "works": [
+   "Special relativity (1905)",
+   "General relativity (1915)",
+   "“Geometry and Experience” (1921)"
+  ],
+  "impact": "Made simultaneity relative and the geometry of physical space a question for physics, a challenge to Kant’s account of space and time.",
+  "concepts": [
+   "Relativity of simultaneity",
+   "Curved space-time"
+  ],
+  "desc": "Physicist whose special theory of relativity (1905) made simultaneity relative to a frame of reference, and whose general theory (1915) made the geometry of space-time depend on the distribution of matter and found it non-Euclidean. In “Geometry and Experience” he put the point that mattered to philosophers: as far as the propositions of mathematics refer to reality they are not certain, and as far as they are certain they do not refer to reality. The Vienna Circle took relativity as its model of how science revises what had seemed a priori.",
+  "sources": [
+   {
+    "t": "Grayling, The History of Philosophy (2019), Part IV: Philosophy in the Twentieth Century"
+   },
+   {
+    "t": "SEP: Absolute and Relational Space and Motion: Post-Newtonian Theories",
+    "u": "https://plato.stanford.edu/entries/spacetime-theories/"
+   }
+  ]
+ },
+ {
+  "id": "q_evil",
+  "name": "Why is there evil?",
+  "type": "question",
+  "domain": "Metaphysics",
+  "concepts": [
+   "Theodicy",
+   "Privation",
+   "Best of all possible worlds"
+  ],
+  "desc": "If the world was made by a God who is wholly good and all-powerful, why does it contain suffering and wrongdoing? Augustine answered that evil is a privation, a lack of good with no being of its own; Leibniz that this is the best of all possible worlds, since any other would be worse overall (Theodicy, 1710). The Lisbon earthquake of 1755 made the question public: Voltaire mocked optimism in Candide, Rousseau replied that most of the harm was man-made, and Hume’s Philo argued from the world’s misery against inferring a good designer (Dialogues X–XI). In 1791 Kant concluded that every philosophical theodicy fails."
  }
 ]
